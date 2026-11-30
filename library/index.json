@@ -46064,64 +46064,64 @@
     {
       "artifacts": [
         {
-          "name": "07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6.apk",
-          "sha256": "07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6",
-          "size": 78792030,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6.apk"
-        },
-        {
-          "name": "0989056dfedf6d042a6507ebeb8c332d7bd3a942d51377d8204c59f5e6a2e10d.apk",
-          "sha256": "0989056dfedf6d042a6507ebeb8c332d7bd3a942d51377d8204c59f5e6a2e10d",
-          "size": 151762,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/0989056dfedf6d042a6507ebeb8c332d7bd3a942d51377d8204c59f5e6a2e10d.apk"
-        },
-        {
-          "name": "1008427cbc3868e7e63fc4e40b620364ffc983ea74c515d7a5f522e276748513.apk",
-          "sha256": "1008427cbc3868e7e63fc4e40b620364ffc983ea74c515d7a5f522e276748513",
-          "size": 78792030,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/1008427cbc3868e7e63fc4e40b620364ffc983ea74c515d7a5f522e276748513.apk"
-        },
-        {
-          "name": "170677d0b3ebf375427872addc5c8a538af4c49af61254e7359a14560127fac4.apk",
-          "sha256": "170677d0b3ebf375427872addc5c8a538af4c49af61254e7359a14560127fac4",
-          "size": 172242,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/170677d0b3ebf375427872addc5c8a538af4c49af61254e7359a14560127fac4.apk"
-        },
-        {
-          "name": "233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e.apk",
-          "sha256": "233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e",
-          "size": 71240233,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e.apk"
-        },
-        {
-          "name": "44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab.apk",
-          "sha256": "44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab",
-          "size": 3242624,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab.apk"
-        },
-        {
-          "name": "52d925b14f9f89f8e89b135048bde6c3beb03723a8ae49c22e29bce773969cb3.apk",
-          "sha256": "52d925b14f9f89f8e89b135048bde6c3beb03723a8ae49c22e29bce773969cb3",
-          "size": 71547433,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/52d925b14f9f89f8e89b135048bde6c3beb03723a8ae49c22e29bce773969cb3.apk"
-        },
-        {
-          "name": "5b5e1204ab004841b8deaa9db65a390d6d80eaab91b5835ce8a4674061a6a858.apk",
-          "sha256": "5b5e1204ab004841b8deaa9db65a390d6d80eaab91b5835ce8a4674061a6a858",
-          "size": 3263104,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/5b5e1204ab004841b8deaa9db65a390d6d80eaab91b5835ce8a4674061a6a858.apk"
-        },
-        {
-          "name": "8d6d54ec81cf00176962a08f6aaa7cd9dbc0b26ece0ce96133b66f5889d43c39.apk",
-          "sha256": "8d6d54ec81cf00176962a08f6aaa7cd9dbc0b26ece0ce96133b66f5889d43c39",
-          "size": 176338,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/8d6d54ec81cf00176962a08f6aaa7cd9dbc0b26ece0ce96133b66f5889d43c39.apk"
-        },
-        {
-          "name": "926397ad2fa68b11b6b442e326bd4ca548f9e02c11dc50de0584c2d224093356.apk",
-          "sha256": "926397ad2fa68b11b6b442e326bd4ca548f9e02c11dc50de0584c2d224093356",
+          "name": "1de1dbde5c723493aa34b23e92c7a0c1a20be0bdfd4e6418d936f1b35dca1fe8.apk",
+          "sha256": "1de1dbde5c723493aa34b23e92c7a0c1a20be0bdfd4e6418d936f1b35dca1fe8",
           "size": 188626,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/926397ad2fa68b11b6b442e326bd4ca548f9e02c11dc50de0584c2d224093356.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/1de1dbde5c723493aa34b23e92c7a0c1a20be0bdfd4e6418d936f1b35dca1fe8.apk"
+        },
+        {
+          "name": "2540460b30086eaff9bf3a6d0d124a9d863111951d1d60849a78b440b49e1224.apk",
+          "sha256": "2540460b30086eaff9bf3a6d0d124a9d863111951d1d60849a78b440b49e1224",
+          "size": 151762,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/2540460b30086eaff9bf3a6d0d124a9d863111951d1d60849a78b440b49e1224.apk"
+        },
+        {
+          "name": "50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3.apk",
+          "sha256": "50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3",
+          "size": 3242624,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3.apk"
+        },
+        {
+          "name": "52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578.apk",
+          "sha256": "52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578",
+          "size": 71428724,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578.apk"
+        },
+        {
+          "name": "ad4244ecfcf8d16ad6e88ebf0708b07ee0468165c9668ecec411ddf43de972d9.apk",
+          "sha256": "ad4244ecfcf8d16ad6e88ebf0708b07ee0468165c9668ecec411ddf43de972d9",
+          "size": 176338,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/ad4244ecfcf8d16ad6e88ebf0708b07ee0468165c9668ecec411ddf43de972d9.apk"
+        },
+        {
+          "name": "ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765.apk",
+          "sha256": "ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765",
+          "size": 78808414,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765.apk"
+        },
+        {
+          "name": "c0930c0fd6a07f6d00020d1f483fd933fff5c51fc1e46feb25c4de356d511d18.apk",
+          "sha256": "c0930c0fd6a07f6d00020d1f483fd933fff5c51fc1e46feb25c4de356d511d18",
+          "size": 3263104,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/c0930c0fd6a07f6d00020d1f483fd933fff5c51fc1e46feb25c4de356d511d18.apk"
+        },
+        {
+          "name": "c8751a70b807bbb7980ca7bbaad43729f4265f8c70ac69352d655d6d63745c1d.apk",
+          "sha256": "c8751a70b807bbb7980ca7bbaad43729f4265f8c70ac69352d655d6d63745c1d",
+          "size": 78808414,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/c8751a70b807bbb7980ca7bbaad43729f4265f8c70ac69352d655d6d63745c1d.apk"
+        },
+        {
+          "name": "e1ec560735771a49def7059765c1ae4a8dfd7f21ee11b664c5c996ee0a807df1.apk",
+          "sha256": "e1ec560735771a49def7059765c1ae4a8dfd7f21ee11b664c5c996ee0a807df1",
+          "size": 71735924,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/e1ec560735771a49def7059765c1ae4a8dfd7f21ee11b664c5c996ee0a807df1.apk"
+        },
+        {
+          "name": "facc3a282cc200d1fdf6d1d132f706640c92f3801113412acc18958ba85497c1.apk",
+          "sha256": "facc3a282cc200d1fdf6d1d132f706640c92f3801113412acc18958ba85497c1",
+          "size": 172242,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/facc3a282cc200d1fdf6d1d132f706640c92f3801113412acc18958ba85497c1.apk"
         }
       ],
       "default_variant": "px_9a",
@@ -46129,16 +46129,16 @@
       "package": "com.joytunes.simplyguitar",
       "publication": {
         "catalog": {
-          "name": "catalog-679cbd09e95ada39cd298c57da3dc232027d18c73891e09a1c445e392ac57220.json",
-          "sha256": "679cbd09e95ada39cd298c57da3dc232027d18c73891e09a1c445e392ac57220",
-          "size": 21706,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/catalog-679cbd09e95ada39cd298c57da3dc232027d18c73891e09a1c445e392ac57220.json"
+          "name": "catalog-d89b4a29c6400cba8228e6b17a4b4ba6770482b52c4c8902f1be3d440641364f.json",
+          "sha256": "d89b4a29c6400cba8228e6b17a4b4ba6770482b52c4c8902f1be3d440641364f",
+          "size": 21058,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/catalog-d89b4a29c6400cba8228e6b17a4b4ba6770482b52c4c8902f1be3d440641364f.json"
         },
         "compat_manifest": {
-          "name": "manifest-4aeff36a5315d36c033ccf510b13387b4930cb24b7f82fca8cb43f4d8d01bde5.json",
-          "sha256": "4aeff36a5315d36c033ccf510b13387b4930cb24b7f82fca8cb43f4d8d01bde5",
+          "name": "manifest-540b902db37c7d2b06713906d63c21e3a0103eb210bb79e2079d46472d20aadd.json",
+          "sha256": "540b902db37c7d2b06713906d63c21e3a0103eb210bb79e2079d46472d20aadd",
           "size": 1262,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/manifest-4aeff36a5315d36c033ccf510b13387b4930cb24b7f82fca8cb43f4d8d01bde5.json"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/manifest-540b902db37c7d2b06713906d63c21e3a0103eb210bb79e2079d46472d20aadd.json"
         },
         "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.joytunes.simplyguitar-library",
         "tag": "com.joytunes.simplyguitar-library"
@@ -46235,9 +46235,7 @@
               "base__density"
             ],
             "required_features": [
-              "android.hardware.faketouch",
-              "android.hardware.screen.portrait",
-              "android.hardware.wifi"
+              "android.hardware.faketouch"
             ],
             "required_split_types": [
               "base__abi",
@@ -46247,25 +46245,25 @@
           },
           "files": [
             {
-              "artifact": "52d925b14f9f89f8e89b135048bde6c3beb03723a8ae49c22e29bce773969cb3",
+              "artifact": "e1ec560735771a49def7059765c1ae4a8dfd7f21ee11b664c5c996ee0a807df1",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "1008427cbc3868e7e63fc4e40b620364ffc983ea74c515d7a5f522e276748513",
+              "artifact": "c8751a70b807bbb7980ca7bbaad43729f4265f8c70ac69352d655d6d63745c1d",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "926397ad2fa68b11b6b442e326bd4ca548f9e02c11dc50de0584c2d224093356",
+              "artifact": "1de1dbde5c723493aa34b23e92c7a0c1a20be0bdfd4e6418d936f1b35dca1fe8",
               "original_name": "split_config.en.apk",
               "role": "split",
               "split": "config.en"
             },
             {
-              "artifact": "5b5e1204ab004841b8deaa9db65a390d6d80eaab91b5835ce8a4674061a6a858",
+              "artifact": "c0930c0fd6a07f6d00020d1f483fd933fff5c51fc1e46feb25c4de356d511d18",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -46273,8 +46271,8 @@
           ],
           "id": "android12_arm64_en",
           "profile_fingerprint": "b46a053e2d89cdb497864cefc1b75ada16dd86f7ac9dceae3d8c6fcb5f69dbad",
-          "version_code": 467,
-          "version_name": "9.8.2"
+          "version_code": 471,
+          "version_name": "9.8.3"
         },
         {
           "certificate_sha256": [
@@ -46300,9 +46298,7 @@
               "base__density"
             ],
             "required_features": [
-              "android.hardware.faketouch",
-              "android.hardware.screen.portrait",
-              "android.hardware.wifi"
+              "android.hardware.faketouch"
             ],
             "required_split_types": [
               "base__abi",
@@ -46312,25 +46308,25 @@
           },
           "files": [
             {
-              "artifact": "52d925b14f9f89f8e89b135048bde6c3beb03723a8ae49c22e29bce773969cb3",
+              "artifact": "e1ec560735771a49def7059765c1ae4a8dfd7f21ee11b664c5c996ee0a807df1",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "1008427cbc3868e7e63fc4e40b620364ffc983ea74c515d7a5f522e276748513",
+              "artifact": "c8751a70b807bbb7980ca7bbaad43729f4265f8c70ac69352d655d6d63745c1d",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "8d6d54ec81cf00176962a08f6aaa7cd9dbc0b26ece0ce96133b66f5889d43c39",
+              "artifact": "ad4244ecfcf8d16ad6e88ebf0708b07ee0468165c9668ecec411ddf43de972d9",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "5b5e1204ab004841b8deaa9db65a390d6d80eaab91b5835ce8a4674061a6a858",
+              "artifact": "c0930c0fd6a07f6d00020d1f483fd933fff5c51fc1e46feb25c4de356d511d18",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -46338,8 +46334,8 @@
           ],
           "id": "android12_arm64_ru",
           "profile_fingerprint": "5a2267b4736decfe804b29899f1f137060dde5906293c25dda370e1fe4ff3aad",
-          "version_code": 467,
-          "version_name": "9.8.2"
+          "version_code": 471,
+          "version_name": "9.8.3"
         },
         {
           "certificate_sha256": [
@@ -46370,9 +46366,7 @@
               "base__density"
             ],
             "required_features": [
-              "android.hardware.faketouch",
-              "android.hardware.screen.portrait",
-              "android.hardware.wifi"
+              "android.hardware.faketouch"
             ],
             "required_split_types": [
               "base__abi",
@@ -46382,25 +46376,25 @@
           },
           "files": [
             {
-              "artifact": "233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e",
+              "artifact": "52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6",
+              "artifact": "ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "0989056dfedf6d042a6507ebeb8c332d7bd3a942d51377d8204c59f5e6a2e10d",
+              "artifact": "2540460b30086eaff9bf3a6d0d124a9d863111951d1d60849a78b440b49e1224",
               "original_name": "split_config.en.apk",
               "role": "split",
               "split": "config.en"
             },
             {
-              "artifact": "44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab",
+              "artifact": "50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -46408,8 +46402,8 @@
           ],
           "id": "android13_arm64_en",
           "profile_fingerprint": "92895fa7549b617587b8424e0e13ffcf98fbd5405e01fd2e28a133568ac1633d",
-          "version_code": 467,
-          "version_name": "9.8.2"
+          "version_code": 471,
+          "version_name": "9.8.3"
         },
         {
           "certificate_sha256": [
@@ -46435,9 +46429,7 @@
               "base__density"
             ],
             "required_features": [
-              "android.hardware.faketouch",
-              "android.hardware.screen.portrait",
-              "android.hardware.wifi"
+              "android.hardware.faketouch"
             ],
             "required_split_types": [
               "base__abi",
@@ -46447,25 +46439,25 @@
           },
           "files": [
             {
-              "artifact": "233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e",
+              "artifact": "52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6",
+              "artifact": "ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "170677d0b3ebf375427872addc5c8a538af4c49af61254e7359a14560127fac4",
+              "artifact": "facc3a282cc200d1fdf6d1d132f706640c92f3801113412acc18958ba85497c1",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab",
+              "artifact": "50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -46473,8 +46465,8 @@
           ],
           "id": "android13_arm64_ru",
           "profile_fingerprint": "b23f7adb65a6a5f447ff8185436c3502b6fc52d5bded813093149ee9f2c00e35",
-          "version_code": 467,
-          "version_name": "9.8.2"
+          "version_code": 471,
+          "version_name": "9.8.3"
         },
         {
           "certificate_sha256": [
@@ -46505,9 +46497,7 @@
               "base__density"
             ],
             "required_features": [
-              "android.hardware.faketouch",
-              "android.hardware.screen.portrait",
-              "android.hardware.wifi"
+              "android.hardware.faketouch"
             ],
             "required_split_types": [
               "base__abi",
@@ -46517,25 +46507,25 @@
           },
           "files": [
             {
-              "artifact": "233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e",
+              "artifact": "52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6",
+              "artifact": "ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "0989056dfedf6d042a6507ebeb8c332d7bd3a942d51377d8204c59f5e6a2e10d",
+              "artifact": "2540460b30086eaff9bf3a6d0d124a9d863111951d1d60849a78b440b49e1224",
               "original_name": "split_config.en.apk",
               "role": "split",
               "split": "config.en"
             },
             {
-              "artifact": "44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab",
+              "artifact": "50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -46543,8 +46533,8 @@
           ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
-          "version_code": 467,
-          "version_name": "9.8.2"
+          "version_code": 471,
+          "version_name": "9.8.3"
         },
         {
           "certificate_sha256": [
@@ -46570,9 +46560,7 @@
               "base__density"
             ],
             "required_features": [
-              "android.hardware.faketouch",
-              "android.hardware.screen.portrait",
-              "android.hardware.wifi"
+              "android.hardware.faketouch"
             ],
             "required_split_types": [
               "base__abi",
@@ -46582,25 +46570,25 @@
           },
           "files": [
             {
-              "artifact": "233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e",
+              "artifact": "52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6",
+              "artifact": "ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "170677d0b3ebf375427872addc5c8a538af4c49af61254e7359a14560127fac4",
+              "artifact": "facc3a282cc200d1fdf6d1d132f706640c92f3801113412acc18958ba85497c1",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab",
+              "artifact": "50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -46608,8 +46596,8 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
-          "version_code": 467,
-          "version_name": "9.8.2"
+          "version_code": 471,
+          "version_name": "9.8.3"
         },
         {
           "certificate_sha256": [
@@ -46635,9 +46623,7 @@
               "base__density"
             ],
             "required_features": [
-              "android.hardware.faketouch",
-              "android.hardware.screen.portrait",
-              "android.hardware.wifi"
+              "android.hardware.faketouch"
             ],
             "required_split_types": [
               "base__abi",
@@ -46647,25 +46633,25 @@
           },
           "files": [
             {
-              "artifact": "233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e",
+              "artifact": "52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6",
+              "artifact": "ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "170677d0b3ebf375427872addc5c8a538af4c49af61254e7359a14560127fac4",
+              "artifact": "facc3a282cc200d1fdf6d1d132f706640c92f3801113412acc18958ba85497c1",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab",
+              "artifact": "50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -46673,8 +46659,8 @@
           ],
           "id": "modern_arm64_ru",
           "profile_fingerprint": "8734ac74040962198bd5e0567097587d4f22b8fe3462affeee816dc3a1d50af2",
-          "version_code": 467,
-          "version_name": "9.8.2"
+          "version_code": 471,
+          "version_name": "9.8.3"
         },
         {
           "certificate_sha256": [
@@ -46705,9 +46691,7 @@
               "base__density"
             ],
             "required_features": [
-              "android.hardware.faketouch",
-              "android.hardware.screen.portrait",
-              "android.hardware.wifi"
+              "android.hardware.faketouch"
             ],
             "required_split_types": [
               "base__abi",
@@ -46717,25 +46701,25 @@
           },
           "files": [
             {
-              "artifact": "233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e",
+              "artifact": "52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6",
+              "artifact": "ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "0989056dfedf6d042a6507ebeb8c332d7bd3a942d51377d8204c59f5e6a2e10d",
+              "artifact": "2540460b30086eaff9bf3a6d0d124a9d863111951d1d60849a78b440b49e1224",
               "original_name": "split_config.en.apk",
               "role": "split",
               "split": "config.en"
             },
             {
-              "artifact": "44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab",
+              "artifact": "50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -46743,8 +46727,8 @@
           ],
           "id": "px_9a",
           "profile_fingerprint": "70530b19b4e8d093ad7860d9d1ff917dfa84e4d573e9029207a5318e786be551",
-          "version_code": 467,
-          "version_name": "9.8.2"
+          "version_code": 471,
+          "version_name": "9.8.3"
         }
       ]
     },
@@ -86522,50 +86506,50 @@
     {
       "assets": [
         {
-          "name": "233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e.apk",
+          "name": "52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578.apk",
           "role": "base",
-          "sha256": "233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e",
-          "size": 71240233,
+          "sha256": "52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578",
+          "size": 71428724,
           "split": "",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/233c1e99f1c082d3c04cfc5ba3c5a1a50e69accac0c6e298acc4bdf9c1a5050e.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/52305c02c6c596e191176b08d7ee7e7dd19c57d620f2182d4ed153aca7437578.apk"
         },
         {
-          "name": "07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6.apk",
+          "name": "ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765.apk",
           "role": "split",
-          "sha256": "07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6",
-          "size": 78792030,
+          "sha256": "ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765",
+          "size": 78808414,
           "split": "config.arm64_v8a",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/07ba02cc22f5d4b9e2fae88f8b70c98d95c89a22221c582fae245fc7f39d76a6.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/ad6397cace498a7c6030189487e5eb31e1f16746c65fa96d96bbbbe82f4d2765.apk"
         },
         {
-          "name": "0989056dfedf6d042a6507ebeb8c332d7bd3a942d51377d8204c59f5e6a2e10d.apk",
+          "name": "2540460b30086eaff9bf3a6d0d124a9d863111951d1d60849a78b440b49e1224.apk",
           "role": "split",
-          "sha256": "0989056dfedf6d042a6507ebeb8c332d7bd3a942d51377d8204c59f5e6a2e10d",
+          "sha256": "2540460b30086eaff9bf3a6d0d124a9d863111951d1d60849a78b440b49e1224",
           "size": 151762,
           "split": "config.en",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/0989056dfedf6d042a6507ebeb8c332d7bd3a942d51377d8204c59f5e6a2e10d.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/2540460b30086eaff9bf3a6d0d124a9d863111951d1d60849a78b440b49e1224.apk"
         },
         {
-          "name": "44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab.apk",
+          "name": "50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3.apk",
           "role": "split",
-          "sha256": "44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab",
+          "sha256": "50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3",
           "size": 3242624,
           "split": "config.xxhdpi",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/44f09bba8779e2a6759ad5dfed40405a5ae42923120ff76c1375638dcdf4bfab.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/50ceef7c024070ca828626ce8a21d1f5679a0350edebc1ea71135c6201f652f3.apk"
         }
       ],
       "certificate_sha256": [
         "c82853b6dbe1efe0ec989408a363cc8dfd7c91c7a760a7b54be40a639e30bc4a"
       ],
-      "manifest_sha256": "4aeff36a5315d36c033ccf510b13387b4930cb24b7f82fca8cb43f4d8d01bde5",
+      "manifest_sha256": "540b902db37c7d2b06713906d63c21e3a0103eb210bb79e2079d46472d20aadd",
       "manifest_size": 1262,
-      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/manifest-4aeff36a5315d36c033ccf510b13387b4930cb24b7f82fca8cb43f4d8d01bde5.json",
+      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.joytunes.simplyguitar-library/manifest-540b902db37c7d2b06713906d63c21e3a0103eb210bb79e2079d46472d20aadd.json",
       "metadata_url": "https://raw.githubusercontent.com/wyrtensi/wystore-library/main/library/apps/com.joytunes.simplyguitar/metadata.json",
       "package": "com.joytunes.simplyguitar",
       "profile": "px_9a",
       "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.joytunes.simplyguitar-library",
-      "version_code": 467,
-      "version_name": "9.8.2"
+      "version_code": 471,
+      "version_name": "9.8.3"
     },
     {
       "assets": [
