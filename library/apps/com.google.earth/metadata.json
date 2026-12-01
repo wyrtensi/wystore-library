@@ -32,7 +32,7 @@
       "versionName": null,
       "updatedDate": "2026-11-18",
       "playUrl": "https://play.google.com/store/apps/details?id=com.google.earth",
-      "changelog": "Thanks for using Google Earth! This release brings a fresh new look, with new features to help you collaborate with others across devices, create maps on the go, and add photos from your camera to your maps.",
+      "changelog": "Now available: weather and site analysis on Google Earth. Plan ahead with 15-day and 24-hour precipitation and temperature forecasts powered by Google’s leading AI models, explore historical weather data layers, and analyze sites on the go with detect change, slope, contours, aspect, and cut and fill.",
       "icon": "images/ea19697e082f9531fff13756d4f5787afe7c0f5c8384a1efd51112eed6364973.png",
       "screenshots": [
         "images/2b926580c23ca7e22a5416eecc471adefda517f6ccfd8c1b26926148db4c7659.png",
@@ -79,6 +79,11 @@
         "versionName": null,
         "updatedDate": "2026-11-18",
         "text": "Thanks for using Google Earth! This release brings a fresh new look, with new features to help you collaborate with others across devices, create maps on the go, and add photos from your camera to your maps."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-11-18",
+        "text": "Now available: weather and site analysis on Google Earth. Plan ahead with 15-day and 24-hour precipitation and temperature forecasts powered by Google’s leading AI models, explore historical weather data layers, and analyze sites on the go with detect change, slope, contours, aspect, and cut and fill."
       }
     ]
   },
