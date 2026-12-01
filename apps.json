@@ -512,6 +512,14 @@
       ],
       "name": "Outline",
       "category": "Tools"
+    },
+    {
+      "package": "com.twitter.android",
+      "profiles": [
+        "px_9a"
+      ],
+      "name": "X",
+      "category": "Social"
     }
   ]
 }

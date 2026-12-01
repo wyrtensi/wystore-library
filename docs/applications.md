@@ -1,6 +1,6 @@
 # Configured applications
 
-This list describes the 64 packages configured in [apps.json](../apps.json). Configuration does not guarantee metadata or APK publication. Consult the [catalog](../library/catalog.json) for collected metadata and the [APK index](../library/index.json) for current published sets.
+This list describes the 65 packages configured in [apps.json](../apps.json). Configuration does not guarantee metadata or APK publication. Consult the [catalog](../library/catalog.json) for collected metadata and the [APK index](../library/index.json) for current published sets.
 
 | Application | Package | Official listing |
 | --- | --- | --- |
@@ -69,6 +69,7 @@ This list describes the 64 packages configured in [apps.json](../apps.json). Con
 | Xender | `cn.xender` | [Google Play](https://play.google.com/store/apps/details?id=cn.xender) |
 | myChevrolet | `com.gm.chevrolet.nomad.ownership` | [Google Play](https://play.google.com/store/apps/details?id=com.gm.chevrolet.nomad.ownership) |
 | Outline | `org.outline.android.client` | [Google Play](https://play.google.com/store/apps/details?id=org.outline.android.client) |
+| X | `com.twitter.android` | [Google Play](https://play.google.com/store/apps/details?id=com.twitter.android) |
 
 ## Regional and product distinctions
 
