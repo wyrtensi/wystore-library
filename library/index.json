@@ -33792,22 +33792,22 @@
     {
       "artifacts": [
         {
-          "name": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc.apk",
-          "sha256": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc",
-          "size": 138965829,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc.apk"
+          "name": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714.apk",
+          "sha256": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714",
+          "size": 138969925,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714.apk"
         },
         {
-          "name": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7.apk",
-          "sha256": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7",
-          "size": 462236,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7.apk"
-        },
-        {
-          "name": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9.apk",
-          "sha256": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9",
+          "name": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f.apk",
+          "sha256": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f",
           "size": 73931056,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f.apk"
+        },
+        {
+          "name": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c.apk",
+          "sha256": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c",
+          "size": 462236,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c.apk"
         }
       ],
       "default_variant": "px_9a",
@@ -33815,16 +33815,16 @@
       "package": "com.funcamerastudio.videomaker",
       "publication": {
         "catalog": {
-          "name": "catalog-48e7659418c0bb3cc4207e5e5784aaada53bbc81ee3a9128f28525f86bd1a533.json",
-          "sha256": "48e7659418c0bb3cc4207e5e5784aaada53bbc81ee3a9128f28525f86bd1a533",
+          "name": "catalog-c531945f29539f29ed729bed3e4da8124bcfe272bc80f24d4ad695c2a01de7a8.json",
+          "sha256": "c531945f29539f29ed729bed3e4da8124bcfe272bc80f24d4ad695c2a01de7a8",
           "size": 35456,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/catalog-48e7659418c0bb3cc4207e5e5784aaada53bbc81ee3a9128f28525f86bd1a533.json"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/catalog-c531945f29539f29ed729bed3e4da8124bcfe272bc80f24d4ad695c2a01de7a8.json"
         },
         "compat_manifest": {
-          "name": "manifest-8bc97d0ef91c7cfdc439d14e106868d852f62a6ad2fa8f1633316f9dbc92790d.json",
-          "sha256": "8bc97d0ef91c7cfdc439d14e106868d852f62a6ad2fa8f1633316f9dbc92790d",
+          "name": "manifest-a4b15f475753ab3eb79937b1c613e18efea74fdd1424f03ce136f2f6ae6a61e2.json",
+          "sha256": "a4b15f475753ab3eb79937b1c613e18efea74fdd1424f03ce136f2f6ae6a61e2",
           "size": 1014,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/manifest-8bc97d0ef91c7cfdc439d14e106868d852f62a6ad2fa8f1633316f9dbc92790d.json"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/manifest-a4b15f475753ab3eb79937b1c613e18efea74fdd1424f03ce136f2f6ae6a61e2.json"
         },
         "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.funcamerastudio.videomaker-library",
         "tag": "com.funcamerastudio.videomaker-library"
@@ -34062,19 +34062,19 @@
           },
           "files": [
             {
-              "artifact": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc",
+              "artifact": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9",
+              "artifact": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7",
+              "artifact": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -34082,8 +34082,8 @@
           ],
           "id": "android12_arm64_en",
           "profile_fingerprint": "b46a053e2d89cdb497864cefc1b75ada16dd86f7ac9dceae3d8c6fcb5f69dbad",
-          "version_code": 263,
-          "version_name": "6.7.9.2"
+          "version_code": 264,
+          "version_name": "6.7.9.3"
         },
         {
           "certificate_sha256": [
@@ -34255,19 +34255,19 @@
           },
           "files": [
             {
-              "artifact": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc",
+              "artifact": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9",
+              "artifact": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7",
+              "artifact": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -34275,8 +34275,8 @@
           ],
           "id": "android12_arm64_ru",
           "profile_fingerprint": "5a2267b4736decfe804b29899f1f137060dde5906293c25dda370e1fe4ff3aad",
-          "version_code": 263,
-          "version_name": "6.7.9.2"
+          "version_code": 264,
+          "version_name": "6.7.9.3"
         },
         {
           "certificate_sha256": [
@@ -34448,19 +34448,19 @@
           },
           "files": [
             {
-              "artifact": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc",
+              "artifact": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9",
+              "artifact": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7",
+              "artifact": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -34468,8 +34468,8 @@
           ],
           "id": "android13_arm64_en",
           "profile_fingerprint": "92895fa7549b617587b8424e0e13ffcf98fbd5405e01fd2e28a133568ac1633d",
-          "version_code": 263,
-          "version_name": "6.7.9.2"
+          "version_code": 264,
+          "version_name": "6.7.9.3"
         },
         {
           "certificate_sha256": [
@@ -34641,19 +34641,19 @@
           },
           "files": [
             {
-              "artifact": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc",
+              "artifact": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9",
+              "artifact": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7",
+              "artifact": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -34661,8 +34661,8 @@
           ],
           "id": "android13_arm64_ru",
           "profile_fingerprint": "b23f7adb65a6a5f447ff8185436c3502b6fc52d5bded813093149ee9f2c00e35",
-          "version_code": 263,
-          "version_name": "6.7.9.2"
+          "version_code": 264,
+          "version_name": "6.7.9.3"
         },
         {
           "certificate_sha256": [
@@ -34834,19 +34834,19 @@
           },
           "files": [
             {
-              "artifact": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc",
+              "artifact": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9",
+              "artifact": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7",
+              "artifact": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -34854,8 +34854,8 @@
           ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
-          "version_code": 263,
-          "version_name": "6.7.9.2"
+          "version_code": 264,
+          "version_name": "6.7.9.3"
         },
         {
           "certificate_sha256": [
@@ -35027,19 +35027,19 @@
           },
           "files": [
             {
-              "artifact": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc",
+              "artifact": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9",
+              "artifact": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7",
+              "artifact": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -35047,8 +35047,8 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
-          "version_code": 263,
-          "version_name": "6.7.9.2"
+          "version_code": 264,
+          "version_name": "6.7.9.3"
         },
         {
           "certificate_sha256": [
@@ -35220,19 +35220,19 @@
           },
           "files": [
             {
-              "artifact": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc",
+              "artifact": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9",
+              "artifact": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7",
+              "artifact": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -35240,8 +35240,8 @@
           ],
           "id": "modern_arm64_ru",
           "profile_fingerprint": "8734ac74040962198bd5e0567097587d4f22b8fe3462affeee816dc3a1d50af2",
-          "version_code": 263,
-          "version_name": "6.7.9.2"
+          "version_code": 264,
+          "version_name": "6.7.9.3"
         },
         {
           "certificate_sha256": [
@@ -35413,19 +35413,19 @@
           },
           "files": [
             {
-              "artifact": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc",
+              "artifact": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9",
+              "artifact": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7",
+              "artifact": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -35433,8 +35433,8 @@
           ],
           "id": "px_9a",
           "profile_fingerprint": "70530b19b4e8d093ad7860d9d1ff917dfa84e4d573e9029207a5318e786be551",
-          "version_code": 263,
-          "version_name": "6.7.9.2"
+          "version_code": 264,
+          "version_name": "6.7.9.3"
         }
       ]
     },
@@ -86240,42 +86240,42 @@
     {
       "assets": [
         {
-          "name": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc.apk",
+          "name": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714.apk",
           "role": "base",
-          "sha256": "941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc",
-          "size": 138965829,
+          "sha256": "03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714",
+          "size": 138969925,
           "split": "",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/941386c2cb7a8634dd99dc153b159382409fdeb3f62dba37cde74500c34d4cdc.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/03e7295c6f6191f3997c01419dbf9a989d85b5ebfed5bf73829ec207c02d4714.apk"
         },
         {
-          "name": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9.apk",
+          "name": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f.apk",
           "role": "split",
-          "sha256": "9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9",
+          "sha256": "9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f",
           "size": 73931056,
           "split": "config.arm64_v8a",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/9e98f16d06004ed1a1574abe2bce133d8f4ce85165b70a304b943bb185103fd9.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/9393804b727653f018fce3112e5b9b4821d90b55794044a9008ec8ca0c8eca3f.apk"
         },
         {
-          "name": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7.apk",
+          "name": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c.apk",
           "role": "split",
-          "sha256": "9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7",
+          "sha256": "d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c",
           "size": 462236,
           "split": "config.xxhdpi",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/9daa32a1c3b4b41c912adab99289388e2d25dca7b695e16bfc16f91564e874d7.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/d0563bc62360e454e9f3d4cd84d3c88b3c2a33e57e21e52f86d9c36a93bf713c.apk"
         }
       ],
       "certificate_sha256": [
         "289eb9c74fcf89ae544575ee202f364e0832a40ccf032fd127ed1df3b4cc0b80"
       ],
-      "manifest_sha256": "8bc97d0ef91c7cfdc439d14e106868d852f62a6ad2fa8f1633316f9dbc92790d",
+      "manifest_sha256": "a4b15f475753ab3eb79937b1c613e18efea74fdd1424f03ce136f2f6ae6a61e2",
       "manifest_size": 1014,
-      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/manifest-8bc97d0ef91c7cfdc439d14e106868d852f62a6ad2fa8f1633316f9dbc92790d.json",
+      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.funcamerastudio.videomaker-library/manifest-a4b15f475753ab3eb79937b1c613e18efea74fdd1424f03ce136f2f6ae6a61e2.json",
       "metadata_url": "https://raw.githubusercontent.com/wyrtensi/wystore-library/main/library/apps/com.funcamerastudio.videomaker/metadata.json",
       "package": "com.funcamerastudio.videomaker",
       "profile": "px_9a",
       "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.funcamerastudio.videomaker-library",
-      "version_code": 263,
-      "version_name": "6.7.9.2"
+      "version_code": 264,
+      "version_name": "6.7.9.3"
     },
     {
       "assets": [
