@@ -45,7 +45,7 @@ the library does not cover every Android device. See the
 
 <!-- APP_CATALOG:START -->
 
-**64 applications · 714 verified device variants · daily checks**
+**65 applications · 714 verified device variants · daily checks**
 
 | Application | Collection | Current version | Device variants | Google Play |
 | --- | --- | --- | --- | --- |
@@ -112,6 +112,7 @@ the library does not cover every Android device. See the
 | <img src="library/apps/com.weightwatchers.mobile/images/e59fbcb83b113f7526a21b2059aa263f466c0807cbb5b9cf7a1df030e66432c9.png" width="32" alt=""> [WeightWatchers](library/apps/com.weightwatchers.mobile/metadata.json) | Health &amp; fitness | [11.34.0](https://github.com/wyrtensi/wystore-library/releases/tag/com.weightwatchers.mobile-library) | [8 variants](https://github.com/wyrtensi/wystore-library/releases/tag/com.weightwatchers.mobile-library) | [Google Play](https://play.google.com/store/apps/details?id=com.weightwatchers.mobile) |
 | <img src="library/apps/com.whatsapp/images/b29a53a5ca9e2e6516a21210d43e7489cba6dad0cfba2df98e976affafd2e391.png" width="32" alt=""> [WhatsApp](library/apps/com.whatsapp/metadata.json) | Messaging | [2.26.46.82](https://github.com/wyrtensi/wystore-library/releases/tag/com.whatsapp-library) | [10 variants](https://github.com/wyrtensi/wystore-library/releases/tag/com.whatsapp-library) | [Google Play](https://play.google.com/store/apps/details?id=com.whatsapp) |
 | <img src="library/apps/com.contextlogic.wish/images/8a8aab0bcb435b72d75452af15748c0d4729a91b0ad010b3b659aaf04addd96e.png" width="32" alt=""> [Wish](library/apps/com.contextlogic.wish/metadata.json) | Shopping | [26.7.9](https://github.com/wyrtensi/wystore-library/releases/tag/com.contextlogic.wish-library) | [8 variants](https://github.com/wyrtensi/wystore-library/releases/tag/com.contextlogic.wish-library) | [Google Play](https://play.google.com/store/apps/details?id=com.contextlogic.wish) |
+| <img src="library/apps/com.twitter.android/images/6acb6d70faed238b0594ad81240870a7854847537e4c740beb8cd2bc28f3b2ee.jpg" width="32" alt=""> [X](library/apps/com.twitter.android/metadata.json) | Social | Pending | Pending | [Google Play](https://play.google.com/store/apps/details?id=com.twitter.android) |
 | <img src="library/apps/cn.xender/images/925b07ea6cbc8583fc6a008ef18580f25bc7521552bb65f9e1dea26df5d9babd.png" width="32" alt=""> [Xender](library/apps/cn.xender/metadata.json) | Tools | [19.0.0.prime](https://github.com/wyrtensi/wystore-library/releases/tag/cn.xender-library) | [18 variants](https://github.com/wyrtensi/wystore-library/releases/tag/cn.xender-library) | [Google Play](https://play.google.com/store/apps/details?id=cn.xender) |
 
 <!-- APP_CATALOG:END -->
