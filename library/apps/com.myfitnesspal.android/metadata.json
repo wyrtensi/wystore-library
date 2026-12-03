@@ -32,7 +32,7 @@
       "versionName": null,
       "updatedDate": "2026-11-24",
       "playUrl": "https://play.google.com/store/apps/details?id=com.myfitnesspal.android",
-      "changelog": "✅Fixed: Going offline while managing Personalization Preferences triggered a never-ending spinner.<br>➡️Now it resolves without leaving you stuck on that screen.<br><br>✅Fixed: Opening a link with the app running in the background caused the Today screen to flash first.<br>➡️Now your links open as expected with no cameo appearances.<br><br>🦋 No bugs were harmed in the making of this update. Just released back into the wild.<br><br>*For all the latest fixes, update to the latest app version",
+      "changelog": "New! We've launched food and nutrient insights that show you how the food you just logged contributes to today's goals. Log a food from the search screen or your history to see it in action.<br><br>Fixed: The accessibility text for the Weight Log Wednesday card was missing instruction on how to dismiss the card, but that's been fixed.<br><br>Happy holidays from the MFP team. Stay tuned for more improvements and time-saving, goal-supporting features in 2027.",
       "icon": "images/8ce1d74ede5fad08fdb38862cadde44a99967b3b2674fdae31c54df5c18b0738.jpg",
       "screenshots": [
         "images/a5d90b1b8b7ab850260b22afeec1c513b998f5a30f4f9be2c55dbb05a55d5f7d.png",
@@ -114,6 +114,11 @@
         "versionName": null,
         "updatedDate": "2026-11-24",
         "text": "✅Fixed: Going offline while managing Personalization Preferences triggered a never-ending spinner.<br>➡️Now it resolves without leaving you stuck on that screen.<br><br>✅Fixed: Opening a link with the app running in the background caused the Today screen to flash first.<br>➡️Now your links open as expected with no cameo appearances.<br><br>🦋 No bugs were harmed in the making of this update. Just released back into the wild.<br><br>*For all the latest fixes, update to the latest app version"
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-11-24",
+        "text": "New! We've launched food and nutrient insights that show you how the food you just logged contributes to today's goals. Log a food from the search screen or your history to see it in action.<br><br>Fixed: The accessibility text for the Weight Log Wednesday card was missing instruction on how to dismiss the card, but that's been fixed.<br><br>Happy holidays from the MFP team. Stay tuned for more improvements and time-saving, goal-supporting features in 2027."
       }
     ]
   },

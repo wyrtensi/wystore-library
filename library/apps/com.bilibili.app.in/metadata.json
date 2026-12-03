@@ -8,7 +8,7 @@
       "developer": "BILIBILI INC.",
       "description": "[Welcome to bilibili: A Community for Every Passion]<br><br>To everyone who has something they truly love:<br><br>Welcome to bilibili, a youth culture community built by people who share the same interests, with passion at its heart.<br><br>Gaming, cutting-edge tech, and anime are at the core of what we do. They're home to niche communities, creative expression, and independent thinking, and there's room here for every kind of passion that makes the world more colorful.<br><br>It's about so much more than anime series and stunning visuals. It's about stories that cross dimensions, fandoms that last for years, and an endless flood of fan creations. Gaming is more than entertainment. It's the stories players build together, the hype of esports, and the gameplay breakdowns creators share with their community. AI is more than a buzzword. It's a tool creators use to push their imagination further and try out new ways to express themselves. Old passions find new life through fresh ideas.<br><br>At bilibili, we're not just a collection of videos. We're built on co-creation and real connection. Creators from around the world bring their own perspective, taste, and voice to everything they make. Danmu (bullet comments), replies, uploads, and fan remixes add up to a conversation that only happens here. Creators and viewers aren't on opposite sides of the screen anymore. They discuss, reinterpret, and remix together, so one idea can grow into countless meanings.<br><br>Across borders, generations, and languages, shared interests bring people together. We respect niche communities and welcome different points of view, so every genuine passion gets seen and heard.<br><br>And there's a lot more. Science, tech, documentaries, Chinese original animation (Donghua), music, lifestyle, and more all come together here. You'll find stories that stay with you, real moments captured by everyday people, deep dives into complicated topics, and ideas with no limits.<br><br>No passion is too niche here. Everyone has a place to belong.<br><br>That's what makes bilibili different. We respect creativity, we value the connections built around shared interests, and we believe every passion deserves to be taken seriously.<br><br>Come join us. Find your people, share what you love, and grow with a culture that grows with you.",
       "shortDescription": "Сообщество для всех фэндомов",
-      "versionName": "6.9.0",
+      "versionName": "6.10.0",
       "updatedDate": "2026-12-01",
       "playUrl": "https://play.google.com/store/apps/details?id=com.bilibili.app.in",
       "changelog": "We made some improvements and squashed a few bugs.",
@@ -28,7 +28,7 @@
       "developer": "BILIBILI INC.",
       "description": "[Welcome to bilibili: A Community for Every Passion]<br><br>To everyone who has something they truly love:<br><br>Welcome to bilibili, a youth culture community built by people who share the same interests, with passion at its heart.<br><br>Gaming, cutting-edge tech, and anime are at the core of what we do. They're home to niche communities, creative expression, and independent thinking, and there's room here for every kind of passion that makes the world more colorful.<br><br>It's about so much more than anime series and stunning visuals. It's about stories that cross dimensions, fandoms that last for years, and an endless flood of fan creations. Gaming is more than entertainment. It's the stories players build together, the hype of esports, and the gameplay breakdowns creators share with their community. AI is more than a buzzword. It's a tool creators use to push their imagination further and try out new ways to express themselves. Old passions find new life through fresh ideas.<br><br>At bilibili, we're not just a collection of videos. We're built on co-creation and real connection. Creators from around the world bring their own perspective, taste, and voice to everything they make. Danmu (bullet comments), replies, uploads, and fan remixes add up to a conversation that only happens here. Creators and viewers aren't on opposite sides of the screen anymore. They discuss, reinterpret, and remix together, so one idea can grow into countless meanings.<br><br>Across borders, generations, and languages, shared interests bring people together. We respect niche communities and welcome different points of view, so every genuine passion gets seen and heard.<br><br>And there's a lot more. Science, tech, documentaries, Chinese original animation (Donghua), music, lifestyle, and more all come together here. You'll find stories that stay with you, real moments captured by everyday people, deep dives into complicated topics, and ideas with no limits.<br><br>No passion is too niche here. Everyone has a place to belong.<br><br>That's what makes bilibili different. We respect creativity, we value the connections built around shared interests, and we believe every passion deserves to be taken seriously.<br><br>Come join us. Find your people, share what you love, and grow with a culture that grows with you.",
       "shortDescription": "Community for Every Fandom",
-      "versionName": "6.9.0",
+      "versionName": "6.10.0",
       "updatedDate": "2026-12-01",
       "playUrl": "https://play.google.com/store/apps/details?id=com.bilibili.app.in",
       "changelog": "We made some improvements and squashed a few bugs.",
@@ -70,6 +70,11 @@
         "versionName": "6.9.0",
         "updatedDate": "2026-12-01",
         "text": "We made some improvements and squashed a few bugs."
+      },
+      {
+        "versionName": "6.10.0",
+        "updatedDate": "2026-12-01",
+        "text": "We made some improvements and squashed a few bugs."
       }
     ],
     "en_US": [
@@ -95,6 +100,11 @@
       },
       {
         "versionName": "6.9.0",
+        "updatedDate": "2026-12-01",
+        "text": "We made some improvements and squashed a few bugs."
+      },
+      {
+        "versionName": "6.10.0",
         "updatedDate": "2026-12-01",
         "text": "We made some improvements and squashed a few bugs."
       }

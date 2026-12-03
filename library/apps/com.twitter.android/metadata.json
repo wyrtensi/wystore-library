@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "package": "com.twitter.android",
+  "market": "us",
+  "locales": {
+    "ru_RU": {
+      "title": "X (Ранее Twitter)",
+      "developer": "X Corp.",
+      "description": "Приложение X — это цифровая платформа для общения, которой доверяют во всем мире.<br><br>X дает возможность:<br><br>– Публиковать контент для всего мира и участвовать в общественных переписках<br>– Следить за свежими новостями и интересующими вас темами<br>– Получать качественную информацию благодаря дополнительному контексту из примечаний сообщества<br>– Выходить в прямой эфир в аудиокомнатах и видеотрансляциях<br>– Общаться один-на-один с помощью личных сообщений<br>– Подписаться на X Premium, чтобы расширить охват, получить синюю галочку и многое другое<br>– Получать доход от создания эксклюзивного контента для платных подписчиков и долю дохода от рекламы в ответах на ваши посты<br>– Создавать посвященные разным темам и интересам сообщества — от спорта до музыки и технологий — и участвовать в них<br>– Загружать и смотреть видео продолжительностью до 3 часов<br>– Писать и читать длинные посты, такие как очерки и статьи для блога<br>– Напрямую общаться с клиентами и развивать свой бизнес",
+      "shortDescription": "Срочные Новости & Социальные Сети | Полное обновление для Android",
+      "versionName": "12.48.1-prod.01",
+      "updatedDate": "2026-12-02",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.twitter.android",
+      "changelog": null,
+      "icon": "images/6acb6d70faed238b0594ad81240870a7854847537e4c740beb8cd2bc28f3b2ee.jpg",
+      "screenshots": [
+        "images/759c1d2c5bdd79abbaccad437cd8006a62913bf999373fc752354e16afc28538.png",
+        "images/6c679799c2b6315c09a9a766d84df41e1e8025ed4d5bb7a278e2e3299a5f7557.png",
+        "images/766a293a630fbf3a854c69b6bf5ec025efe758c3b20d1d1fd8aa5b670e3894e5.png",
+        "images/cb423077de21e0148cf37fe8a3b1c170336e9c405d11d325e0b717c57a3a97a1.png",
+        "images/76cef4c8fbd29e27329481f4f6c0f30fad7e71ff58340340d9099659745c3e90.png",
+        "images/eeaf7060abf8a6955a769ab3fc4c0adee4217bca60325e7a45a8a43c9919eb11.png",
+        "images/b4b39b3251b7bb576cf8a10a5edf1e2caac896c57a0111a410d51a0e6ea56b8e.png"
+      ]
+    },
+    "en_US": {
+      "title": "X",
+      "developer": "X Corp.",
+      "description": "Welcome to X, your trusted digital town square, where conversations unfold in real time, and the world connects through breaking news, live events, podcasts, and everything in between. Whether you're passionate about sports, tech, music, or politics, X is your front-row seat to what’s happening across the globe.<br><br>X isn’t just another social media app, it’s the ultimate destination for staying well informed, sharing ideas, and building communities. With X, you’re always in the loop with relevant trending topics and breaking news, delivered instantly to your screen, raw and unfiltered. And when you want deeper context, Grok, the AI assistant powered by X’s real-time data, can explain posts, summarize trends, and help you stay on top of what’s happening.<br><br>What You Can Do on X:<br>• Follow breaking news from around the world before it hits the headlines, and stay ahead of the curve with real-time updates on trending topics and viral conversations.<br><br>• Post your thoughts, photos, and videos with a global community. Join millions of users in shaping public dialogue across social, cultural, and political conversations.<br><br>• Discover Grok, the AI assistant powered by X’s real-time data. You can ask Grok to summarize trending news, explain videos, or give you more context about posts.<br><br>• Stream live video or go live with Spaces, our audio feature that enables you to host discussions, hold interviews, or start your next live podcast. Whether you're streaming a concert, a live game, or your thoughts on a hot topic, X keeps your audience engaged.<br><br>• Watch videos: from live breaking news and sports clips to podcasts and gaming sessions that last up to 3 hours long. Many of the world’s leading voices, in comedy, gaming, podcasting, and politics, all share their content on X.<br><br>• Connect and chat privately with friends, followers, customers, or collaborators through Direct Messages.<br><br>• Join and build communities tailored to your interests: from sports news, gaming, entertainment, crypto, entrepreneurship, tech, and more.<br><br>• Subscribe to X Premium to unlock exclusive features like a blue checkmark, boosted visibility, prioritized replies, fewer ads, longer videos, and post editing. X Premium also gives you access to creator revenue sharing and the ability to offer exclusive content to subscribers.<br><br>Why X?<br>In a world of constant change, X is your real-time source to stay ahead of the curve, connect with people, and explore diverse perspectives. From breaking live news and trending memes to top podcasts and live streams from your favorite creators, X brings it all together in one powerful social experience.",
+      "shortDescription": "Breaking News & Social Media | Fully Rebuilt for Android",
+      "versionName": "12.48.1-prod.01",
+      "updatedDate": "2026-12-02",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.twitter.android",
+      "changelog": null,
+      "icon": "images/6acb6d70faed238b0594ad81240870a7854847537e4c740beb8cd2bc28f3b2ee.jpg",
+      "screenshots": [
+        "images/d845fa0381f6c668310adc99459011b7c322f8436951d98df10ebf0c727158e2.jpg",
+        "images/e65953f3e743261e340de98366055c8f68ee08d8db994cd4bf2d3b9c9a48543f.jpg",
+        "images/2796cb829f96a427ce798b6191b8471552c6f86076bc5a2a1b240874b04a9679.jpg",
+        "images/c7496d84d9ab75f61b7b6febef275175abc901125bfa335eeb1e0d95cfbb1d5e.jpg",
+        "images/66fbad6f4662924073bfa6a51f179c63c20a6922fff9811bbe07c44971cf1e30.jpg",
+        "images/1cb424d6f1d9f039e3b759249ecb6fe4e56bb1b2e9facd7161fb845c323d01f2.jpg",
+        "images/66ca00f6c40d1d583f052505b3c2c32e383c1ea1cc3cbf4d57d94cb92706d20c.jpg",
+        "images/db10885ba145331d4805877470e1e9f4df69dc7752aec37037d37d3738aa71dc.jpg"
+      ]
+    }
+  },
+  "changelogHistory": {
+    "ru_RU": [],
+    "en_US": []
+  },
+  "imageSources": {
+    "https://play-lh.googleusercontent.com/IsLsCD4eLC2CYvlkgTI6Z5TROj0BJIBgUF7BZ5eliTzyyTjqG_mbofeG4kw2s7oG_JZMSi5ErLz_qsDi169C8w": "6acb6d70faed238b0594ad81240870a7854847537e4c740beb8cd2bc28f3b2ee.jpg",
+    "https://play-lh.googleusercontent.com/LzrAu9ZjsZ2UNSs15S1L9Tgo1MibXv0i7UMP7r-lNuLnhin9UdTAFuscVZj1qtN9KUYaDB6-PyK14KaFpROqm-s": "759c1d2c5bdd79abbaccad437cd8006a62913bf999373fc752354e16afc28538.png",
+    "https://play-lh.googleusercontent.com/RD0RLEJuNGXhSKgwmC7yZYfhZRX8PIDq-vfpsaGAvLWCK8W386uKWmgRhOmOB1MCpAsHJ6rkCMmCUcAWjiXx": "6c679799c2b6315c09a9a766d84df41e1e8025ed4d5bb7a278e2e3299a5f7557.png",
+    "https://play-lh.googleusercontent.com/r3ql4iNRtNaM30oQlEdwfuIkkKkVuf2pF5dvq8RJUZLsNPZN813r2tGbeyIBR5kWt_jHuHF_7zxwF4Yxnyzj-g": "766a293a630fbf3a854c69b6bf5ec025efe758c3b20d1d1fd8aa5b670e3894e5.png",
+    "https://play-lh.googleusercontent.com/t4KEPfI8v7BKmz4I3KINCRdlfrqnMrvNiKka95--ov8jEhJBB_5cdE_6-MVmPDH4GHLX70qVTcsY6Iwcpt2WcA": "cb423077de21e0148cf37fe8a3b1c170336e9c405d11d325e0b717c57a3a97a1.png",
+    "https://play-lh.googleusercontent.com/78Iffurq8cgLqIo6Jbjb3ABEWn5llDnAfo5OuLTMouBhemU28FZa1SwbKTTZe5ZgVgIwbBHUUN34fnYNVJf_VA": "76cef4c8fbd29e27329481f4f6c0f30fad7e71ff58340340d9099659745c3e90.png",
+    "https://play-lh.googleusercontent.com/Aoja-Ysp1zxCofF4mOdCzoxD0_Wwq6JD0Og6Ce0QbKAeRvM7FImgZqCRSrpt6eyejn4GE6mOT6KvhwZnwRcAeA": "eeaf7060abf8a6955a769ab3fc4c0adee4217bca60325e7a45a8a43c9919eb11.png",
+    "https://play-lh.googleusercontent.com/XaxQ4bsOcqtfDRRMFALVyK-gQGOToAaU017JLWy8AGRe1qgPynbrdcNhQDJ9sS6Mmu4u32eCLr8nhzdQsLsihA": "b4b39b3251b7bb576cf8a10a5edf1e2caac896c57a0111a410d51a0e6ea56b8e.png",
+    "https://play-lh.googleusercontent.com/PXX63tKqiGoMtysh7xR3W5yRXsxpb7aaF4J5Ab_TWzSnDrNd7_ImiUNWwfMsv9XG84KKREdKceJMJRCKXdX9PA": "d845fa0381f6c668310adc99459011b7c322f8436951d98df10ebf0c727158e2.jpg",
+    "https://play-lh.googleusercontent.com/DTs0D9-vZjf1VDXHf9XXWuYRpHtQno6T3UKG0eIgHzR0voVlVKRAKUFx_hrgy53aqDrCR6TIS0QSg8_S2TKcgA": "e65953f3e743261e340de98366055c8f68ee08d8db994cd4bf2d3b9c9a48543f.jpg",
+    "https://play-lh.googleusercontent.com/Mguow963EDJ_r8jz0dX9teZ46qxsQiCZuXXx0DJmpwTl8Kyf72NeL36yCBEJJwGImQDtIiJb8xf7d338i6bP": "2796cb829f96a427ce798b6191b8471552c6f86076bc5a2a1b240874b04a9679.jpg",
+    "https://play-lh.googleusercontent.com/VVIIhntWBDFRXKFojIezoSFBTogH7Kb6QnZS6S06cLS3baK6c4JHoYIbXS2qOSCTYBEn-LACLu2QG7XeBsCTHQ": "c7496d84d9ab75f61b7b6febef275175abc901125bfa335eeb1e0d95cfbb1d5e.jpg",
+    "https://play-lh.googleusercontent.com/mWXRgxr02NyZCBoZkV_aqm7OmPFbAX5boHZfPKm6czGSzO692dGTj1HFURzzSUj5Ut1LuFyGHwjOy9lfmBgquQ": "66fbad6f4662924073bfa6a51f179c63c20a6922fff9811bbe07c44971cf1e30.jpg",
+    "https://play-lh.googleusercontent.com/-h1Nb1OAt_2QtzKimFQJ1ghU959K3d2N44-HnrKgSEypCDshWaikcfGFrqmk9goppPICZhs58Z2hJjdDVniwFPs": "1cb424d6f1d9f039e3b759249ecb6fe4e56bb1b2e9facd7161fb845c323d01f2.jpg",
+    "https://play-lh.googleusercontent.com/6GAEzdWrUunYGR9WpFS2YjlzuWgBc1Ic9LVV98B6r0_3jh_amSSli-a_315p5sJ4zVIfKzA1UVuukYroPfFW": "66ca00f6c40d1d583f052505b3c2c32e383c1ea1cc3cbf4d57d94cb92706d20c.jpg",
+    "https://play-lh.googleusercontent.com/N1z5F-ydOQ_9oBX5SdMkLpxnyju9phTOY793kifhqpzld-JTBCb2i08yBOk366qQ8cgVHdR6zylS2Rg7ypr3KtA": "db10885ba145331d4805877470e1e9f4df69dc7752aec37037d37d3738aa71dc.jpg"
+  }
+}

@@ -121,7 +121,7 @@
         },
         "en_US": {
           "title": "Google Earth",
-          "shortDescription": "Examine the planet"
+          "shortDescription": "Work and collaborate with an interactive model of our world."
         }
       },
       "categories": [
@@ -1344,6 +1344,27 @@
       },
       "categories": [
         "tools"
+      ]
+    },
+    {
+      "package": "com.twitter.android",
+      "metadataPath": "apps/com.twitter.android/metadata.json",
+      "title": "X (Ранее Twitter)",
+      "developer": "X Corp.",
+      "icon": "apps/com.twitter.android/images/6acb6d70faed238b0594ad81240870a7854847537e4c740beb8cd2bc28f3b2ee.jpg",
+      "foreign_category": true,
+      "locales": {
+        "ru_RU": {
+          "title": "X (Ранее Twitter)",
+          "shortDescription": "Срочные Новости & Социальные Сети | Полное обновление для Android"
+        },
+        "en_US": {
+          "title": "X",
+          "shortDescription": "Breaking News & Social Media | Fully Rebuilt for Android"
+        }
+      },
+      "categories": [
+        "social"
       ]
     }
   ]

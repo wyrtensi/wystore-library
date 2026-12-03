@@ -9,40 +9,40 @@
       "description": "Новая версия сервиса \"Google Планета Земля\" позволяет самостоятельно или совместно с другими пользователями создавать собственные карты из любой точки мира. Взгляните на мир с высоты благодаря спутниковым снимкам высокого разрешения, посмотрите на 3D-рельеф и здания в сотнях городов и совершите путешествие по улицам и районам, используя возможности кругового обзора в Просмотре улиц.",
       "shortDescription": "Знакомство с планетой",
       "versionName": null,
-      "updatedDate": "2026-11-18",
+      "updatedDate": "2026-12-01",
       "playUrl": "https://play.google.com/store/apps/details?id=com.google.earth",
       "changelog": "Спасибо за использование сервиса \"Google Планета Земля\"! Эта версия отличается измененным интерфейсом, а также новыми функциями, позволяющими работать совместно с пользователями других устройств, создавать карты в любых условиях, а также добавлять на карты фотографии с камеры устройства.",
       "icon": "images/ea19697e082f9531fff13756d4f5787afe7c0f5c8384a1efd51112eed6364973.png",
       "screenshots": [
-        "images/2b926580c23ca7e22a5416eecc471adefda517f6ccfd8c1b26926148db4c7659.png",
-        "images/4a3c996666fcc5979c280e5933b9ae08a1d5f80671c1183203a9873817699071.png",
-        "images/9c9ce8c5052843caa417dcd3f66274ffa323b98b1c6ef7bc579f82c67787e003.png",
-        "images/0b550b86ee110c0496fca470919aa641c72920c456c2a308e66d82135d6efe11.png",
-        "images/4e1bbe9ac14eb818bf4bd49b60c9047473f59c8baeeb8e862273316e3d09163d.png",
-        "images/0f3bbbd5f3165be8f4689225152f64179bbadb7bb8520a676f86e3acdb3f1d0a.png",
-        "images/1a30c21f2feaf6ff9890bd2f5ad25b8dc5b7d66ee42f940e2e2b1b9b299d75f6.png",
-        "images/eba8e9cdae56336f2060a2053953d97b3e8c2f4802b770c5c0e901b8b5e9faf4.png"
+        "images/6e63086bfc993d870ae5bdf969a6f8e1ceecdfc8ce5be42dc075e8f084a4a59b.png",
+        "images/ba4431e660fb465851ca538773dfbd13ad2f99b4c14b5c29d7d033a22bac48f5.png",
+        "images/5a879b7f6a60c3ca3706a6a3deb06c7791ddd113788fc366dc61b44abf3f15ff.png",
+        "images/9039e01e49e0f31b1a319f17bdb0c72e00bb01deeadd4025e8a643af7ed22ebe.png",
+        "images/a8bc7377f7a76008b223a2807aad8f7e15d2166e14af64801665c49e3992c961.png",
+        "images/8dcb8fe11de3e70a272c1589286f691e8bf00bb95f8dd6440d235213d2b14e1a.png",
+        "images/e38fd6ca420f39686c9c3ce77d749a7e67583f221d30c56b28649fd0cd02e35f.png",
+        "images/34aaccae84b72eaf6e305fe984ac57b9738b8c5d241222901e97b10e443b1b50.png"
       ]
     },
     "en_US": {
       "title": "Google Earth",
       "developer": "Google LLC",
-      "description": "Create and collaborate on immersive, data-driven maps from anywhere, with the new Google Earth. See the world from above with high-resolution satellite imagery, explore 3D terrain and buildings in hundreds of cities, and dive in to streets and neighborhoods with Street View's 360° perspectives.",
-      "shortDescription": "Examine the planet",
+      "description": "Create map projects that turn imagery and information into stories your whole team can act on. Collaborate on a unified canvas where Google Earth’s imagery, data and tools, your own data, and stakeholders converge so you can move faster, together.<br><br>• Rich, fresh imagery: Make confident, real-world decisions using up-to-date and historical 3D imagery and Street View.<br><br>• Tools and data: Analyze any site remotely. Measure distances, assess terrain, track changes over time, and overlay key data layers—including zoning, climate, transportation, and infrastructure—in seconds.<br><br>• Weather: Plan field operations smarter by checking precipitation and temperature forecasts directly alongside your project area before committing crews, equipment, or materials.<br><br>• Cloud-based map projects: Build custom maps from anywhere, import your own geospatial data to visualize it on the globe and collaborate with stakeholders.<br><br>Some features, weather forecasts, and data layers are not available in all countries, cities, or plans.",
+      "shortDescription": "Work and collaborate with an interactive model of our world.",
       "versionName": null,
-      "updatedDate": "2026-11-18",
+      "updatedDate": "2026-12-01",
       "playUrl": "https://play.google.com/store/apps/details?id=com.google.earth",
       "changelog": "Now available: weather and site analysis on Google Earth. Plan ahead with 15-day and 24-hour precipitation and temperature forecasts powered by Google’s leading AI models, explore historical weather data layers, and analyze sites on the go with detect change, slope, contours, aspect, and cut and fill.",
       "icon": "images/ea19697e082f9531fff13756d4f5787afe7c0f5c8384a1efd51112eed6364973.png",
       "screenshots": [
-        "images/2b926580c23ca7e22a5416eecc471adefda517f6ccfd8c1b26926148db4c7659.png",
-        "images/4a3c996666fcc5979c280e5933b9ae08a1d5f80671c1183203a9873817699071.png",
-        "images/9c9ce8c5052843caa417dcd3f66274ffa323b98b1c6ef7bc579f82c67787e003.png",
-        "images/0b550b86ee110c0496fca470919aa641c72920c456c2a308e66d82135d6efe11.png",
-        "images/4e1bbe9ac14eb818bf4bd49b60c9047473f59c8baeeb8e862273316e3d09163d.png",
-        "images/0f3bbbd5f3165be8f4689225152f64179bbadb7bb8520a676f86e3acdb3f1d0a.png",
-        "images/1a30c21f2feaf6ff9890bd2f5ad25b8dc5b7d66ee42f940e2e2b1b9b299d75f6.png",
-        "images/eba8e9cdae56336f2060a2053953d97b3e8c2f4802b770c5c0e901b8b5e9faf4.png"
+        "images/6e63086bfc993d870ae5bdf969a6f8e1ceecdfc8ce5be42dc075e8f084a4a59b.png",
+        "images/ba4431e660fb465851ca538773dfbd13ad2f99b4c14b5c29d7d033a22bac48f5.png",
+        "images/5a879b7f6a60c3ca3706a6a3deb06c7791ddd113788fc366dc61b44abf3f15ff.png",
+        "images/9039e01e49e0f31b1a319f17bdb0c72e00bb01deeadd4025e8a643af7ed22ebe.png",
+        "images/a8bc7377f7a76008b223a2807aad8f7e15d2166e14af64801665c49e3992c961.png",
+        "images/8dcb8fe11de3e70a272c1589286f691e8bf00bb95f8dd6440d235213d2b14e1a.png",
+        "images/e38fd6ca420f39686c9c3ce77d749a7e67583f221d30c56b28649fd0cd02e35f.png",
+        "images/34aaccae84b72eaf6e305fe984ac57b9738b8c5d241222901e97b10e443b1b50.png"
       ]
     }
   },
@@ -61,6 +61,11 @@
       {
         "versionName": null,
         "updatedDate": "2026-11-18",
+        "text": "Спасибо за использование сервиса \"Google Планета Земля\"! Эта версия отличается измененным интерфейсом, а также новыми функциями, позволяющими работать совместно с пользователями других устройств, создавать карты в любых условиях, а также добавлять на карты фотографии с камеры устройства."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-01",
         "text": "Спасибо за использование сервиса \"Google Планета Земля\"! Эта версия отличается измененным интерфейсом, а также новыми функциями, позволяющими работать совместно с пользователями других устройств, создавать карты в любых условиях, а также добавлять на карты фотографии с камеры устройства."
       }
     ],
@@ -84,18 +89,23 @@
         "versionName": null,
         "updatedDate": "2026-11-18",
         "text": "Now available: weather and site analysis on Google Earth. Plan ahead with 15-day and 24-hour precipitation and temperature forecasts powered by Google’s leading AI models, explore historical weather data layers, and analyze sites on the go with detect change, slope, contours, aspect, and cut and fill."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-01",
+        "text": "Now available: weather and site analysis on Google Earth. Plan ahead with 15-day and 24-hour precipitation and temperature forecasts powered by Google’s leading AI models, explore historical weather data layers, and analyze sites on the go with detect change, slope, contours, aspect, and cut and fill."
       }
     ]
   },
   "imageSources": {
     "https://play-lh.googleusercontent.com/F1XopRE2Iz5J6RS8P4MxD3ERp71TvUxhTjbOLrGIYwkmos0JGTFZ54TQ-8fBJbWtK1XjCL_Md4GU_gpaD985_w": "ea19697e082f9531fff13756d4f5787afe7c0f5c8384a1efd51112eed6364973.png",
-    "https://play-lh.googleusercontent.com/Y79Ng_7Gty9SPii5ND6Oq8Lt6ioT96LE9D_uPiK0L2LkbGMmhIhQfq06pxr9zQvkwmaQ3voG8eQt3neoYLSnOw": "2b926580c23ca7e22a5416eecc471adefda517f6ccfd8c1b26926148db4c7659.png",
-    "https://play-lh.googleusercontent.com/1WNzM5sEfsVumLOOVpfert7ZvwaPdSMjnaQw65uQTk9Zunz1Af6Qe4zrGTGUORUlgwg9RsWqwWK3k8w2Jj06fF4": "4a3c996666fcc5979c280e5933b9ae08a1d5f80671c1183203a9873817699071.png",
-    "https://play-lh.googleusercontent.com/-85OxFJSA-SAdi-n4uFHQ-iUELTlWQF1PJ5ACVI48AFqchccHqNGVJGiU3JdLdA9dhLjG6hmx8OWRYLnczdt5A": "9c9ce8c5052843caa417dcd3f66274ffa323b98b1c6ef7bc579f82c67787e003.png",
-    "https://play-lh.googleusercontent.com/HHT2gST8T5oyNxE0sPaw4Q3yLNdv2E478h4Zy61pA_G7vyO-xZ27dpXKR0q60knck82GoaCQE0VIrZ94uY0j4g": "0b550b86ee110c0496fca470919aa641c72920c456c2a308e66d82135d6efe11.png",
-    "https://play-lh.googleusercontent.com/soYjNrumD-7y8lWZalhy5eJ9D4kAMF-eZwCoq2AVVLxEv0KWrpnieDfW7E2x31ndo-Tt2PDoQlA4jiUs1rpt": "4e1bbe9ac14eb818bf4bd49b60c9047473f59c8baeeb8e862273316e3d09163d.png",
-    "https://play-lh.googleusercontent.com/Er5PoLb-KQ_VG8LLmVYzn-PhdyKap9CJJdTWbTSCbjEV5J5SS9xIR9ancwF-cROeL786lRC5X7LBQrU9QQi04A": "0f3bbbd5f3165be8f4689225152f64179bbadb7bb8520a676f86e3acdb3f1d0a.png",
-    "https://play-lh.googleusercontent.com/sgGikUbnGz4ENKxj9z1wPUpnq62476p5GWggm4XBqFT0HR4BfX1b7uZod9IdHQO0McbjPGHA41AgZBm1k1KBTw": "1a30c21f2feaf6ff9890bd2f5ad25b8dc5b7d66ee42f940e2e2b1b9b299d75f6.png",
-    "https://play-lh.googleusercontent.com/VnmHGTE0Ggh6dMlaM4CfRG5Wm1dHE9jfsf5hHmUX0cUeQbbZoLa4k0qIG-fce0dNXI5qRPUM6harWBHEFJpJoA": "eba8e9cdae56336f2060a2053953d97b3e8c2f4802b770c5c0e901b8b5e9faf4.png"
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYhwg_liqdRIwpP4xwPFAR_kNpTh0atO99NDmUJ2WwolzmSDCBwmzm84LyQFXl0RPBYjoXc-nC7Bws8dcX_R9eDmDS7vNs": "6e63086bfc993d870ae5bdf969a6f8e1ceecdfc8ce5be42dc075e8f084a4a59b.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYUTiXKLTixbk3YRGk7u8diUfm4yZ4HWsZMJz3XGLPpYEIN-6BDESPm06w4S7MLPidiI9M31dvIA878-QzJGMb7PAuHmRQ": "ba4431e660fb465851ca538773dfbd13ad2f99b4c14b5c29d7d033a22bac48f5.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZAYMxMKW1FF7Ca5EyQ8C92z-N4Wk1eaFVNiSLFAFW4jAU1dO2kSRr8SPxjBGwX7TQB5-r4lwKO14i7gsHldCg1xj_JFtA": "5a879b7f6a60c3ca3706a6a3deb06c7791ddd113788fc366dc61b44abf3f15ff.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZn4Cq8lz-3htHsjbHgg3pAw91gYAMOcExAVurao1tSiXkfe6xWMhJAqdTHGkkkOdbLIgHpuRBFe9oiyBUCW3CKmdLRsBo": "9039e01e49e0f31b1a319f17bdb0c72e00bb01deeadd4025e8a643af7ed22ebe.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaZJ8Kr8JmGr4LxbPkPBJMFKBMjwK_WKAjPk7CJKd-DcHrM_5q1BrqF40L3KdmlDqxdLQeKQI6RWM8JlyaLemRIfrsOvDRV": "a8bc7377f7a76008b223a2807aad8f7e15d2166e14af64801665c49e3992c961.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ1gUlwwGZfhq33qdQ9k5iR9-H12rO1iRq62h92n-K_uCh1DVUqwFzypICfOiYffavzR2ItIntE05x6kcaqFAkHmRUWEg": "8dcb8fe11de3e70a272c1589286f691e8bf00bb95f8dd6440d235213d2b14e1a.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaljDsE5KYch2Z8kqfPLicoPP27QUIND70zMljClNIXzKX-Bo-ekx23hqZHpiUOnzElxXLoqV_XaGuni79mFl0FBXJ4DgM": "e38fd6ca420f39686c9c3ce77d749a7e67583f221d30c56b28649fd0cd02e35f.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaviAM5EB5cCba-er6FKrFv6hdkULuOWpBebP6tvE0PSzLVTWE5AuY8HxhKJQobhVsdpysq3C6IxFcqr_qQHI5eoXqCaA": "34aaccae84b72eaf6e305fe984ac57b9738b8c5d241222901e97b10e443b1b50.png"
   }
 }
