@@ -2498,16 +2498,16 @@
     {
       "artifacts": [
         {
-          "name": "cb9623aced891978dd107a272eb01901384cb11c56328f5c260b12230d025afb.apk",
-          "sha256": "cb9623aced891978dd107a272eb01901384cb11c56328f5c260b12230d025afb",
-          "size": 31703104,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/cb9623aced891978dd107a272eb01901384cb11c56328f5c260b12230d025afb.apk"
+          "name": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73.apk",
+          "sha256": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
+          "size": 21091091,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73.apk"
         },
         {
-          "name": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962.apk",
-          "sha256": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
-          "size": 31703348,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962.apk"
+          "name": "a0479fb8507900e1e19c6d84cf64558434ae83f86d3ee20d6d6e773c0e10d3c3.apk",
+          "sha256": "a0479fb8507900e1e19c6d84cf64558434ae83f86d3ee20d6d6e773c0e10d3c3",
+          "size": 21090847,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/a0479fb8507900e1e19c6d84cf64558434ae83f86d3ee20d6d6e773c0e10d3c3.apk"
         }
       ],
       "default_variant": "px_9a",
@@ -2515,16 +2515,16 @@
       "package": "cn.xender",
       "publication": {
         "catalog": {
-          "name": "catalog-628c927c1f408c579a4fbbc28e0802342e60b752fa5ca18b3feece422077d23d.json",
-          "sha256": "628c927c1f408c579a4fbbc28e0802342e60b752fa5ca18b3feece422077d23d",
+          "name": "catalog-4f55132cecae660a501899b0452410c18fa4842c058a0566f6bfb708a107d3b9.json",
+          "sha256": "4f55132cecae660a501899b0452410c18fa4842c058a0566f6bfb708a107d3b9",
           "size": 32105,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/catalog-628c927c1f408c579a4fbbc28e0802342e60b752fa5ca18b3feece422077d23d.json"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/catalog-4f55132cecae660a501899b0452410c18fa4842c058a0566f6bfb708a107d3b9.json"
         },
         "compat_manifest": {
-          "name": "manifest-77b1091e2c425d07861988ecdc899d3f5d030824f6ae12c33007f98de9f88e15.json",
-          "sha256": "77b1091e2c425d07861988ecdc899d3f5d030824f6ae12c33007f98de9f88e15",
+          "name": "manifest-b7cf747b1aa9e99c3ba8e0681e6ef2fb9a8b060cc388c1b4229a6a4ca48596ef.json",
+          "sha256": "b7cf747b1aa9e99c3ba8e0681e6ef2fb9a8b060cc388c1b4229a6a4ca48596ef",
           "size": 478,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/manifest-77b1091e2c425d07861988ecdc899d3f5d030824f6ae12c33007f98de9f88e15.json"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/manifest-b7cf747b1aa9e99c3ba8e0681e6ef2fb9a8b060cc388c1b4229a6a4ca48596ef.json"
         },
         "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/cn.xender-library",
         "tag": "cn.xender-library"
@@ -2588,7 +2588,7 @@
               "zh-TW"
             ],
             "locale": "en_US",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -2602,7 +2602,7 @@
           },
           "files": [
             {
-              "artifact": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
+              "artifact": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -2610,8 +2610,8 @@
           ],
           "id": "android12_arm64_en",
           "profile_fingerprint": "b46a053e2d89cdb497864cefc1b75ada16dd86f7ac9dceae3d8c6fcb5f69dbad",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -2670,7 +2670,7 @@
               "zh-TW"
             ],
             "locale": "ru_RU",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -2684,7 +2684,7 @@
           },
           "files": [
             {
-              "artifact": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
+              "artifact": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -2692,8 +2692,8 @@
           ],
           "id": "android12_arm64_ru",
           "profile_fingerprint": "5a2267b4736decfe804b29899f1f137060dde5906293c25dda370e1fe4ff3aad",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -2752,7 +2752,7 @@
               "zh-TW"
             ],
             "locale": "en_US",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -2766,7 +2766,7 @@
           },
           "files": [
             {
-              "artifact": "cb9623aced891978dd107a272eb01901384cb11c56328f5c260b12230d025afb",
+              "artifact": "a0479fb8507900e1e19c6d84cf64558434ae83f86d3ee20d6d6e773c0e10d3c3",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -2774,8 +2774,8 @@
           ],
           "id": "android12_armv7_en",
           "profile_fingerprint": "1108100f0f480b96380a24c7d638f15618c82cb6ddff7cc0ee3295e3cd5bd145",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -2834,7 +2834,7 @@
               "zh-TW"
             ],
             "locale": "ru_RU",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -2848,7 +2848,7 @@
           },
           "files": [
             {
-              "artifact": "cb9623aced891978dd107a272eb01901384cb11c56328f5c260b12230d025afb",
+              "artifact": "a0479fb8507900e1e19c6d84cf64558434ae83f86d3ee20d6d6e773c0e10d3c3",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -2856,8 +2856,8 @@
           ],
           "id": "android12_armv7_ru",
           "profile_fingerprint": "2830283704806e77a6c06ecc8a4f0d5a9d2ac823a35a01347263e15e315f04ee",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -2916,7 +2916,7 @@
               "zh-TW"
             ],
             "locale": "en_US",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -2930,7 +2930,7 @@
           },
           "files": [
             {
-              "artifact": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
+              "artifact": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -2938,8 +2938,8 @@
           ],
           "id": "android13_arm64_en",
           "profile_fingerprint": "92895fa7549b617587b8424e0e13ffcf98fbd5405e01fd2e28a133568ac1633d",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -2998,7 +2998,7 @@
               "zh-TW"
             ],
             "locale": "ru_RU",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3012,7 +3012,7 @@
           },
           "files": [
             {
-              "artifact": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
+              "artifact": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3020,8 +3020,8 @@
           ],
           "id": "android13_arm64_ru",
           "profile_fingerprint": "b23f7adb65a6a5f447ff8185436c3502b6fc52d5bded813093149ee9f2c00e35",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3080,7 +3080,7 @@
               "zh-TW"
             ],
             "locale": "en_US",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3094,7 +3094,7 @@
           },
           "files": [
             {
-              "artifact": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
+              "artifact": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3102,8 +3102,8 @@
           ],
           "id": "android13_x86_64_en",
           "profile_fingerprint": "f4d3e6dd6e6f38ccfa491eb8bd9a2838da32b208aa1a87033ff85cf96973fdec",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3162,7 +3162,7 @@
               "zh-TW"
             ],
             "locale": "ru_RU",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3176,7 +3176,7 @@
           },
           "files": [
             {
-              "artifact": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
+              "artifact": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3184,8 +3184,8 @@
           ],
           "id": "android13_x86_64_ru",
           "profile_fingerprint": "b8b764e9a5c9d8ca06ede89547ee24fd1cbfe9b4b9a03363cd728e0e49d09163",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3244,7 +3244,7 @@
               "zh-TW"
             ],
             "locale": "en_US",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3258,7 +3258,7 @@
           },
           "files": [
             {
-              "artifact": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
+              "artifact": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3266,8 +3266,8 @@
           ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3326,7 +3326,7 @@
               "zh-TW"
             ],
             "locale": "ru_RU",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3340,7 +3340,7 @@
           },
           "files": [
             {
-              "artifact": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
+              "artifact": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3348,8 +3348,8 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3408,7 +3408,7 @@
               "zh-TW"
             ],
             "locale": "en_US",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3422,7 +3422,7 @@
           },
           "files": [
             {
-              "artifact": "cb9623aced891978dd107a272eb01901384cb11c56328f5c260b12230d025afb",
+              "artifact": "a0479fb8507900e1e19c6d84cf64558434ae83f86d3ee20d6d6e773c0e10d3c3",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3430,8 +3430,8 @@
           ],
           "id": "android9_arm64_en",
           "profile_fingerprint": "be05300b1a1a01b7e63da9d8df1e2a5c558be09f3dee7b831bf4b63aae2344d2",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3490,7 +3490,7 @@
               "zh-TW"
             ],
             "locale": "ru_RU",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3504,7 +3504,7 @@
           },
           "files": [
             {
-              "artifact": "cb9623aced891978dd107a272eb01901384cb11c56328f5c260b12230d025afb",
+              "artifact": "a0479fb8507900e1e19c6d84cf64558434ae83f86d3ee20d6d6e773c0e10d3c3",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3512,8 +3512,8 @@
           ],
           "id": "android9_arm64_ru",
           "profile_fingerprint": "dd34bd49045a6d0eb1f4351ab95578fcb34ec50f82213af3ee6a03de1fe039e0",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3572,7 +3572,7 @@
               "zh-TW"
             ],
             "locale": "en_US",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3586,7 +3586,7 @@
           },
           "files": [
             {
-              "artifact": "cb9623aced891978dd107a272eb01901384cb11c56328f5c260b12230d025afb",
+              "artifact": "a0479fb8507900e1e19c6d84cf64558434ae83f86d3ee20d6d6e773c0e10d3c3",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3594,8 +3594,8 @@
           ],
           "id": "legacy_arm64_en",
           "profile_fingerprint": "91cc26493d11810c8f04a37fa03497e556be1c6f73d130483d3b2e630e9eb103",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3654,7 +3654,7 @@
               "zh-TW"
             ],
             "locale": "ru_RU",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3668,7 +3668,7 @@
           },
           "files": [
             {
-              "artifact": "cb9623aced891978dd107a272eb01901384cb11c56328f5c260b12230d025afb",
+              "artifact": "a0479fb8507900e1e19c6d84cf64558434ae83f86d3ee20d6d6e773c0e10d3c3",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3676,8 +3676,8 @@
           ],
           "id": "legacy_arm64_ru",
           "profile_fingerprint": "bfc545382d85cca26a12ac52510dd69a78e2ce333b19b9408988e24334789e2f",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3736,7 +3736,7 @@
               "zh-TW"
             ],
             "locale": "en_US",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3750,7 +3750,7 @@
           },
           "files": [
             {
-              "artifact": "cb9623aced891978dd107a272eb01901384cb11c56328f5c260b12230d025afb",
+              "artifact": "a0479fb8507900e1e19c6d84cf64558434ae83f86d3ee20d6d6e773c0e10d3c3",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3758,8 +3758,8 @@
           ],
           "id": "legacy_armv7_en",
           "profile_fingerprint": "1f5a19af795b870baa8e348fa48d82820cba897cc1c70306b1e226abc03ee70f",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3818,7 +3818,7 @@
               "zh-TW"
             ],
             "locale": "ru_RU",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3832,7 +3832,7 @@
           },
           "files": [
             {
-              "artifact": "cb9623aced891978dd107a272eb01901384cb11c56328f5c260b12230d025afb",
+              "artifact": "a0479fb8507900e1e19c6d84cf64558434ae83f86d3ee20d6d6e773c0e10d3c3",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3840,8 +3840,8 @@
           ],
           "id": "legacy_armv7_ru",
           "profile_fingerprint": "fb82da1b9fa1adfaa332d706e4394923030e10da3946fc4fcdb6aca3aee91c2a",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3900,7 +3900,7 @@
               "zh-TW"
             ],
             "locale": "ru_RU",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3914,7 +3914,7 @@
           },
           "files": [
             {
-              "artifact": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
+              "artifact": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -3922,8 +3922,8 @@
           ],
           "id": "modern_arm64_ru",
           "profile_fingerprint": "8734ac74040962198bd5e0567097587d4f22b8fe3462affeee816dc3a1d50af2",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         },
         {
           "certificate_sha256": [
@@ -3982,7 +3982,7 @@
               "zh-TW"
             ],
             "locale": "en_US",
-            "min_sdk": 23,
+            "min_sdk": 24,
             "native_abis": [
               "arm64-v8a",
               "armeabi-v7a",
@@ -3996,7 +3996,7 @@
           },
           "files": [
             {
-              "artifact": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
+              "artifact": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -4004,8 +4004,8 @@
           ],
           "id": "px_9a",
           "profile_fingerprint": "70530b19b4e8d093ad7860d9d1ff917dfa84e4d573e9029207a5318e786be551",
-          "version_code": 1000310,
-          "version_name": "19.0.0.prime"
+          "version_code": 1000320,
+          "version_name": "19.5.0.prime"
         }
       ]
     },
@@ -86068,26 +86068,26 @@
     {
       "assets": [
         {
-          "name": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962.apk",
+          "name": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73.apk",
           "role": "base",
-          "sha256": "e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962",
-          "size": 31703348,
+          "sha256": "66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73",
+          "size": 21091091,
           "split": "",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/e205201d0593e5c370d3b1b659e98289eb8370b02a6c11f953120fd4381cb962.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/66b45bee6338056ec6ee5033dfe12917e9e9adcd8c73b0aa7d1b41e42e0afb73.apk"
         }
       ],
       "certificate_sha256": [
         "2dc51edb11905e74e712c123b42ce8ad6f623687d912eb051f14116646ef9ab3"
       ],
-      "manifest_sha256": "77b1091e2c425d07861988ecdc899d3f5d030824f6ae12c33007f98de9f88e15",
+      "manifest_sha256": "b7cf747b1aa9e99c3ba8e0681e6ef2fb9a8b060cc388c1b4229a6a4ca48596ef",
       "manifest_size": 478,
-      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/manifest-77b1091e2c425d07861988ecdc899d3f5d030824f6ae12c33007f98de9f88e15.json",
+      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/manifest-b7cf747b1aa9e99c3ba8e0681e6ef2fb9a8b060cc388c1b4229a6a4ca48596ef.json",
       "metadata_url": "https://raw.githubusercontent.com/wyrtensi/wystore-library/main/library/apps/cn.xender/metadata.json",
       "package": "cn.xender",
       "profile": "px_9a",
       "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/cn.xender-library",
-      "version_code": 1000310,
-      "version_name": "19.0.0.prime"
+      "version_code": 1000320,
+      "version_name": "19.5.0.prime"
     },
     {
       "assets": [
