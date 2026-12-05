@@ -32999,12 +32999,6 @@
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/02d5cfd614e196a079914dff49abbb864bcf858e9f86064294ce4ae3a7bf5464.apk"
         },
         {
-          "name": "053f482bf0d5b02b062e644eadad84154145211eb5ea2f53b4203920ea35846d.apk",
-          "sha256": "053f482bf0d5b02b062e644eadad84154145211eb5ea2f53b4203920ea35846d",
-          "size": 1310930,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/053f482bf0d5b02b062e644eadad84154145211eb5ea2f53b4203920ea35846d.apk"
-        },
-        {
           "name": "088014c6974a9b478b0e960df75c3dd7d36704a1c7e8e4ec45c7072becfc087e.apk",
           "sha256": "088014c6974a9b478b0e960df75c3dd7d36704a1c7e8e4ec45c7072becfc087e",
           "size": 64310679,
@@ -33047,6 +33041,18 @@
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/2ed0040bb1ccfc816e3957788d4d46ec975f77113c400df15c7b5ed30815024b.apk"
         },
         {
+          "name": "3ac8434fa4d6da81ed0ee4275bba2e065f889ea1d0de3b0017b6e48c5fb573a1.apk",
+          "sha256": "3ac8434fa4d6da81ed0ee4275bba2e065f889ea1d0de3b0017b6e48c5fb573a1",
+          "size": 334449,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/3ac8434fa4d6da81ed0ee4275bba2e065f889ea1d0de3b0017b6e48c5fb573a1.apk"
+        },
+        {
+          "name": "4e9be15484c2b8c451818816ff1d2c4093f7f1aa387051e05948e6e0dbfa51b6.apk",
+          "sha256": "4e9be15484c2b8c451818816ff1d2c4093f7f1aa387051e05948e6e0dbfa51b6",
+          "size": 1310930,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/4e9be15484c2b8c451818816ff1d2c4093f7f1aa387051e05948e6e0dbfa51b6.apk"
+        },
+        {
           "name": "605cd08a48190e3d6153b9e151c444c018c96f57a5a7e938b08ef94c0bf1cbca.apk",
           "sha256": "605cd08a48190e3d6153b9e151c444c018c96f57a5a7e938b08ef94c0bf1cbca",
           "size": 835794,
@@ -33087,6 +33093,18 @@
           "sha256": "dd63588286e1420759b04e7d36d2c6860c4b5bdc622710c49afe3f9a09bd55b7",
           "size": 277105,
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/dd63588286e1420759b04e7d36d2c6860c4b5bdc622710c49afe3f9a09bd55b7.apk"
+        },
+        {
+          "name": "f2cb848c2d8fb9fae23e9a9af63f064e847c096d04cf42929404af9adeee556a.apk",
+          "sha256": "f2cb848c2d8fb9fae23e9a9af63f064e847c096d04cf42929404af9adeee556a",
+          "size": 64310679,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/f2cb848c2d8fb9fae23e9a9af63f064e847c096d04cf42929404af9adeee556a.apk"
+        },
+        {
+          "name": "f3c1a8108f3f630e89d416ea367e1aa2c2cdb17b8ea40a9a51697b2f84267f7f.apk",
+          "sha256": "f3c1a8108f3f630e89d416ea367e1aa2c2cdb17b8ea40a9a51697b2f84267f7f",
+          "size": 4998013,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/f3c1a8108f3f630e89d416ea367e1aa2c2cdb17b8ea40a9a51697b2f84267f7f.apk"
         }
       ],
       "default_variant": "px_9a",
@@ -33094,10 +33112,10 @@
       "package": "com.fitbit.FitbitMobile",
       "publication": {
         "catalog": {
-          "name": "catalog-2c64682d5edd04736948de28c1d1de4579b2acd1aa54f27ac28c9b9406ea9f50.json",
-          "sha256": "2c64682d5edd04736948de28c1d1de4579b2acd1aa54f27ac28c9b9406ea9f50",
-          "size": 28706,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/catalog-2c64682d5edd04736948de28c1d1de4579b2acd1aa54f27ac28c9b9406ea9f50.json"
+          "name": "catalog-425618fe5073d4d38f6a64a766101848da98371cf1dde859380669aa3e0cd838.json",
+          "sha256": "425618fe5073d4d38f6a64a766101848da98371cf1dde859380669aa3e0cd838",
+          "size": 29858,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/catalog-425618fe5073d4d38f6a64a766101848da98371cf1dde859380669aa3e0cd838.json"
         },
         "compat_manifest": {
           "name": "manifest-17629a910d840399c720c9daac322ec4c16fa9c47ea1a8ec7071349d22230ee4.json",
@@ -33268,25 +33286,25 @@
           },
           "files": [
             {
-              "artifact": "088014c6974a9b478b0e960df75c3dd7d36704a1c7e8e4ec45c7072becfc087e",
+              "artifact": "f2cb848c2d8fb9fae23e9a9af63f064e847c096d04cf42929404af9adeee556a",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "180c23e044eb8e74bd2848f9f21c7ba114d7e87f4b63e5c902571d5a56481586",
+              "artifact": "f3c1a8108f3f630e89d416ea367e1aa2c2cdb17b8ea40a9a51697b2f84267f7f",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "053f482bf0d5b02b062e644eadad84154145211eb5ea2f53b4203920ea35846d",
+              "artifact": "4e9be15484c2b8c451818816ff1d2c4093f7f1aa387051e05948e6e0dbfa51b6",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "1bb577cba1cdcd24b3a7d3017617f14e76597f690e911809f49c6a203aeea0f3",
+              "artifact": "3ac8434fa4d6da81ed0ee4275bba2e065f889ea1d0de3b0017b6e48c5fb573a1",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -33294,8 +33312,8 @@
           ],
           "id": "android12_arm64_ru",
           "profile_fingerprint": "5a2267b4736decfe804b29899f1f137060dde5906293c25dda370e1fe4ff3aad",
-          "version_code": 1104148453,
-          "version_name": "5.13.1.health-mobile-1104148453-1030731843"
+          "version_code": 1104148458,
+          "version_name": "5.13.1.health-mobile-1104148458-1031124913"
         },
         {
           "certificate_scope": {
