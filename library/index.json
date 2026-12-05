@@ -37310,16 +37310,16 @@
     {
       "artifacts": [
         {
+          "name": "05056953c440a9da3c12c7cd1703cf97e5e3a9544a6c6fa876d0032bbf8fe9d2.apk",
+          "sha256": "05056953c440a9da3c12c7cd1703cf97e5e3a9544a6c6fa876d0032bbf8fe9d2",
+          "size": 14521291,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/05056953c440a9da3c12c7cd1703cf97e5e3a9544a6c6fa876d0032bbf8fe9d2.apk"
+        },
+        {
           "name": "1bc3502ee2a493a37160501c1ae104ebecbb6021f78e669fc74a45c33256a64c.apk",
           "sha256": "1bc3502ee2a493a37160501c1ae104ebecbb6021f78e669fc74a45c33256a64c",
           "size": 406814,
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/1bc3502ee2a493a37160501c1ae104ebecbb6021f78e669fc74a45c33256a64c.apk"
-        },
-        {
-          "name": "327a0ebb77f4a0732a254b917ca01f08ef98c2edeb698c1795587894bbd2c76e.apk",
-          "sha256": "327a0ebb77f4a0732a254b917ca01f08ef98c2edeb698c1795587894bbd2c76e",
-          "size": 1807692,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/327a0ebb77f4a0732a254b917ca01f08ef98c2edeb698c1795587894bbd2c76e.apk"
         },
         {
           "name": "3ad20b35924ae4bf3dda105947f4ae892aa3de42086c9bf910a251e1ab3be224.apk",
@@ -37338,6 +37338,30 @@
           "sha256": "6d127cd2b831f9a5e450611b824464b5f2460390ead5b5a3dff1636723938833",
           "size": 65112373,
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/6d127cd2b831f9a5e450611b824464b5f2460390ead5b5a3dff1636723938833.apk"
+        },
+        {
+          "name": "7568073d3712bba35bece9205aace3eb266ea28f90ce6ffe4d9aea66d42aac74.apk",
+          "sha256": "7568073d3712bba35bece9205aace3eb266ea28f90ce6ffe4d9aea66d42aac74",
+          "size": 1819980,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/7568073d3712bba35bece9205aace3eb266ea28f90ce6ffe4d9aea66d42aac74.apk"
+        },
+        {
+          "name": "7aae1da2c6e97e9c7c0c07f5567a91c41014e928a77044089b11598b604286d9.apk",
+          "sha256": "7aae1da2c6e97e9c7c0c07f5567a91c41014e928a77044089b11598b604286d9",
+          "size": 66886503,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/7aae1da2c6e97e9c7c0c07f5567a91c41014e928a77044089b11598b604286d9.apk"
+        },
+        {
+          "name": "7cea256e7cfdc090a190a8968b99d99952231c19ae41775dc80a72205960b3b1.apk",
+          "sha256": "7cea256e7cfdc090a190a8968b99d99952231c19ae41775dc80a72205960b3b1",
+          "size": 419102,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/7cea256e7cfdc090a190a8968b99d99952231c19ae41775dc80a72205960b3b1.apk"
+        },
+        {
+          "name": "90e8b8ef6c6e902d39b5e5da33b6d3f35f50e8451482422a51b123773d914c80.apk",
+          "sha256": "90e8b8ef6c6e902d39b5e5da33b6d3f35f50e8451482422a51b123773d914c80",
+          "size": 2095449,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/90e8b8ef6c6e902d39b5e5da33b6d3f35f50e8451482422a51b123773d914c80.apk"
         },
         {
           "name": "988721285b8ef30179d910bc4845a8bab0044a1fa74bf078c0b0ee49daaf25b3.apk",
@@ -37376,10 +37400,28 @@
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/d6a5dc4d964e8c95a7503def9b17f63a5e4c2578a99d5f01762381defe4e2626.apk"
         },
         {
+          "name": "dc4163f7e89e4237e0537338a21f7c0f67421a38caf84eadbad251ae47ad3b42.apk",
+          "sha256": "dc4163f7e89e4237e0537338a21f7c0f67421a38caf84eadbad251ae47ad3b42",
+          "size": 65399655,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/dc4163f7e89e4237e0537338a21f7c0f67421a38caf84eadbad251ae47ad3b42.apk"
+        },
+        {
+          "name": "e60cb55de638efd9275459cb595431d4d3ea3d8a3e4d7651fec578817aacec8e.apk",
+          "sha256": "e60cb55de638efd9275459cb595431d4d3ea3d8a3e4d7651fec578817aacec8e",
+          "size": 353566,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/e60cb55de638efd9275459cb595431d4d3ea3d8a3e4d7651fec578817aacec8e.apk"
+        },
+        {
           "name": "eae78dc5b942fb9010d42836d1016c4180b8287004da0d55bd9ee69bd7440395.apk",
           "sha256": "eae78dc5b942fb9010d42836d1016c4180b8287004da0d55bd9ee69bd7440395",
           "size": 1803596,
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/eae78dc5b942fb9010d42836d1016c4180b8287004da0d55bd9ee69bd7440395.apk"
+        },
+        {
+          "name": "f715bea9ca749fbed241386ad95ec57cf78e3bc5cd9d5bd163460350a71e68e6.apk",
+          "sha256": "f715bea9ca749fbed241386ad95ec57cf78e3bc5cd9d5bd163460350a71e68e6",
+          "size": 14521291,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/f715bea9ca749fbed241386ad95ec57cf78e3bc5cd9d5bd163460350a71e68e6.apk"
         },
         {
           "name": "fb17d47f0cd0f46fa7d071f27c186402dfd0ce86fdddb9f55dfff0469db3aed7.apk",
@@ -37393,16 +37435,16 @@
       "package": "com.google.android.apps.chromecast.app",
       "publication": {
         "catalog": {
-          "name": "catalog-9a781094b36820361c75da8f3f4969bcb40b990a876a3bb61e53d78238422e08.json",
-          "sha256": "9a781094b36820361c75da8f3f4969bcb40b990a876a3bb61e53d78238422e08",
-          "size": 49553,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/catalog-9a781094b36820361c75da8f3f4969bcb40b990a876a3bb61e53d78238422e08.json"
+          "name": "catalog-cdbb4d1e4ed091145a93a41b4758a96de2c90b7fdd82f9a5fa77eb14c070d93c.json",
+          "sha256": "cdbb4d1e4ed091145a93a41b4758a96de2c90b7fdd82f9a5fa77eb14c070d93c",
+          "size": 52348,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/catalog-cdbb4d1e4ed091145a93a41b4758a96de2c90b7fdd82f9a5fa77eb14c070d93c.json"
         },
         "compat_manifest": {
-          "name": "manifest-916481615d6033251ec3490d1a1637d17328ce9a828fcc06a95bffce3f583735.json",
-          "sha256": "916481615d6033251ec3490d1a1637d17328ce9a828fcc06a95bffce3f583735",
+          "name": "manifest-279af62c8e5e7d47fafcbc11581cbf602c8daa04c76e17a3a15a5a4103bbc98f.json",
+          "sha256": "279af62c8e5e7d47fafcbc11581cbf602c8daa04c76e17a3a15a5a4103bbc98f",
           "size": 1355,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/manifest-916481615d6033251ec3490d1a1637d17328ce9a828fcc06a95bffce3f583735.json"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/manifest-279af62c8e5e7d47fafcbc11581cbf602c8daa04c76e17a3a15a5a4103bbc98f.json"
         },
         "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.google.android.apps.chromecast.app-library",
         "tag": "com.google.android.apps.chromecast.app-library"
@@ -37527,25 +37569,25 @@
           },
           "files": [
             {
-              "artifact": "3bd7eb84d67975a73008bb8940d607d81901ef8add15f487ea3955794cc1a431",
+              "artifact": "7aae1da2c6e97e9c7c0c07f5567a91c41014e928a77044089b11598b604286d9",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "c7ec112f71d41feb57562b01eb9931c9f0d03045272eb8ab060eb586e246d9e8",
+              "artifact": "05056953c440a9da3c12c7cd1703cf97e5e3a9544a6c6fa876d0032bbf8fe9d2",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "327a0ebb77f4a0732a254b917ca01f08ef98c2edeb698c1795587894bbd2c76e",
+              "artifact": "7568073d3712bba35bece9205aace3eb266ea28f90ce6ffe4d9aea66d42aac74",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "1bc3502ee2a493a37160501c1ae104ebecbb6021f78e669fc74a45c33256a64c",
+              "artifact": "7cea256e7cfdc090a190a8968b99d99952231c19ae41775dc80a72205960b3b1",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -37553,8 +37595,8 @@
           ],
           "id": "android12_arm64_ru",
           "profile_fingerprint": "5a2267b4736decfe804b29899f1f137060dde5906293c25dda370e1fe4ff3aad",
-          "version_code": 30593228,
-          "version_name": "4.39.10.1"
+          "version_code": 30596140,
+          "version_name": "4.41.28.1"
         },
         {
           "certificate_scope": {
@@ -39251,25 +39293,25 @@
           },
           "files": [
             {
-              "artifact": "6d127cd2b831f9a5e450611b824464b5f2460390ead5b5a3dff1636723938833",
+              "artifact": "dc4163f7e89e4237e0537338a21f7c0f67421a38caf84eadbad251ae47ad3b42",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "988721285b8ef30179d910bc4845a8bab0044a1fa74bf078c0b0ee49daaf25b3",
+              "artifact": "f715bea9ca749fbed241386ad95ec57cf78e3bc5cd9d5bd163460350a71e68e6",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "fb17d47f0cd0f46fa7d071f27c186402dfd0ce86fdddb9f55dfff0469db3aed7",
+              "artifact": "90e8b8ef6c6e902d39b5e5da33b6d3f35f50e8451482422a51b123773d914c80",
               "original_name": "split_config.en.apk",
               "role": "split",
               "split": "config.en"
             },
             {
-              "artifact": "d6a5dc4d964e8c95a7503def9b17f63a5e4c2578a99d5f01762381defe4e2626",
+              "artifact": "e60cb55de638efd9275459cb595431d4d3ea3d8a3e4d7651fec578817aacec8e",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -39277,8 +39319,8 @@
           ],
           "id": "px_9a",
           "profile_fingerprint": "70530b19b4e8d093ad7860d9d1ff917dfa84e4d573e9029207a5318e786be551",
-          "version_code": 30593228,
-          "version_name": "4.39.10.1"
+          "version_code": 30596140,
+          "version_name": "4.41.28.1"
         }
       ]
     },
@@ -87222,36 +87264,36 @@
     {
       "assets": [
         {
-          "name": "6d127cd2b831f9a5e450611b824464b5f2460390ead5b5a3dff1636723938833.apk",
+          "name": "dc4163f7e89e4237e0537338a21f7c0f67421a38caf84eadbad251ae47ad3b42.apk",
           "role": "base",
-          "sha256": "6d127cd2b831f9a5e450611b824464b5f2460390ead5b5a3dff1636723938833",
-          "size": 65112373,
+          "sha256": "dc4163f7e89e4237e0537338a21f7c0f67421a38caf84eadbad251ae47ad3b42",
+          "size": 65399655,
           "split": "",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/6d127cd2b831f9a5e450611b824464b5f2460390ead5b5a3dff1636723938833.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/dc4163f7e89e4237e0537338a21f7c0f67421a38caf84eadbad251ae47ad3b42.apk"
         },
         {
-          "name": "988721285b8ef30179d910bc4845a8bab0044a1fa74bf078c0b0ee49daaf25b3.apk",
+          "name": "f715bea9ca749fbed241386ad95ec57cf78e3bc5cd9d5bd163460350a71e68e6.apk",
           "role": "split",
-          "sha256": "988721285b8ef30179d910bc4845a8bab0044a1fa74bf078c0b0ee49daaf25b3",
-          "size": 14275531,
+          "sha256": "f715bea9ca749fbed241386ad95ec57cf78e3bc5cd9d5bd163460350a71e68e6",
+          "size": 14521291,
           "split": "config.arm64_v8a",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/988721285b8ef30179d910bc4845a8bab0044a1fa74bf078c0b0ee49daaf25b3.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/f715bea9ca749fbed241386ad95ec57cf78e3bc5cd9d5bd163460350a71e68e6.apk"
         },
         {
-          "name": "fb17d47f0cd0f46fa7d071f27c186402dfd0ce86fdddb9f55dfff0469db3aed7.apk",
+          "name": "90e8b8ef6c6e902d39b5e5da33b6d3f35f50e8451482422a51b123773d914c80.apk",
           "role": "split",
-          "sha256": "fb17d47f0cd0f46fa7d071f27c186402dfd0ce86fdddb9f55dfff0469db3aed7",
-          "size": 2083161,
+          "sha256": "90e8b8ef6c6e902d39b5e5da33b6d3f35f50e8451482422a51b123773d914c80",
+          "size": 2095449,
           "split": "config.en",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/fb17d47f0cd0f46fa7d071f27c186402dfd0ce86fdddb9f55dfff0469db3aed7.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/90e8b8ef6c6e902d39b5e5da33b6d3f35f50e8451482422a51b123773d914c80.apk"
         },
         {
-          "name": "d6a5dc4d964e8c95a7503def9b17f63a5e4c2578a99d5f01762381defe4e2626.apk",
+          "name": "e60cb55de638efd9275459cb595431d4d3ea3d8a3e4d7651fec578817aacec8e.apk",
           "role": "split",
-          "sha256": "d6a5dc4d964e8c95a7503def9b17f63a5e4c2578a99d5f01762381defe4e2626",
-          "size": 341278,
+          "sha256": "e60cb55de638efd9275459cb595431d4d3ea3d8a3e4d7651fec578817aacec8e",
+          "size": 353566,
           "split": "config.xxhdpi",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/d6a5dc4d964e8c95a7503def9b17f63a5e4c2578a99d5f01762381defe4e2626.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/e60cb55de638efd9275459cb595431d4d3ea3d8a3e4d7651fec578817aacec8e.apk"
         }
       ],
       "certificate_scope": {
@@ -87261,15 +87303,15 @@
       "certificate_sha256": [
         "5aad2bee6db95d17e05a08d7d1e64c10a1511879154483916b6ae6c7fd9cb0c6"
       ],
-      "manifest_sha256": "916481615d6033251ec3490d1a1637d17328ce9a828fcc06a95bffce3f583735",
+      "manifest_sha256": "279af62c8e5e7d47fafcbc11581cbf602c8daa04c76e17a3a15a5a4103bbc98f",
       "manifest_size": 1355,
-      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/manifest-916481615d6033251ec3490d1a1637d17328ce9a828fcc06a95bffce3f583735.json",
+      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.android.apps.chromecast.app-library/manifest-279af62c8e5e7d47fafcbc11581cbf602c8daa04c76e17a3a15a5a4103bbc98f.json",
       "metadata_url": "https://raw.githubusercontent.com/wyrtensi/wystore-library/main/library/apps/com.google.android.apps.chromecast.app/metadata.json",
       "package": "com.google.android.apps.chromecast.app",
       "profile": "px_9a",
       "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.google.android.apps.chromecast.app-library",
-      "version_code": 30593228,
-      "version_name": "4.39.10.1"
+      "version_code": 30596140,
+      "version_name": "4.41.28.1"
     },
     {
       "assets": [
