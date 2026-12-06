@@ -31927,10 +31927,22 @@
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/438155697d0d970ead30a48366af70ed6119e7e29f65b215895967cc557c0b8f.apk"
         },
         {
+          "name": "d8d424874fc3a2eefe6c5dfbe5e039cbcbffc8140804ba2ecae3f63dbaf9dc33.apk",
+          "sha256": "d8d424874fc3a2eefe6c5dfbe5e039cbcbffc8140804ba2ecae3f63dbaf9dc33",
+          "size": 113103153,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/d8d424874fc3a2eefe6c5dfbe5e039cbcbffc8140804ba2ecae3f63dbaf9dc33.apk"
+        },
+        {
           "name": "de32c276a7f5ef4047b705563a3cf85eee443558b9948d4c0930c9240e14aa99.apk",
           "sha256": "de32c276a7f5ef4047b705563a3cf85eee443558b9948d4c0930c9240e14aa99",
           "size": 108929431,
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/de32c276a7f5ef4047b705563a3cf85eee443558b9948d4c0930c9240e14aa99.apk"
+        },
+        {
+          "name": "f36881ed38aba7b082ca76eac2a809e4f4c7152d969167e47fb47302a50b3610.apk",
+          "sha256": "f36881ed38aba7b082ca76eac2a809e4f4c7152d969167e47fb47302a50b3610",
+          "size": 172545595,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/f36881ed38aba7b082ca76eac2a809e4f4c7152d969167e47fb47302a50b3610.apk"
         }
       ],
       "default_variant": "px_9a",
@@ -31938,10 +31950,10 @@
       "package": "com.facebook.stella",
       "publication": {
         "catalog": {
-          "name": "catalog-7f254cff1ceacc4ff70d42504ba44c0106b41662c0e566148c7da0af9263a362.json",
-          "sha256": "7f254cff1ceacc4ff70d42504ba44c0106b41662c0e566148c7da0af9263a362",
-          "size": 28362,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/catalog-7f254cff1ceacc4ff70d42504ba44c0106b41662c0e566148c7da0af9263a362.json"
+          "name": "catalog-a0c1ce577cab065022bf4b82281888e7b788c061546fd0e0f9a93888a9a68876.json",
+          "sha256": "a0c1ce577cab065022bf4b82281888e7b788c061546fd0e0f9a93888a9a68876",
+          "size": 29126,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/catalog-a0c1ce577cab065022bf4b82281888e7b788c061546fd0e0f9a93888a9a68876.json"
         },
         "compat_manifest": {
           "name": "manifest-9f74f0b2273ccdeeda86c45b00e4803cbd57f35423fbcf279b6047e022a48775.json",
@@ -32290,13 +32302,13 @@
           },
           "files": [
             {
-              "artifact": "de32c276a7f5ef4047b705563a3cf85eee443558b9948d4c0930c9240e14aa99",
+              "artifact": "d8d424874fc3a2eefe6c5dfbe5e039cbcbffc8140804ba2ecae3f63dbaf9dc33",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "438155697d0d970ead30a48366af70ed6119e7e29f65b215895967cc557c0b8f",
+              "artifact": "f36881ed38aba7b082ca76eac2a809e4f4c7152d969167e47fb47302a50b3610",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
@@ -32304,8 +32316,8 @@
           ],
           "id": "android12_arm64_ru",
           "profile_fingerprint": "5a2267b4736decfe804b29899f1f137060dde5906293c25dda370e1fe4ff3aad",
-          "version_code": 970002542,
-          "version_name": "300.0.0.34.163"
+          "version_code": 970202472,
+          "version_name": "302.0.0.22.166"
         },
         {
           "certificate_scope": {
@@ -32728,13 +32740,13 @@
           },
           "files": [
             {
-              "artifact": "de32c276a7f5ef4047b705563a3cf85eee443558b9948d4c0930c9240e14aa99",
+              "artifact": "d8d424874fc3a2eefe6c5dfbe5e039cbcbffc8140804ba2ecae3f63dbaf9dc33",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "438155697d0d970ead30a48366af70ed6119e7e29f65b215895967cc557c0b8f",
+              "artifact": "f36881ed38aba7b082ca76eac2a809e4f4c7152d969167e47fb47302a50b3610",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
@@ -32742,8 +32754,8 @@
           ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
-          "version_code": 970002542,
-          "version_name": "300.0.0.34.163"
+          "version_code": 970202472,
+          "version_name": "302.0.0.22.166"
         },
         {
           "certificate_scope": {
