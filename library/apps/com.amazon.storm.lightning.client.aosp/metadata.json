@@ -11,7 +11,7 @@
       "versionName": null,
       "updatedDate": "2026-12-01",
       "playUrl": "https://play.google.com/store/apps/details?id=com.amazon.storm.lightning.client.aosp",
-      "changelog": "• A redesigned remote with both directional pad and touchpad controls<br>• New remote settings: swipe across several tiles at once, and choose classic or natural scrolling<br>• Helpful tips that point out features you may have missed<br>• Bug fixes and performance improvements",
+      "changelog": "• Control your Fire TV from your lock screen: play, pause, start a search, or open the remote in one tap<br>• Bug fixes and performance improvements",
       "icon": "images/83845f516202a023c5c2cd8f899b9101badc764c9b2a2c148e909419ee008e43.png",
       "screenshots": [
         "images/4786ddb2fbf31b8d81c63dad72690e39647607c5fbda884649bb82e4e3323fc8.jpg",
@@ -32,7 +32,7 @@
       "versionName": null,
       "updatedDate": "2026-12-01",
       "playUrl": "https://play.google.com/store/apps/details?id=com.amazon.storm.lightning.client.aosp",
-      "changelog": "• A redesigned remote with both directional pad and touchpad controls<br>• New remote settings: swipe across several tiles at once, and choose classic or natural scrolling<br>• Helpful tips that point out features you may have missed<br>• Bug fixes and performance improvements",
+      "changelog": "• Control your Fire TV from your lock screen: play, pause, start a search, or open the remote in one tap<br>• Bug fixes and performance improvements",
       "icon": "images/83845f516202a023c5c2cd8f899b9101badc764c9b2a2c148e909419ee008e43.png",
       "screenshots": [
         "images/4786ddb2fbf31b8d81c63dad72690e39647607c5fbda884649bb82e4e3323fc8.jpg",
@@ -57,6 +57,11 @@
         "versionName": null,
         "updatedDate": "2026-12-01",
         "text": "• A redesigned remote with both directional pad and touchpad controls<br>• New remote settings: swipe across several tiles at once, and choose classic or natural scrolling<br>• Helpful tips that point out features you may have missed<br>• Bug fixes and performance improvements"
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-01",
+        "text": "• Control your Fire TV from your lock screen: play, pause, start a search, or open the remote in one tap<br>• Bug fixes and performance improvements"
       }
     ],
     "en_US": [
@@ -69,6 +74,11 @@
         "versionName": null,
         "updatedDate": "2026-12-01",
         "text": "• A redesigned remote with both directional pad and touchpad controls<br>• New remote settings: swipe across several tiles at once, and choose classic or natural scrolling<br>• Helpful tips that point out features you may have missed<br>• Bug fixes and performance improvements"
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-01",
+        "text": "• Control your Fire TV from your lock screen: play, pause, start a search, or open the remote in one tap<br>• Bug fixes and performance improvements"
       }
     ]
   },

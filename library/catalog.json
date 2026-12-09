@@ -196,7 +196,7 @@
       "metadataPath": "apps/com.myfitnesspal.android/metadata.json",
       "title": "MyFitnessPal: Счетчик калорий",
       "developer": "MyFitnessPal, Inc.",
-      "icon": "apps/com.myfitnesspal.android/images/8ce1d74ede5fad08fdb38862cadde44a99967b3b2674fdae31c54df5c18b0738.jpg",
+      "icon": "apps/com.myfitnesspal.android/images/3b55df28edc9fe7b3a38171fec40843a7d917b08d3e398dec2f273d9b88f4756.png",
       "foreign_category": true,
       "locales": {
         "ru_RU": {
@@ -1002,7 +1002,7 @@
           "shortDescription": "Приложение для знакомств №1. Уже более 460 млн пользователей!"
         },
         "en_US": {
-          "title": "Badoo Dating App: Meet & Date",
+          "title": "Badoo: Dating, Chat & Meet",
           "shortDescription": "Date with confidence. Chat, match, and meet your kind of people on Badoo."
         }
       },
