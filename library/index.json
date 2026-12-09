@@ -33177,6 +33177,12 @@
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/1bb577cba1cdcd24b3a7d3017617f14e76597f690e911809f49c6a203aeea0f3.apk"
         },
         {
+          "name": "1c8a532ea75ef37d15896752743ee4e3ac5d050f6c65ef8b3d598184865084a6.apk",
+          "sha256": "1c8a532ea75ef37d15896752743ee4e3ac5d050f6c65ef8b3d598184865084a6",
+          "size": 4998013,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/1c8a532ea75ef37d15896752743ee4e3ac5d050f6c65ef8b3d598184865084a6.apk"
+        },
+        {
           "name": "1eee02e7675dc60b2578b7002dddfd9327a23d2e70a4c2e4f29d767c698c0eaf.apk",
           "sha256": "1eee02e7675dc60b2578b7002dddfd9327a23d2e70a4c2e4f29d767c698c0eaf",
           "size": 831698,
@@ -33219,6 +33225,18 @@
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/87d6f6a264868a0d5a4419c30e1cc07a5281597c8edb2009b63cd0a6e0627e42.apk"
         },
         {
+          "name": "9382db82df46137e13ce42aa0b8c5c11c42ca8db2426d9bbc8095eef422717f2.apk",
+          "sha256": "9382db82df46137e13ce42aa0b8c5c11c42ca8db2426d9bbc8095eef422717f2",
+          "size": 63507863,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/9382db82df46137e13ce42aa0b8c5c11c42ca8db2426d9bbc8095eef422717f2.apk"
+        },
+        {
+          "name": "c2fb93f0faf30b678277bcad4cb00f3b82a20bbe807718d1b408c840c03f012b.apk",
+          "sha256": "c2fb93f0faf30b678277bcad4cb00f3b82a20bbe807718d1b408c840c03f012b",
+          "size": 1306834,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/c2fb93f0faf30b678277bcad4cb00f3b82a20bbe807718d1b408c840c03f012b.apk"
+        },
+        {
           "name": "c98881f04a4653090d252f2f5f49999db7737b69c0b75d8f4f69295bca4b593d.apk",
           "sha256": "c98881f04a4653090d252f2f5f49999db7737b69c0b75d8f4f69295bca4b593d",
           "size": 5616586,
@@ -33237,6 +33255,12 @@
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/ccd331b3830214bf60b166744270229b308a1b3b503ff55cc60dc8e4e393b746.apk"
         },
         {
+          "name": "da249242ae59b6b6c6e9c0a9c7e0a10072b680a5bf53444565c0c0af394820ce.apk",
+          "sha256": "da249242ae59b6b6c6e9c0a9c7e0a10072b680a5bf53444565c0c0af394820ce",
+          "size": 277105,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/da249242ae59b6b6c6e9c0a9c7e0a10072b680a5bf53444565c0c0af394820ce.apk"
+        },
+        {
           "name": "dafe6ff0bdf6a610ba3e8747f8b5a513ab775c0fafdd750217a1adcfd3477c9b.apk",
           "sha256": "dafe6ff0bdf6a610ba3e8747f8b5a513ab775c0fafdd750217a1adcfd3477c9b",
           "size": 4998013,
@@ -33253,6 +33277,12 @@
           "sha256": "f3c1a8108f3f630e89d416ea367e1aa2c2cdb17b8ea40a9a51697b2f84267f7f",
           "size": 4998013,
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/f3c1a8108f3f630e89d416ea367e1aa2c2cdb17b8ea40a9a51697b2f84267f7f.apk"
+        },
+        {
+          "name": "f4e1a737d9fe83fd6d076c54c18c82d844d04f553a533a5a0474ee1dae5651b1.apk",
+          "sha256": "f4e1a737d9fe83fd6d076c54c18c82d844d04f553a533a5a0474ee1dae5651b1",
+          "size": 1310930,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/f4e1a737d9fe83fd6d076c54c18c82d844d04f553a533a5a0474ee1dae5651b1.apk"
         }
       ],
       "default_variant": "px_9a",
@@ -33260,10 +33290,10 @@
       "package": "com.fitbit.FitbitMobile",
       "publication": {
         "catalog": {
-          "name": "catalog-73672ed80c2b83ec9c6589b6a0a3425594bde92e2ea7494380dd7e2fd5c10bf3.json",
-          "sha256": "73672ed80c2b83ec9c6589b6a0a3425594bde92e2ea7494380dd7e2fd5c10bf3",
-          "size": 29860,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/catalog-73672ed80c2b83ec9c6589b6a0a3425594bde92e2ea7494380dd7e2fd5c10bf3.json"
+          "name": "catalog-972b0555c808000fe7375a12ed6f8184508bd3f1b74b3df50390cdb71ac26a5a.json",
+          "sha256": "972b0555c808000fe7375a12ed6f8184508bd3f1b74b3df50390cdb71ac26a5a",
+          "size": 31780,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.fitbit.FitbitMobile-library/catalog-972b0555c808000fe7375a12ed6f8184508bd3f1b74b3df50390cdb71ac26a5a.json"
         },
         "compat_manifest": {
           "name": "manifest-83baf2e94519f45405b08596b12cafb8d2141950de21d5373253b6fe96c8649c.json",
@@ -33572,25 +33602,25 @@
           },
           "files": [
             {
-              "artifact": "2df5e4ab29a121e2c2ed1a7fa4d150f4efa48e325a4abb8e5f9225a8786b916d",
+              "artifact": "9382db82df46137e13ce42aa0b8c5c11c42ca8db2426d9bbc8095eef422717f2",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "dafe6ff0bdf6a610ba3e8747f8b5a513ab775c0fafdd750217a1adcfd3477c9b",
+              "artifact": "1c8a532ea75ef37d15896752743ee4e3ac5d050f6c65ef8b3d598184865084a6",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "2ed0040bb1ccfc816e3957788d4d46ec975f77113c400df15c7b5ed30815024b",
+              "artifact": "f4e1a737d9fe83fd6d076c54c18c82d844d04f553a533a5a0474ee1dae5651b1",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "cc36fb70c9d536b1b52741bbff79374996c43585ca2e887f57f1ba188fe7d2e3",
+              "artifact": "da249242ae59b6b6c6e9c0a9c7e0a10072b680a5bf53444565c0c0af394820ce",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -33598,8 +33628,8 @@
           ],
           "id": "android13_arm64_ru",
           "profile_fingerprint": "b23f7adb65a6a5f447ff8185436c3502b6fc52d5bded813093149ee9f2c00e35",
-          "version_code": 1104148453,
-          "version_name": "5.13.1.health-mobile-1104148453-1030731843"
+          "version_code": 1104148463,
+          "version_name": "5.13.1.health-mobile-1104148463-1031153007"
         },
         {
           "certificate_scope": {
@@ -33779,25 +33809,25 @@
           },
           "files": [
             {
-              "artifact": "2df5e4ab29a121e2c2ed1a7fa4d150f4efa48e325a4abb8e5f9225a8786b916d",
+              "artifact": "142791a06d738d0e71fa799a1e5ab646d258a7f7424b01051ad56a9ce9819ac7",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "dafe6ff0bdf6a610ba3e8747f8b5a513ab775c0fafdd750217a1adcfd3477c9b",
+              "artifact": "c98881f04a4653090d252f2f5f49999db7737b69c0b75d8f4f69295bca4b593d",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "87d6f6a264868a0d5a4419c30e1cc07a5281597c8edb2009b63cd0a6e0627e42",
+              "artifact": "1eee02e7675dc60b2578b7002dddfd9327a23d2e70a4c2e4f29d767c698c0eaf",
               "original_name": "split_config.en.apk",
               "role": "split",
               "split": "config.en"
             },
             {
-              "artifact": "cc36fb70c9d536b1b52741bbff79374996c43585ca2e887f57f1ba188fe7d2e3",
+              "artifact": "1790373068f7a4113e1cae1e6d7f713821ac2a1b704d3610650feb978743ecde",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -33805,8 +33835,8 @@
           ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
-          "version_code": 1104148453,
-          "version_name": "5.13.1.health-mobile-1104148453-1030731843"
+          "version_code": 1104154608,
+          "version_name": "5.14.1.health-mobile-1104154608-1038138226"
         },
         {
           "certificate_scope": {
@@ -33848,25 +33878,25 @@
           },
           "files": [
             {
-              "artifact": "2df5e4ab29a121e2c2ed1a7fa4d150f4efa48e325a4abb8e5f9225a8786b916d",
+              "artifact": "9382db82df46137e13ce42aa0b8c5c11c42ca8db2426d9bbc8095eef422717f2",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "dafe6ff0bdf6a610ba3e8747f8b5a513ab775c0fafdd750217a1adcfd3477c9b",
+              "artifact": "1c8a532ea75ef37d15896752743ee4e3ac5d050f6c65ef8b3d598184865084a6",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "2ed0040bb1ccfc816e3957788d4d46ec975f77113c400df15c7b5ed30815024b",
+              "artifact": "f4e1a737d9fe83fd6d076c54c18c82d844d04f553a533a5a0474ee1dae5651b1",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "cc36fb70c9d536b1b52741bbff79374996c43585ca2e887f57f1ba188fe7d2e3",
+              "artifact": "da249242ae59b6b6c6e9c0a9c7e0a10072b680a5bf53444565c0c0af394820ce",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -33874,8 +33904,8 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
-          "version_code": 1104148453,
-          "version_name": "5.13.1.health-mobile-1104148453-1030731843"
+          "version_code": 1104148463,
+          "version_name": "5.13.1.health-mobile-1104148463-1031153007"
         },
         {
           "certificate_scope": {
@@ -33917,25 +33947,25 @@
           },
           "files": [
             {
-              "artifact": "2df5e4ab29a121e2c2ed1a7fa4d150f4efa48e325a4abb8e5f9225a8786b916d",
+              "artifact": "142791a06d738d0e71fa799a1e5ab646d258a7f7424b01051ad56a9ce9819ac7",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "dafe6ff0bdf6a610ba3e8747f8b5a513ab775c0fafdd750217a1adcfd3477c9b",
+              "artifact": "c98881f04a4653090d252f2f5f49999db7737b69c0b75d8f4f69295bca4b593d",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "2ed0040bb1ccfc816e3957788d4d46ec975f77113c400df15c7b5ed30815024b",
+              "artifact": "c2fb93f0faf30b678277bcad4cb00f3b82a20bbe807718d1b408c840c03f012b",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "cc36fb70c9d536b1b52741bbff79374996c43585ca2e887f57f1ba188fe7d2e3",
+              "artifact": "1790373068f7a4113e1cae1e6d7f713821ac2a1b704d3610650feb978743ecde",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -33943,8 +33973,8 @@
           ],
           "id": "modern_arm64_ru",
           "profile_fingerprint": "8734ac74040962198bd5e0567097587d4f22b8fe3462affeee816dc3a1d50af2",
-          "version_code": 1104148453,
-          "version_name": "5.13.1.health-mobile-1104148453-1030731843"
+          "version_code": 1104154608,
+          "version_name": "5.14.1.health-mobile-1104154608-1038138226"
         },
         {
           "certificate_scope": {
