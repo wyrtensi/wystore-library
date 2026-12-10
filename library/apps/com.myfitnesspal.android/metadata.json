@@ -32,7 +32,7 @@
       "versionName": null,
       "updatedDate": "2026-12-04",
       "playUrl": "https://play.google.com/store/apps/details?id=com.myfitnesspal.android",
-      "changelog": "New! We've launched food and nutrient insights that show you how the food you just logged contributes to today's goals. Log a food from the search screen or your history to see it in action.<br><br>Fixed: The accessibility text for the Weight Log Wednesday card was missing instruction on how to dismiss the card, but that's been fixed.<br><br>Happy holidays from the MFP team. Stay tuned for more improvements and time-saving, goal-supporting features in 2027.",
+      "changelog": "✅Fixed: Quick Add wasn't working for some non-English and non-US users.<br>➡️Now you can add calories on the fly, wherever you are.<br><br>✅Fixed: Sign-in was timing out for some users with no way to cancel.<br>➡️Now signing in runs smooth as a protein shake – with a way to back out, just in case.<br><br>🪰 No bugs were harmed in the making of this update. Just released back into the wild.<br><br>*For all the latest fixes, update to the latest app version",
       "icon": "images/3b55df28edc9fe7b3a38171fec40843a7d917b08d3e398dec2f273d9b88f4756.png",
       "screenshots": [
         "images/a50145da03fe5432d41f0f7cc0d6038eecc25d967ab272742c0fc1c31e53c1d0.jpg",
@@ -129,6 +129,11 @@
         "versionName": null,
         "updatedDate": "2026-12-04",
         "text": "New! We've launched food and nutrient insights that show you how the food you just logged contributes to today's goals. Log a food from the search screen or your history to see it in action.<br><br>Fixed: The accessibility text for the Weight Log Wednesday card was missing instruction on how to dismiss the card, but that's been fixed.<br><br>Happy holidays from the MFP team. Stay tuned for more improvements and time-saving, goal-supporting features in 2027."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-04",
+        "text": "✅Fixed: Quick Add wasn't working for some non-English and non-US users.<br>➡️Now you can add calories on the fly, wherever you are.<br><br>✅Fixed: Sign-in was timing out for some users with no way to cancel.<br>➡️Now signing in runs smooth as a protein shake – with a way to back out, just in case.<br><br>🪰 No bugs were harmed in the making of this update. Just released back into the wild.<br><br>*For all the latest fixes, update to the latest app version"
       }
     ]
   },
