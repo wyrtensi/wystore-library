@@ -9,7 +9,7 @@
       "description": "Новая версия сервиса \"Google Планета Земля\" позволяет самостоятельно или совместно с другими пользователями создавать собственные карты из любой точки мира. Взгляните на мир с высоты благодаря спутниковым снимкам высокого разрешения, посмотрите на 3D-рельеф и здания в сотнях городов и совершите путешествие по улицам и районам, используя возможности кругового обзора в Просмотре улиц.",
       "shortDescription": "Знакомство с планетой",
       "versionName": null,
-      "updatedDate": "2026-12-01",
+      "updatedDate": "2026-12-14",
       "playUrl": "https://play.google.com/store/apps/details?id=com.google.earth",
       "changelog": "Спасибо за использование сервиса \"Google Планета Земля\"! Эта версия отличается измененным интерфейсом, а также новыми функциями, позволяющими работать совместно с пользователями других устройств, создавать карты в любых условиях, а также добавлять на карты фотографии с камеры устройства.",
       "icon": "images/ea19697e082f9531fff13756d4f5787afe7c0f5c8384a1efd51112eed6364973.png",
@@ -30,7 +30,7 @@
       "description": "Create map projects that turn imagery and information into stories your whole team can act on. Collaborate on a unified canvas where Google Earth’s imagery, data and tools, your own data, and stakeholders converge so you can move faster, together.<br><br>• Rich, fresh imagery: Make confident, real-world decisions using up-to-date and historical 3D imagery and Street View.<br><br>• Tools and data: Analyze any site remotely. Measure distances, assess terrain, track changes over time, and overlay key data layers—including zoning, climate, transportation, and infrastructure—in seconds.<br><br>• Weather: Plan field operations smarter by checking precipitation and temperature forecasts directly alongside your project area before committing crews, equipment, or materials.<br><br>• Cloud-based map projects: Build custom maps from anywhere, import your own geospatial data to visualize it on the globe and collaborate with stakeholders.<br><br>Some features, weather forecasts, and data layers are not available in all countries, cities, or plans.",
       "shortDescription": "Work and collaborate with an interactive model of our world.",
       "versionName": null,
-      "updatedDate": "2026-12-01",
+      "updatedDate": "2026-12-14",
       "playUrl": "https://play.google.com/store/apps/details?id=com.google.earth",
       "changelog": "Now available: weather and site analysis on Google Earth. Plan ahead with 15-day and 24-hour precipitation and temperature forecasts powered by Google’s leading AI models, explore historical weather data layers, and analyze sites on the go with detect change, slope, contours, aspect, and cut and fill.",
       "icon": "images/ea19697e082f9531fff13756d4f5787afe7c0f5c8384a1efd51112eed6364973.png",
@@ -67,6 +67,11 @@
         "versionName": null,
         "updatedDate": "2026-12-01",
         "text": "Спасибо за использование сервиса \"Google Планета Земля\"! Эта версия отличается измененным интерфейсом, а также новыми функциями, позволяющими работать совместно с пользователями других устройств, создавать карты в любых условиях, а также добавлять на карты фотографии с камеры устройства."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-14",
+        "text": "Спасибо за использование сервиса \"Google Планета Земля\"! Эта версия отличается измененным интерфейсом, а также новыми функциями, позволяющими работать совместно с пользователями других устройств, создавать карты в любых условиях, а также добавлять на карты фотографии с камеры устройства."
       }
     ],
     "en_US": [
@@ -93,6 +98,11 @@
       {
         "versionName": null,
         "updatedDate": "2026-12-01",
+        "text": "Now available: weather and site analysis on Google Earth. Plan ahead with 15-day and 24-hour precipitation and temperature forecasts powered by Google’s leading AI models, explore historical weather data layers, and analyze sites on the go with detect change, slope, contours, aspect, and cut and fill."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-14",
         "text": "Now available: weather and site analysis on Google Earth. Plan ahead with 15-day and 24-hour precipitation and temperature forecasts powered by Google’s leading AI models, explore historical weather data layers, and analyze sites on the go with detect change, slope, contours, aspect, and cut and fill."
       }
     ]
