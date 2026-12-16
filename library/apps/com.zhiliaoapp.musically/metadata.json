@@ -11,7 +11,7 @@
       "versionName": null,
       "updatedDate": "2026-12-13",
       "playUrl": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
-      "changelog": "Мы исправили ряд ошибок и обновили функции, чтобы улучшить ваш опыт использования TikTok.",
+      "changelog": "Легко публикуйте видео и фотографии в TikTok благодаря исправлениям ошибок и улучшениям производительности.",
       "icon": "images/f1460d10ef1929d8494b8e049aa045ab8b913f193a39fcf6a25e1c5afdfb0d5d.png",
       "screenshots": [
         "images/200bf69b354b5794515f0c1a18aeb1409d6600f940d364cc280bcf2d783d4582.jpg",
@@ -32,7 +32,7 @@
       "versionName": null,
       "updatedDate": "2026-12-13",
       "playUrl": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
-      "changelog": "We've fixed some bugs and updated features to improve your experience on TikTok.",
+      "changelog": "Easily post videos and photos on TikTok with bug fixes and performance improvements.",
       "icon": "images/f1460d10ef1929d8494b8e049aa045ab8b913f193a39fcf6a25e1c5afdfb0d5d.png",
       "screenshots": [
         "images/200bf69b354b5794515f0c1a18aeb1409d6600f940d364cc280bcf2d783d4582.jpg",
@@ -142,6 +142,11 @@
         "versionName": null,
         "updatedDate": "2026-12-13",
         "text": "Мы исправили ряд ошибок и обновили функции, чтобы улучшить ваш опыт использования TikTok."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-13",
+        "text": "Легко публикуйте видео и фотографии в TikTok благодаря исправлениям ошибок и улучшениям производительности."
       }
     ],
     "en_US": [
@@ -239,6 +244,11 @@
         "versionName": null,
         "updatedDate": "2026-12-13",
         "text": "We've fixed some bugs and updated features to improve your experience on TikTok."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-13",
+        "text": "Easily post videos and photos on TikTok with bug fixes and performance improvements."
       }
     ]
   },
