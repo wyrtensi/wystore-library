@@ -257,17 +257,17 @@
     {
       "package": "com.weightwatchers.mobile",
       "metadataPath": "apps/com.weightwatchers.mobile/metadata.json",
-      "title": "Weight Watchers Program",
+      "title": "WeightWatchers Program",
       "developer": "WW INTERNATIONAL, INC",
-      "icon": "apps/com.weightwatchers.mobile/images/e59fbcb83b113f7526a21b2059aa263f466c0807cbb5b9cf7a1df030e66432c9.png",
+      "icon": "apps/com.weightwatchers.mobile/images/8162a901b6146f2532549c8526b20de1cf9bc390378ef3ac8f508192677e596e.png",
       "foreign_category": true,
       "locales": {
         "ru_RU": {
-          "title": "Weight Watchers Program",
+          "title": "WeightWatchers Program",
           "shortDescription": "Рекомендованная врачами программа снижения веса. Отслеживайте приемы пищи, лекарства GLP-1, физическую активность и сон."
         },
         "en_US": {
-          "title": "Weight Watchers Program",
+          "title": "WeightWatchers Program",
           "shortDescription": "Dr-Recommended Weight Loss Program. Track meals, GLP-1 meds, activity, sleep."
         }
       },

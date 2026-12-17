@@ -11,7 +11,7 @@
       "versionName": null,
       "updatedDate": "2026-12-10",
       "playUrl": "https://play.google.com/store/apps/details?id=jp.naver.line.android",
-      "changelog": "• Мы исправили несколько ошибок, чтобы сделать LINE еще лучше. Обновите до последней версии сегодня.",
+      "changelog": "• Мы постоянно совершенствуем LINE. Обновите приложение и попробуйте последнюю версию уже сегодня!",
       "icon": "images/d7e22f6d6996a0157e41e27123e146f4c32551cb8581a5a91a2818c6e8c14409.png",
       "screenshots": [
         "images/8c9c68fcb258c25f2552ae9e75a65457589864483c2c3b6b1fc51b5785e20fb4.png",
@@ -32,7 +32,7 @@
       "versionName": null,
       "updatedDate": "2026-12-10",
       "playUrl": "https://play.google.com/store/apps/details?id=jp.naver.line.android",
-      "changelog": "• We fixed a few issues to make your LINE experience even better. Update to the latest version today.",
+      "changelog": "• We're always working hard to make LINE even better. Update today for the latest experience!",
       "icon": "images/d7e22f6d6996a0157e41e27123e146f4c32551cb8581a5a91a2818c6e8c14409.png",
       "screenshots": [
         "images/a1683f9ad513217f2fc5015ff70eb7840e1037716561157151b6a8d0ecb55697.png",
@@ -92,6 +92,11 @@
         "versionName": null,
         "updatedDate": "2026-12-10",
         "text": "• Мы исправили несколько ошибок, чтобы сделать LINE еще лучше. Обновите до последней версии сегодня."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-10",
+        "text": "• Мы постоянно совершенствуем LINE. Обновите приложение и попробуйте последнюю версию уже сегодня!"
       }
     ],
     "en_US": [
@@ -139,6 +144,11 @@
         "versionName": null,
         "updatedDate": "2026-12-10",
         "text": "• We fixed a few issues to make your LINE experience even better. Update to the latest version today."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-10",
+        "text": "• We're always working hard to make LINE even better. Update today for the latest experience!"
       }
     ]
   },
