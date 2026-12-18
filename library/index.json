@@ -23378,64 +23378,64 @@
     {
       "artifacts": [
         {
-          "name": "0a9a61d437ee89d5ddce92915d454978da346c26a4e5742d2d174c7e5f71e84e.apk",
-          "sha256": "0a9a61d437ee89d5ddce92915d454978da346c26a4e5742d2d174c7e5f71e84e",
+          "name": "02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0.apk",
+          "sha256": "02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0",
+          "size": 15910100,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0.apk"
+        },
+        {
+          "name": "147eb02e523febc2840ba9d311223b69035ad3ab07d6aaf6c63dd8b6a6a5bffb.apk",
+          "sha256": "147eb02e523febc2840ba9d311223b69035ad3ab07d6aaf6c63dd8b6a6a5bffb",
           "size": 2513616,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/0a9a61d437ee89d5ddce92915d454978da346c26a4e5742d2d174c7e5f71e84e.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/147eb02e523febc2840ba9d311223b69035ad3ab07d6aaf6c63dd8b6a6a5bffb.apk"
         },
         {
-          "name": "0e1beb090c28bdce13c65eaa041b63ee5e72b372fee019e6fb630f9d32c19d2e.apk",
-          "sha256": "0e1beb090c28bdce13c65eaa041b63ee5e72b372fee019e6fb630f9d32c19d2e",
+          "name": "274971572b92b9b8009310540c79c84ec9be6745dcdddeba5fcbd2778b875778.apk",
+          "sha256": "274971572b92b9b8009310540c79c84ec9be6745dcdddeba5fcbd2778b875778",
+          "size": 123553221,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/274971572b92b9b8009310540c79c84ec9be6745dcdddeba5fcbd2778b875778.apk"
+        },
+        {
+          "name": "438450fceeab38691e01375d93ef7d22a17d3c632d612bd6b39891ff64184b57.apk",
+          "sha256": "438450fceeab38691e01375d93ef7d22a17d3c632d612bd6b39891ff64184b57",
           "size": 15910100,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/0e1beb090c28bdce13c65eaa041b63ee5e72b372fee019e6fb630f9d32c19d2e.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/438450fceeab38691e01375d93ef7d22a17d3c632d612bd6b39891ff64184b57.apk"
         },
         {
-          "name": "25a99182c1f829a4630c090e766bbabfbd377e24576665249342d211a2f44efd.apk",
-          "sha256": "25a99182c1f829a4630c090e766bbabfbd377e24576665249342d211a2f44efd",
-          "size": 573650,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/25a99182c1f829a4630c090e766bbabfbd377e24576665249342d211a2f44efd.apk"
+          "name": "64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6.apk",
+          "sha256": "64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6",
+          "size": 122680773,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6.apk"
         },
         {
-          "name": "2e5b5db829842b6f492569f5f5be198042c674b874e3f8598a79790216b57f4c.apk",
-          "sha256": "2e5b5db829842b6f492569f5f5be198042c674b874e3f8598a79790216b57f4c",
+          "name": "8735a2cb39acb36d594dc3f539999ba27f41197b67f6d2e1d3886d3b094dea7a.apk",
+          "sha256": "8735a2cb39acb36d594dc3f539999ba27f41197b67f6d2e1d3886d3b094dea7a",
           "size": 782546,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/2e5b5db829842b6f492569f5f5be198042c674b874e3f8598a79790216b57f4c.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/8735a2cb39acb36d594dc3f539999ba27f41197b67f6d2e1d3886d3b094dea7a.apk"
         },
         {
-          "name": "4a37388e7d8d01704e5abb55d48c1e12d486508d866f81ac7bd3bd89895ce24a.apk",
-          "sha256": "4a37388e7d8d01704e5abb55d48c1e12d486508d866f81ac7bd3bd89895ce24a",
-          "size": 122467499,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/4a37388e7d8d01704e5abb55d48c1e12d486508d866f81ac7bd3bd89895ce24a.apk"
-        },
-        {
-          "name": "87a787229180218b66a9e9c2e63eac74441d32b1016db2fd86eebef120afab71.apk",
-          "sha256": "87a787229180218b66a9e9c2e63eac74441d32b1016db2fd86eebef120afab71",
-          "size": 983250,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/87a787229180218b66a9e9c2e63eac74441d32b1016db2fd86eebef120afab71.apk"
-        },
-        {
-          "name": "8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761.apk",
-          "sha256": "8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761",
-          "size": 121599147,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761.apk"
-        },
-        {
-          "name": "bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc.apk",
-          "sha256": "bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc",
-          "size": 2370256,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc.apk"
-        },
-        {
-          "name": "d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7.apk",
-          "sha256": "d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7",
-          "size": 15910100,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7.apk"
-        },
-        {
-          "name": "edb7f4147308e27af0ca9096bae0ab4e6606eb5270ef2bb938b14de24205b704.apk",
-          "sha256": "edb7f4147308e27af0ca9096bae0ab4e6606eb5270ef2bb938b14de24205b704",
+          "name": "9cf67acf63cc71376e6cb6b0df229875c1c7d1209818c9f3f7a5e5f6d80ac09e.apk",
+          "sha256": "9cf67acf63cc71376e6cb6b0df229875c1c7d1209818c9f3f7a5e5f6d80ac09e",
           "size": 594130,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/edb7f4147308e27af0ca9096bae0ab4e6606eb5270ef2bb938b14de24205b704.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/9cf67acf63cc71376e6cb6b0df229875c1c7d1209818c9f3f7a5e5f6d80ac09e.apk"
+        },
+        {
+          "name": "aa31674e2be2e80d4d853dfa1284ee9a1d6d8ba7d1313e3dc91fb65649174b88.apk",
+          "sha256": "aa31674e2be2e80d4d853dfa1284ee9a1d6d8ba7d1313e3dc91fb65649174b88",
+          "size": 983250,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/aa31674e2be2e80d4d853dfa1284ee9a1d6d8ba7d1313e3dc91fb65649174b88.apk"
+        },
+        {
+          "name": "b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816.apk",
+          "sha256": "b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816",
+          "size": 2370256,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816.apk"
+        },
+        {
+          "name": "df8c7281d70d30b8c083bb4a92edcf4275b0a4ae5c6be62a9b2a7e7112f842b8.apk",
+          "sha256": "df8c7281d70d30b8c083bb4a92edcf4275b0a4ae5c6be62a9b2a7e7112f842b8",
+          "size": 573650,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/df8c7281d70d30b8c083bb4a92edcf4275b0a4ae5c6be62a9b2a7e7112f842b8.apk"
         }
       ],
       "default_variant": "px_9a",
@@ -23443,16 +23443,16 @@
       "package": "com.bumble.app",
       "publication": {
         "catalog": {
-          "name": "catalog-e39bde7479dfaa8e620aca424299339929b337cdf00015646958c50084cba04a.json",
-          "sha256": "e39bde7479dfaa8e620aca424299339929b337cdf00015646958c50084cba04a",
+          "name": "catalog-4cf1300e542b330757bb81e15a8744d1966e52e8216022c859cd6837cf02835d.json",
+          "sha256": "4cf1300e542b330757bb81e15a8744d1966e52e8216022c859cd6837cf02835d",
           "size": 22120,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/catalog-e39bde7479dfaa8e620aca424299339929b337cdf00015646958c50084cba04a.json"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/catalog-4cf1300e542b330757bb81e15a8744d1966e52e8216022c859cd6837cf02835d.json"
         },
         "compat_manifest": {
-          "name": "manifest-ca4d3e6777c4cf8b8bc2af6b17c67a6f04336bafd9afb921488d2fb7695c009b.json",
-          "sha256": "ca4d3e6777c4cf8b8bc2af6b17c67a6f04336bafd9afb921488d2fb7695c009b",
+          "name": "manifest-06a59de125c1929b8c58f8e91907cb417f61c27c539140c1907396c2fbb08070.json",
+          "sha256": "06a59de125c1929b8c58f8e91907cb417f61c27c539140c1907396c2fbb08070",
           "size": 1255,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/manifest-ca4d3e6777c4cf8b8bc2af6b17c67a6f04336bafd9afb921488d2fb7695c009b.json"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/manifest-06a59de125c1929b8c58f8e91907cb417f61c27c539140c1907396c2fbb08070.json"
         },
         "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.bumble.app-library",
         "tag": "com.bumble.app-library"
@@ -23563,25 +23563,25 @@
           },
           "files": [
             {
-              "artifact": "4a37388e7d8d01704e5abb55d48c1e12d486508d866f81ac7bd3bd89895ce24a",
+              "artifact": "274971572b92b9b8009310540c79c84ec9be6745dcdddeba5fcbd2778b875778",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "0e1beb090c28bdce13c65eaa041b63ee5e72b372fee019e6fb630f9d32c19d2e",
+              "artifact": "438450fceeab38691e01375d93ef7d22a17d3c632d612bd6b39891ff64184b57",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "87a787229180218b66a9e9c2e63eac74441d32b1016db2fd86eebef120afab71",
+              "artifact": "aa31674e2be2e80d4d853dfa1284ee9a1d6d8ba7d1313e3dc91fb65649174b88",
               "original_name": "split_config.en.apk",
               "role": "split",
               "split": "config.en"
             },
             {
-              "artifact": "0a9a61d437ee89d5ddce92915d454978da346c26a4e5742d2d174c7e5f71e84e",
+              "artifact": "147eb02e523febc2840ba9d311223b69035ad3ab07d6aaf6c63dd8b6a6a5bffb",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -23589,8 +23589,8 @@
           ],
           "id": "android12_arm64_en",
           "profile_fingerprint": "b46a053e2d89cdb497864cefc1b75ada16dd86f7ac9dceae3d8c6fcb5f69dbad",
-          "version_code": 4165,
-          "version_name": "5.496.0"
+          "version_code": 4171,
+          "version_name": "5.497.0"
         },
         {
           "certificate_sha256": [
@@ -23629,25 +23629,25 @@
           },
           "files": [
             {
-              "artifact": "4a37388e7d8d01704e5abb55d48c1e12d486508d866f81ac7bd3bd89895ce24a",
+              "artifact": "274971572b92b9b8009310540c79c84ec9be6745dcdddeba5fcbd2778b875778",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "0e1beb090c28bdce13c65eaa041b63ee5e72b372fee019e6fb630f9d32c19d2e",
+              "artifact": "438450fceeab38691e01375d93ef7d22a17d3c632d612bd6b39891ff64184b57",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "edb7f4147308e27af0ca9096bae0ab4e6606eb5270ef2bb938b14de24205b704",
+              "artifact": "9cf67acf63cc71376e6cb6b0df229875c1c7d1209818c9f3f7a5e5f6d80ac09e",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "0a9a61d437ee89d5ddce92915d454978da346c26a4e5742d2d174c7e5f71e84e",
+              "artifact": "147eb02e523febc2840ba9d311223b69035ad3ab07d6aaf6c63dd8b6a6a5bffb",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -23655,8 +23655,8 @@
           ],
           "id": "android12_arm64_ru",
           "profile_fingerprint": "5a2267b4736decfe804b29899f1f137060dde5906293c25dda370e1fe4ff3aad",
-          "version_code": 4165,
-          "version_name": "5.496.0"
+          "version_code": 4171,
+          "version_name": "5.497.0"
         },
         {
           "certificate_sha256": [
@@ -23701,25 +23701,25 @@
           },
           "files": [
             {
-              "artifact": "8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761",
+              "artifact": "64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7",
+              "artifact": "02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "2e5b5db829842b6f492569f5f5be198042c674b874e3f8598a79790216b57f4c",
+              "artifact": "8735a2cb39acb36d594dc3f539999ba27f41197b67f6d2e1d3886d3b094dea7a",
               "original_name": "split_config.en.apk",
               "role": "split",
               "split": "config.en"
             },
             {
-              "artifact": "bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc",
+              "artifact": "b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -23727,8 +23727,8 @@
           ],
           "id": "android13_arm64_en",
           "profile_fingerprint": "92895fa7549b617587b8424e0e13ffcf98fbd5405e01fd2e28a133568ac1633d",
-          "version_code": 4165,
-          "version_name": "5.496.0"
+          "version_code": 4171,
+          "version_name": "5.497.0"
         },
         {
           "certificate_sha256": [
@@ -23767,25 +23767,25 @@
           },
           "files": [
             {
-              "artifact": "8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761",
+              "artifact": "64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7",
+              "artifact": "02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "25a99182c1f829a4630c090e766bbabfbd377e24576665249342d211a2f44efd",
+              "artifact": "df8c7281d70d30b8c083bb4a92edcf4275b0a4ae5c6be62a9b2a7e7112f842b8",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc",
+              "artifact": "b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -23793,8 +23793,8 @@
           ],
           "id": "android13_arm64_ru",
           "profile_fingerprint": "b23f7adb65a6a5f447ff8185436c3502b6fc52d5bded813093149ee9f2c00e35",
-          "version_code": 4165,
-          "version_name": "5.496.0"
+          "version_code": 4171,
+          "version_name": "5.497.0"
         },
         {
           "certificate_sha256": [
@@ -23839,25 +23839,25 @@
           },
           "files": [
             {
-              "artifact": "8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761",
+              "artifact": "64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7",
+              "artifact": "02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "2e5b5db829842b6f492569f5f5be198042c674b874e3f8598a79790216b57f4c",
+              "artifact": "8735a2cb39acb36d594dc3f539999ba27f41197b67f6d2e1d3886d3b094dea7a",
               "original_name": "split_config.en.apk",
               "role": "split",
               "split": "config.en"
             },
             {
-              "artifact": "bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc",
+              "artifact": "b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -23865,8 +23865,8 @@
           ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
-          "version_code": 4165,
-          "version_name": "5.496.0"
+          "version_code": 4171,
+          "version_name": "5.497.0"
         },
         {
           "certificate_sha256": [
@@ -23905,25 +23905,25 @@
           },
           "files": [
             {
-              "artifact": "8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761",
+              "artifact": "64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7",
+              "artifact": "02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "25a99182c1f829a4630c090e766bbabfbd377e24576665249342d211a2f44efd",
+              "artifact": "df8c7281d70d30b8c083bb4a92edcf4275b0a4ae5c6be62a9b2a7e7112f842b8",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc",
+              "artifact": "b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -23931,8 +23931,8 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
-          "version_code": 4165,
-          "version_name": "5.496.0"
+          "version_code": 4171,
+          "version_name": "5.497.0"
         },
         {
           "certificate_sha256": [
@@ -23971,25 +23971,25 @@
           },
           "files": [
             {
-              "artifact": "8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761",
+              "artifact": "64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7",
+              "artifact": "02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "25a99182c1f829a4630c090e766bbabfbd377e24576665249342d211a2f44efd",
+              "artifact": "df8c7281d70d30b8c083bb4a92edcf4275b0a4ae5c6be62a9b2a7e7112f842b8",
               "original_name": "split_config.ru.apk",
               "role": "split",
               "split": "config.ru"
             },
             {
-              "artifact": "bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc",
+              "artifact": "b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -23997,8 +23997,8 @@
           ],
           "id": "modern_arm64_ru",
           "profile_fingerprint": "8734ac74040962198bd5e0567097587d4f22b8fe3462affeee816dc3a1d50af2",
-          "version_code": 4165,
-          "version_name": "5.496.0"
+          "version_code": 4171,
+          "version_name": "5.497.0"
         },
         {
           "certificate_sha256": [
@@ -24043,25 +24043,25 @@
           },
           "files": [
             {
-              "artifact": "8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761",
+              "artifact": "64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7",
+              "artifact": "02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "2e5b5db829842b6f492569f5f5be198042c674b874e3f8598a79790216b57f4c",
+              "artifact": "8735a2cb39acb36d594dc3f539999ba27f41197b67f6d2e1d3886d3b094dea7a",
               "original_name": "split_config.en.apk",
               "role": "split",
               "split": "config.en"
             },
             {
-              "artifact": "bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc",
+              "artifact": "b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -24069,8 +24069,8 @@
           ],
           "id": "px_9a",
           "profile_fingerprint": "70530b19b4e8d093ad7860d9d1ff917dfa84e4d573e9029207a5318e786be551",
-          "version_code": 4165,
-          "version_name": "5.496.0"
+          "version_code": 4171,
+          "version_name": "5.497.0"
         }
       ]
     },
@@ -86708,50 +86708,50 @@
     {
       "assets": [
         {
-          "name": "8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761.apk",
+          "name": "64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6.apk",
           "role": "base",
-          "sha256": "8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761",
-          "size": 121599147,
+          "sha256": "64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6",
+          "size": 122680773,
           "split": "",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/8b67b0b4afdeff754e91212279f861117a8a4110ba4cd136c1b283217eef6761.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/64a158395f5e7294baefe09cbf370384bc2ee7bd2d59306e8a5afac9620de8b6.apk"
         },
         {
-          "name": "d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7.apk",
+          "name": "02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0.apk",
           "role": "split",
-          "sha256": "d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7",
+          "sha256": "02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0",
           "size": 15910100,
           "split": "config.arm64_v8a",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/d7cb1b0eddfb8ace27aed9b6fd538007a0dfec6ad2158a1f8d535fd8242c32d7.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/02e525367db6a1f740ecce3ecbc3750772d299e34904bb7e8059ab5cf67e5be0.apk"
         },
         {
-          "name": "2e5b5db829842b6f492569f5f5be198042c674b874e3f8598a79790216b57f4c.apk",
+          "name": "8735a2cb39acb36d594dc3f539999ba27f41197b67f6d2e1d3886d3b094dea7a.apk",
           "role": "split",
-          "sha256": "2e5b5db829842b6f492569f5f5be198042c674b874e3f8598a79790216b57f4c",
+          "sha256": "8735a2cb39acb36d594dc3f539999ba27f41197b67f6d2e1d3886d3b094dea7a",
           "size": 782546,
           "split": "config.en",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/2e5b5db829842b6f492569f5f5be198042c674b874e3f8598a79790216b57f4c.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/8735a2cb39acb36d594dc3f539999ba27f41197b67f6d2e1d3886d3b094dea7a.apk"
         },
         {
-          "name": "bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc.apk",
+          "name": "b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816.apk",
           "role": "split",
-          "sha256": "bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc",
+          "sha256": "b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816",
           "size": 2370256,
           "split": "config.xxhdpi",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/bbe99322b133ab36aeb54fc650c9961d402a29688caccaa56c5288f43aa1ecdc.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/b6a2a919e208af00267782196c58c4247930bb6b25dbcc65694e256e434be816.apk"
         }
       ],
       "certificate_sha256": [
         "e29e741af1ed089e8ba189fe55b3eee768308217502b8ecfe3a5c216a51dc3bf"
       ],
-      "manifest_sha256": "ca4d3e6777c4cf8b8bc2af6b17c67a6f04336bafd9afb921488d2fb7695c009b",
+      "manifest_sha256": "06a59de125c1929b8c58f8e91907cb417f61c27c539140c1907396c2fbb08070",
       "manifest_size": 1255,
-      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/manifest-ca4d3e6777c4cf8b8bc2af6b17c67a6f04336bafd9afb921488d2fb7695c009b.json",
+      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.bumble.app-library/manifest-06a59de125c1929b8c58f8e91907cb417f61c27c539140c1907396c2fbb08070.json",
       "metadata_url": "https://raw.githubusercontent.com/wyrtensi/wystore-library/main/library/apps/com.bumble.app/metadata.json",
       "package": "com.bumble.app",
       "profile": "px_9a",
       "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.bumble.app-library",
-      "version_code": 4165,
-      "version_name": "5.496.0"
+      "version_code": 4171,
+      "version_name": "5.497.0"
     },
     {
       "assets": [
