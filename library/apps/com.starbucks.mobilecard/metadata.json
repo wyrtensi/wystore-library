@@ -8,7 +8,7 @@
       "developer": "Starbucks Coffee Company",
       "description": "More of what you love—all in one place. The Starbucks® app is the easiest way to order ahead, earn Rewards, send eGifts and enjoy the best of Starbucks.<br><br>Save time by ordering and paying ahead. Get exactly what you want with straightforward customization. Make pickup even easier by saving your go-to cafés. And reorder your favorites with a few taps.<br><br>For our Starbucks Rewards members: you’ll be able to earn Stars toward free food and drinks, unlock exclusive perks, receive personalized offers and even enjoy a special birthday reward.<br><br>It’s also the best way to keep your Starbucks Cards organized, quickly send eGifts and find the closest coffeehouse with the hours and amenities you’re looking for.<br><br>Download the app now for a simplified, more rewarding Starbucks experience.<br><br>Starbucks Rewards membership required for select features and benefits. Terms and participating store restrictions apply.",
       "shortDescription": "Заказывайте, оплачивайте и получайте вознаграждение",
-      "versionName": "6.137",
+      "versionName": "6.138",
       "updatedDate": "2026-12-16",
       "playUrl": "https://play.google.com/store/apps/details?id=com.starbucks.mobilecard",
       "changelog": "We made some changes to make things run smoothly.",
@@ -29,7 +29,7 @@
       "developer": "Starbucks Coffee Company",
       "description": "More of what you love—all in one place. The Starbucks® app is the easiest way to order ahead, earn Rewards, send eGifts and enjoy the best of Starbucks.<br><br>Save time by ordering and paying ahead. Get exactly what you want with straightforward customization. Make pickup even easier by saving your go-to cafés. And reorder your favorites with a few taps.<br><br>For our Starbucks Rewards members: you’ll be able to earn Stars toward free food and drinks, unlock exclusive perks, receive personalized offers and even enjoy a special birthday reward.<br><br>It’s also the best way to keep your Starbucks Cards organized, quickly send eGifts and find the closest coffeehouse with the hours and amenities you’re looking for.<br><br>Download the app now for a simplified, more rewarding Starbucks experience.<br><br>Starbucks Rewards membership required for select features and benefits. Terms and participating store restrictions apply.",
       "shortDescription": "Order, pay and get rewarded",
-      "versionName": "6.137",
+      "versionName": "6.138",
       "updatedDate": "2026-12-16",
       "playUrl": "https://play.google.com/store/apps/details?id=com.starbucks.mobilecard",
       "changelog": "We made some changes to make things run smoothly.",
@@ -97,6 +97,11 @@
         "versionName": "6.137",
         "updatedDate": "2026-12-16",
         "text": "We made some changes to make things run smoothly."
+      },
+      {
+        "versionName": "6.138",
+        "updatedDate": "2026-12-16",
+        "text": "We made some changes to make things run smoothly."
       }
     ],
     "en_US": [
@@ -147,6 +152,11 @@
       },
       {
         "versionName": "6.137",
+        "updatedDate": "2026-12-16",
+        "text": "We made some changes to make things run smoothly."
+      },
+      {
+        "versionName": "6.138",
         "updatedDate": "2026-12-16",
         "text": "We made some changes to make things run smoothly."
       }

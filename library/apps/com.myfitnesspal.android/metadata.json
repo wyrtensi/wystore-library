@@ -32,7 +32,7 @@
       "versionName": null,
       "updatedDate": "2026-12-11",
       "playUrl": "https://play.google.com/store/apps/details?id=com.myfitnesspal.android",
-      "changelog": "✅Fixed: Quick Add wasn't working for some non-English and non-US users.<br>➡️Now you can add calories on the fly, wherever you are.<br><br>✅Fixed: Sign-in was timing out for some users with no way to cancel.<br>➡️Now signing in runs smooth as a protein shake – with a way to back out, just in case.<br><br>🪰 No bugs were harmed in the making of this update. Just released back into the wild.<br><br>*For all the latest fixes, update to the latest app version",
+      "changelog": "✅Fixed: Text you typed in the meal planning search bar vanished when your device rotated.<br>➡️Now it stays put no matter how you hold your phone.<br><br>✅Fixed: Some users were being signed out when their device had trouble securely saving their login.<br>➡️Now you stay signed in, safe and secure.<br><br>That's a wrap on 2026! Thanks for logging with us all year long – here’s to a bug-light, protein-heavy 2027.<br><br>*For all the latest fixes, update to the latest app version",
       "icon": "images/3b55df28edc9fe7b3a38171fec40843a7d917b08d3e398dec2f273d9b88f4756.png",
       "screenshots": [
         "images/a50145da03fe5432d41f0f7cc0d6038eecc25d967ab272742c0fc1c31e53c1d0.jpg",
@@ -144,6 +144,11 @@
         "versionName": null,
         "updatedDate": "2026-12-11",
         "text": "✅Fixed: Quick Add wasn't working for some non-English and non-US users.<br>➡️Now you can add calories on the fly, wherever you are.<br><br>✅Fixed: Sign-in was timing out for some users with no way to cancel.<br>➡️Now signing in runs smooth as a protein shake – with a way to back out, just in case.<br><br>🪰 No bugs were harmed in the making of this update. Just released back into the wild.<br><br>*For all the latest fixes, update to the latest app version"
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-11",
+        "text": "✅Fixed: Text you typed in the meal planning search bar vanished when your device rotated.<br>➡️Now it stays put no matter how you hold your phone.<br><br>✅Fixed: Some users were being signed out when their device had trouble securely saving their login.<br>➡️Now you stay signed in, safe and secure.<br><br>That's a wrap on 2026! Thanks for logging with us all year long – here’s to a bug-light, protein-heavy 2027.<br><br>*For all the latest fixes, update to the latest app version"
       }
     ]
   },
