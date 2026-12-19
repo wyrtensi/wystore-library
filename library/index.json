@@ -44204,12 +44204,6 @@
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/5c24f10dc9bb8cca010d81b4d026b679b9f32bd39e015a897639bbbf25aafda6.apk"
         },
         {
-          "name": "77cf9d1206a68500fee8de305b09858d5210df9c156af7815df0445168a81c67.apk",
-          "sha256": "77cf9d1206a68500fee8de305b09858d5210df9c156af7815df0445168a81c67",
-          "size": 4697415,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/77cf9d1206a68500fee8de305b09858d5210df9c156af7815df0445168a81c67.apk"
-        },
-        {
           "name": "79014e53eaa81ff9f51738ae5de28e3d019959baa4a98855f6638137a73cb00b.apk",
           "sha256": "79014e53eaa81ff9f51738ae5de28e3d019959baa4a98855f6638137a73cb00b",
           "size": 289808082,
@@ -44238,12 +44232,6 @@
           "sha256": "fb6a833986a4f29b45e5dd2757aa159aaf1cb6f8e1c3b9d84006490f64d463ab",
           "size": 3239020,
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/fb6a833986a4f29b45e5dd2757aa159aaf1cb6f8e1c3b9d84006490f64d463ab.apk"
-        },
-        {
-          "name": "fc5ec720dda0f7a92cfed8441a3bfb8dd9773a45f18038d41078d145479f67a0.apk",
-          "sha256": "fc5ec720dda0f7a92cfed8441a3bfb8dd9773a45f18038d41078d145479f67a0",
-          "size": 289201874,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/fc5ec720dda0f7a92cfed8441a3bfb8dd9773a45f18038d41078d145479f67a0.apk"
         }
       ],
       "default_variant": "px_9a",
@@ -44251,16 +44239,16 @@
       "package": "com.instagram.android",
       "publication": {
         "catalog": {
-          "name": "catalog-16525cbdc382b31567be64e38f47af79f1f30cb48e6459848d65842f53d433d4.json",
-          "sha256": "16525cbdc382b31567be64e38f47af79f1f30cb48e6459848d65842f53d433d4",
-          "size": 45837,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/catalog-16525cbdc382b31567be64e38f47af79f1f30cb48e6459848d65842f53d433d4.json"
+          "name": "catalog-b79a2e55c0410000206be6af3a54005d1d924b634d330992f12a2a27058a6bcf.json",
+          "sha256": "b79a2e55c0410000206be6af3a54005d1d924b634d330992f12a2a27058a6bcf",
+          "size": 45071,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/catalog-b79a2e55c0410000206be6af3a54005d1d924b634d330992f12a2a27058a6bcf.json"
         },
         "compat_manifest": {
-          "name": "manifest-fc1015c7b40ac59a84651259cc79993122ea252f7ebada6d9b8b16051c144c7c.json",
-          "sha256": "fc1015c7b40ac59a84651259cc79993122ea252f7ebada6d9b8b16051c144c7c",
+          "name": "manifest-e735a9f4c6e3203ed5ce33ed1a735f5d7310f7e8c6983f6eb41cf76244850fc6.json",
+          "sha256": "e735a9f4c6e3203ed5ce33ed1a735f5d7310f7e8c6983f6eb41cf76244850fc6",
           "size": 825,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/manifest-fc1015c7b40ac59a84651259cc79993122ea252f7ebada6d9b8b16051c144c7c.json"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/manifest-e735a9f4c6e3203ed5ce33ed1a735f5d7310f7e8c6983f6eb41cf76244850fc6.json"
         },
         "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.instagram.android-library",
         "tag": "com.instagram.android-library"
@@ -45602,13 +45590,13 @@
           },
           "files": [
             {
-              "artifact": "fc5ec720dda0f7a92cfed8441a3bfb8dd9773a45f18038d41078d145479f67a0",
+              "artifact": "79014e53eaa81ff9f51738ae5de28e3d019959baa4a98855f6638137a73cb00b",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "77cf9d1206a68500fee8de305b09858d5210df9c156af7815df0445168a81c67",
+              "artifact": "bed5bde62e8175b8f861d831eb3a924010e2957d5e1b091b4d948c9db4d69164",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -45616,7 +45604,7 @@
           ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
-          "version_code": 386514757,
+          "version_code": 386514807,
           "version_name": "459.1.0.56.68"
         },
         {
@@ -46317,13 +46305,13 @@
           },
           "files": [
             {
-              "artifact": "fc5ec720dda0f7a92cfed8441a3bfb8dd9773a45f18038d41078d145479f67a0",
+              "artifact": "79014e53eaa81ff9f51738ae5de28e3d019959baa4a98855f6638137a73cb00b",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "77cf9d1206a68500fee8de305b09858d5210df9c156af7815df0445168a81c67",
+              "artifact": "bed5bde62e8175b8f861d831eb3a924010e2957d5e1b091b4d948c9db4d69164",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -46331,7 +46319,7 @@
           ],
           "id": "px_9a",
           "profile_fingerprint": "70530b19b4e8d093ad7860d9d1ff917dfa84e4d573e9029207a5318e786be551",
-          "version_code": 386514757,
+          "version_code": 386514807,
           "version_name": "459.1.0.56.68"
         }
       ]
@@ -87436,20 +87424,20 @@
     {
       "assets": [
         {
-          "name": "fc5ec720dda0f7a92cfed8441a3bfb8dd9773a45f18038d41078d145479f67a0.apk",
+          "name": "79014e53eaa81ff9f51738ae5de28e3d019959baa4a98855f6638137a73cb00b.apk",
           "role": "base",
-          "sha256": "fc5ec720dda0f7a92cfed8441a3bfb8dd9773a45f18038d41078d145479f67a0",
-          "size": 289201874,
+          "sha256": "79014e53eaa81ff9f51738ae5de28e3d019959baa4a98855f6638137a73cb00b",
+          "size": 289808082,
           "split": "",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/fc5ec720dda0f7a92cfed8441a3bfb8dd9773a45f18038d41078d145479f67a0.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/79014e53eaa81ff9f51738ae5de28e3d019959baa4a98855f6638137a73cb00b.apk"
         },
         {
-          "name": "77cf9d1206a68500fee8de305b09858d5210df9c156af7815df0445168a81c67.apk",
+          "name": "bed5bde62e8175b8f861d831eb3a924010e2957d5e1b091b4d948c9db4d69164.apk",
           "role": "split",
-          "sha256": "77cf9d1206a68500fee8de305b09858d5210df9c156af7815df0445168a81c67",
+          "sha256": "bed5bde62e8175b8f861d831eb3a924010e2957d5e1b091b4d948c9db4d69164",
           "size": 4697415,
           "split": "config.xxhdpi",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/77cf9d1206a68500fee8de305b09858d5210df9c156af7815df0445168a81c67.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/bed5bde62e8175b8f861d831eb3a924010e2957d5e1b091b4d948c9db4d69164.apk"
         }
       ],
       "certificate_scope": {
@@ -87459,14 +87447,14 @@
       "certificate_sha256": [
         "3a10c50c18ba937506c2875e9047be74f8fd8b86fae2ff9feaa50a81fcb4c014"
       ],
-      "manifest_sha256": "fc1015c7b40ac59a84651259cc79993122ea252f7ebada6d9b8b16051c144c7c",
+      "manifest_sha256": "e735a9f4c6e3203ed5ce33ed1a735f5d7310f7e8c6983f6eb41cf76244850fc6",
       "manifest_size": 825,
-      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/manifest-fc1015c7b40ac59a84651259cc79993122ea252f7ebada6d9b8b16051c144c7c.json",
+      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.instagram.android-library/manifest-e735a9f4c6e3203ed5ce33ed1a735f5d7310f7e8c6983f6eb41cf76244850fc6.json",
       "metadata_url": "https://raw.githubusercontent.com/wyrtensi/wystore-library/main/library/apps/com.instagram.android/metadata.json",
       "package": "com.instagram.android",
       "profile": "px_9a",
       "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.instagram.android-library",
-      "version_code": 386514757,
+      "version_code": 386514807,
       "version_name": "459.1.0.56.68"
     },
     {
