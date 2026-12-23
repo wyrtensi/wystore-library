@@ -142,6 +142,8 @@ def run(config, repository, output, client, publisher, profiles, check_only=Fals
                         unavailable[profile_id] = {'id': profile_id, 'version_code': version, 'profile_fingerprint': fingerprints[profile_id], 'reason': error.reason}
                         if error.minimum_sdk is not None:
                             unavailable[profile_id]['minimum_sdk'] = error.minimum_sdk
+                        if error.maximum_sdk is not None:
+                            unavailable[profile_id]['maximum_sdk'] = error.maximum_sdk
                         shutil.rmtree(folder)
                         continue
                     if version_name is not None and not isinstance(version_name, str):

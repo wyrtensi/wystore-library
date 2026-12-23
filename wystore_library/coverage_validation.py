@@ -90,6 +90,8 @@ def validate_batch(config, profiles, index, client, report_path, batch_index, ba
                             record.update(status='incompatible', reason=error.reason)
                             if error.minimum_sdk is not None:
                                 record['minimum_sdk'] = error.minimum_sdk
+                            if error.maximum_sdk is not None:
+                                record['maximum_sdk'] = error.maximum_sdk
             except PlayError as error:
                 record.update(status=_play_status(error), stage=stage)
                 report['records'].append(record)

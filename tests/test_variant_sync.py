@@ -267,3 +267,18 @@ class VariantSyncTests(unittest.TestCase):
         self.publisher.publish_index.assert_called_once()
         self.assertEqual([a['package'] for a in self.committed['applications']], ['org.example.good'])
         self.assertEqual(self.committed['migration_pending'], ['org.example.bad'])
+
+    @patch('wystore_library.variant_sync.collect_compatibility')
+    @patch('wystore_library.variant_sync.verify_manifest')
+    def test_max_sdk_incompatibility_records_reason_and_maximum_sdk(self, verify, compatibility):
+        from wystore_library.compatibility import ProfileIncompatible
+        verify.return_value = self.verified
+        def compatible(folder, verified, profile, device):
+            if profile['id'] == 'android17_arm64_en':
+                raise ProfileIncompatible('max_sdk', maximum_sdk=36)
+            return {'min_sdk': 26}
+        compatibility.side_effect = compatible
+        run(self.config, 'owner/repo', self.root / 'out', self.client, self.publisher, self.profiles)
+        unavailable = self.committed['applications'][0]['unavailable']
+        self.assertEqual(len(unavailable), 1)
+        self.assertEqual((unavailable[0]['id'], unavailable[0]['reason'], unavailable[0]['maximum_sdk']), ('android17_arm64_en', 'max_sdk', 36))
