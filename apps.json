@@ -520,6 +520,14 @@
       ],
       "name": "X",
       "category": "Social"
+    },
+    {
+      "package": "com.google.android.apps.labs.language.tailwind",
+      "profiles": [
+        "px_9a"
+      ],
+      "name": "Gemini Notebook",
+      "category": "AI assistants"
     }
   ]
 }
