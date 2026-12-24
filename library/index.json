@@ -38862,6 +38862,24 @@
           "sha256": "63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4",
           "size": 175198567,
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4.apk"
+        },
+        {
+          "name": "74aedd4ab300f04b2a961ffb25334202210f7c5814adc02e8dab268444517e4b.apk",
+          "sha256": "74aedd4ab300f04b2a961ffb25334202210f7c5814adc02e8dab268444517e4b",
+          "size": 1425817,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/74aedd4ab300f04b2a961ffb25334202210f7c5814adc02e8dab268444517e4b.apk"
+        },
+        {
+          "name": "75a8e4202d9863525400b516d32f9149861eb02c217acf9871c1ac5e8d111d11.apk",
+          "sha256": "75a8e4202d9863525400b516d32f9149861eb02c217acf9871c1ac5e8d111d11",
+          "size": 175198567,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/75a8e4202d9863525400b516d32f9149861eb02c217acf9871c1ac5e8d111d11.apk"
+        },
+        {
+          "name": "98bf6b21570cf52c50330be18aa75cc17614d2393a91eee87f213a477638ea3f.apk",
+          "sha256": "98bf6b21570cf52c50330be18aa75cc17614d2393a91eee87f213a477638ea3f",
+          "size": 61063950,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/98bf6b21570cf52c50330be18aa75cc17614d2393a91eee87f213a477638ea3f.apk"
         }
       ],
       "default_variant": "px_9a",
@@ -38869,16 +38887,16 @@
       "package": "com.facebook.stella",
       "publication": {
         "catalog": {
-          "name": "catalog-75e90d730868c0aae174f3ad0a7375b4aae52d35499a8476bf0595846af4c61f.json",
-          "sha256": "75e90d730868c0aae174f3ad0a7375b4aae52d35499a8476bf0595846af4c61f",
-          "size": 29126,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/catalog-75e90d730868c0aae174f3ad0a7375b4aae52d35499a8476bf0595846af4c61f.json"
+          "name": "catalog-b44b5709537a15d7ee672737d7cfd427b9e763391a2fa9ad6101e7a93b561b5f.json",
+          "sha256": "b44b5709537a15d7ee672737d7cfd427b9e763391a2fa9ad6101e7a93b561b5f",
+          "size": 41784,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/catalog-b44b5709537a15d7ee672737d7cfd427b9e763391a2fa9ad6101e7a93b561b5f.json"
         },
         "compat_manifest": {
-          "name": "manifest-ca92f21aae5e0c4e02aead251e80c86d8a263280641a2d882082071880b6c829.json",
-          "sha256": "ca92f21aae5e0c4e02aead251e80c86d8a263280641a2d882082071880b6c829",
+          "name": "manifest-4054ab361d2a964a7da2e49481102ceaeb1c442fa6c8330705c46f3e5b8cacd8.json",
+          "sha256": "4054ab361d2a964a7da2e49481102ceaeb1c442fa6c8330705c46f3e5b8cacd8",
           "size": 829,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/manifest-ca92f21aae5e0c4e02aead251e80c86d8a263280641a2d882082071880b6c829.json"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/manifest-4054ab361d2a964a7da2e49481102ceaeb1c442fa6c8330705c46f3e5b8cacd8.json"
         },
         "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.facebook.stella-library",
         "tag": "com.facebook.stella-library"
@@ -39221,13 +39239,13 @@
           },
           "files": [
             {
-              "artifact": "16d5a50cd8521d10ebf456bc447a8d61dfb132303b9042dd6ce687b9b59bbb42",
+              "artifact": "50a670e38a646d548adf85b6580e5f37b85331f93cbf1576df64139418b78937",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "0595ddd932b021e35733398ee60ad6c11d549600ce8273549c3f63f05171b05f",
+              "artifact": "63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
@@ -39235,7 +39253,7 @@
           ],
           "id": "android12_arm64_ru",
           "profile_fingerprint": "5a2267b4736decfe804b29899f1f137060dde5906293c25dda370e1fe4ff3aad",
-          "version_code": 970402455,
+          "version_code": 970402458,
           "version_name": "304.1.0.26.160"
         },
         {
@@ -39527,6 +39545,298 @@
           ],
           "id": "android13_arm64_ru",
           "profile_fingerprint": "b23f7adb65a6a5f447ff8185436c3502b6fc52d5bded813093149ee9f2c00e35",
+          "version_code": 970402458,
+          "version_name": "304.1.0.26.160"
+        },
+        {
+          "certificate_scope": {
+            "mode": "android-sdk",
+            "sdk": 34
+          },
+          "certificate_sha256": [
+            "c56f50a826029dbd893a527103a224ca1ca2074ed79deee76fae18e1d6e6c768"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": 131072,
+            "languages": [
+              "af",
+              "am",
+              "ar",
+              "as",
+              "az",
+              "be",
+              "bg",
+              "bn",
+              "bs",
+              "ca",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "en-AU",
+              "en-CA",
+              "en-GB",
+              "en-IN",
+              "en-XC",
+              "es",
+              "es-ES",
+              "es-US",
+              "et",
+              "eu",
+              "fa",
+              "fi",
+              "fr",
+              "fr-CA",
+              "gl",
+              "gu",
+              "he",
+              "hi",
+              "hr",
+              "hu",
+              "hy",
+              "in",
+              "is",
+              "it",
+              "iw",
+              "ja",
+              "ka",
+              "kk",
+              "km",
+              "kn",
+              "ko",
+              "ky",
+              "lo",
+              "lt",
+              "lv",
+              "mk",
+              "ml",
+              "mn",
+              "mr",
+              "ms",
+              "my",
+              "nb",
+              "ne",
+              "nl",
+              "or",
+              "pa",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ro",
+              "ru",
+              "si",
+              "sk",
+              "sl",
+              "sq",
+              "sr",
+              "sr-Latn",
+              "sv",
+              "sw",
+              "ta",
+              "te",
+              "th",
+              "tl",
+              "tr",
+              "uk",
+              "ur",
+              "uz",
+              "vi",
+              "zh-CN",
+              "zh-HK",
+              "zh-TW",
+              "zu"
+            ],
+            "locale": "en_US",
+            "min_sdk": 29,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.bluetooth_le",
+              "android.hardware.camera",
+              "android.hardware.camera.autofocus",
+              "android.hardware.faketouch",
+              "android.hardware.location",
+              "android.hardware.microphone",
+              "android.hardware.screen.portrait",
+              "android.software.companion_device_setup"
+            ],
+            "required_split_types": [
+              "base__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "50a670e38a646d548adf85b6580e5f37b85331f93cbf1576df64139418b78937",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            }
+          ],
+          "id": "android14_arm64_en",
+          "profile_fingerprint": "817e5b30eda20f150ef80bcfe8a17503cdafbc532f37cbddb095f7f2db9381e2",
+          "version_code": 970402458,
+          "version_name": "304.1.0.26.160"
+        },
+        {
+          "certificate_scope": {
+            "mode": "android-sdk",
+            "sdk": 34
+          },
+          "certificate_sha256": [
+            "c56f50a826029dbd893a527103a224ca1ca2074ed79deee76fae18e1d6e6c768"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": 131072,
+            "languages": [
+              "af",
+              "am",
+              "ar",
+              "as",
+              "az",
+              "be",
+              "bg",
+              "bn",
+              "bs",
+              "ca",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "en-AU",
+              "en-CA",
+              "en-GB",
+              "en-IN",
+              "en-XC",
+              "es",
+              "es-ES",
+              "es-US",
+              "et",
+              "eu",
+              "fa",
+              "fi",
+              "fr",
+              "fr-CA",
+              "gl",
+              "gu",
+              "he",
+              "hi",
+              "hr",
+              "hu",
+              "hy",
+              "in",
+              "is",
+              "it",
+              "iw",
+              "ja",
+              "ka",
+              "kk",
+              "km",
+              "kn",
+              "ko",
+              "ky",
+              "lo",
+              "lt",
+              "lv",
+              "mk",
+              "ml",
+              "mn",
+              "mr",
+              "ms",
+              "my",
+              "nb",
+              "ne",
+              "nl",
+              "or",
+              "pa",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ro",
+              "ru",
+              "si",
+              "sk",
+              "sl",
+              "sq",
+              "sr",
+              "sr-Latn",
+              "sv",
+              "sw",
+              "ta",
+              "te",
+              "th",
+              "tl",
+              "tr",
+              "uk",
+              "ur",
+              "uz",
+              "vi",
+              "zh-CN",
+              "zh-HK",
+              "zh-TW",
+              "zu"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 29,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.bluetooth_le",
+              "android.hardware.camera",
+              "android.hardware.camera.autofocus",
+              "android.hardware.faketouch",
+              "android.hardware.location",
+              "android.hardware.microphone",
+              "android.hardware.screen.portrait",
+              "android.software.companion_device_setup"
+            ],
+            "required_split_types": [
+              "base__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "50a670e38a646d548adf85b6580e5f37b85331f93cbf1576df64139418b78937",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            }
+          ],
+          "id": "android14_arm64_ru",
+          "profile_fingerprint": "947fca5462f7782be468e8919bb892e745690ef55c87e2d86f44a25ae8dfe6f1",
           "version_code": 970402458,
           "version_name": "304.1.0.26.160"
         },
@@ -39825,6 +40135,218 @@
         {
           "certificate_scope": {
             "mode": "android-sdk",
+            "sdk": 37
+          },
+          "certificate_sha256": [
+            "c56f50a826029dbd893a527103a224ca1ca2074ed79deee76fae18e1d6e6c768"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": 131072,
+            "languages": [
+              "af",
+              "am",
+              "ar",
+              "as",
+              "az",
+              "be",
+              "bg",
+              "bn",
+              "bs",
+              "ca",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "en-AU",
+              "en-CA",
+              "en-GB",
+              "en-IN",
+              "en-XC",
+              "es",
+              "es-ES",
+              "es-US",
+              "et",
+              "eu",
+              "fa",
+              "fi",
+              "fr",
+              "fr-CA",
+              "gl",
+              "gu",
+              "he",
+              "hi",
+              "hr",
+              "hu",
+              "hy",
+              "in",
+              "is",
+              "it",
+              "iw",
+              "ja",
+              "ka",
+              "kk",
+              "km",
+              "kn",
+              "ko",
+              "ky",
+              "lo",
+              "lt",
+              "lv",
+              "mk",
+              "ml",
+              "mn",
+              "mr",
+              "ms",
+              "my",
+              "nb",
+              "ne",
+              "nl",
+              "or",
+              "pa",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ro",
+              "ru",
+              "si",
+              "sk",
+              "sl",
+              "sq",
+              "sr",
+              "sr-Latn",
+              "sv",
+              "sw",
+              "ta",
+              "te",
+              "th",
+              "tl",
+              "tr",
+              "uk",
+              "ur",
+              "uz",
+              "vi",
+              "zh-CN",
+              "zh-HK",
+              "zh-TW",
+              "zu"
+            ],
+            "locale": "en_US",
+            "min_sdk": 29,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.bluetooth_le",
+              "android.hardware.camera",
+              "android.hardware.camera.autofocus",
+              "android.hardware.faketouch",
+              "android.hardware.location",
+              "android.hardware.microphone",
+              "android.hardware.screen.portrait",
+              "android.software.companion_device_setup"
+            ],
+            "required_split_types": [
+              "base__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "16d5a50cd8521d10ebf456bc447a8d61dfb132303b9042dd6ce687b9b59bbb42",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "0595ddd932b021e35733398ee60ad6c11d549600ce8273549c3f63f05171b05f",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            }
+          ],
+          "id": "android17_arm64_en",
+          "profile_fingerprint": "5e33f56bf84fcc5034cbe965454665fee842cabe2477ded98b6969a93198a3d6",
+          "version_code": 970402455,
+          "version_name": "304.1.0.26.160"
+        },
+        {
+          "certificate_scope": {
+            "mode": "android-sdk",
+            "sdk": 37
+          },
+          "certificate_sha256": [
+            "c56f50a826029dbd893a527103a224ca1ca2074ed79deee76fae18e1d6e6c768"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": 131072,
+            "languages": [
+              "ru"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 29,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.bluetooth_le",
+              "android.hardware.camera",
+              "android.hardware.camera.autofocus",
+              "android.hardware.faketouch",
+              "android.hardware.location",
+              "android.hardware.microphone",
+              "android.hardware.screen.portrait",
+              "android.software.companion_device_setup"
+            ],
+            "required_split_types": [
+              "base__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "98bf6b21570cf52c50330be18aa75cc17614d2393a91eee87f213a477638ea3f",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "75a8e4202d9863525400b516d32f9149861eb02c217acf9871c1ac5e8d111d11",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "74aedd4ab300f04b2a961ffb25334202210f7c5814adc02e8dab268444517e4b",
+              "original_name": "split_config.ru.apk",
+              "role": "split",
+              "split": "config.ru"
+            }
+          ],
+          "id": "android17_arm64_ru",
+          "profile_fingerprint": "3351568f3a3d51fcbad509795cb339fb6093176d29ef9865b2a4809ac4398a6f",
+          "version_code": 970402456,
+          "version_name": "304.1.0.26.160"
+        },
+        {
+          "certificate_scope": {
+            "mode": "android-sdk",
             "sdk": 35
           },
           "certificate_sha256": [
@@ -40097,13 +40619,13 @@
           },
           "files": [
             {
-              "artifact": "16d5a50cd8521d10ebf456bc447a8d61dfb132303b9042dd6ce687b9b59bbb42",
+              "artifact": "50a670e38a646d548adf85b6580e5f37b85331f93cbf1576df64139418b78937",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "0595ddd932b021e35733398ee60ad6c11d549600ce8273549c3f63f05171b05f",
+              "artifact": "63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
@@ -40111,7 +40633,7 @@
           ],
           "id": "px_9a",
           "profile_fingerprint": "70530b19b4e8d093ad7860d9d1ff917dfa84e4d573e9029207a5318e786be551",
-          "version_code": 970402455,
+          "version_code": 970402458,
           "version_name": "304.1.0.26.160"
         }
       ]
@@ -102474,20 +102996,20 @@
     {
       "assets": [
         {
-          "name": "16d5a50cd8521d10ebf456bc447a8d61dfb132303b9042dd6ce687b9b59bbb42.apk",
+          "name": "50a670e38a646d548adf85b6580e5f37b85331f93cbf1576df64139418b78937.apk",
           "role": "base",
-          "sha256": "16d5a50cd8521d10ebf456bc447a8d61dfb132303b9042dd6ce687b9b59bbb42",
+          "sha256": "50a670e38a646d548adf85b6580e5f37b85331f93cbf1576df64139418b78937",
           "size": 117035731,
           "split": "",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/16d5a50cd8521d10ebf456bc447a8d61dfb132303b9042dd6ce687b9b59bbb42.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/50a670e38a646d548adf85b6580e5f37b85331f93cbf1576df64139418b78937.apk"
         },
         {
-          "name": "0595ddd932b021e35733398ee60ad6c11d549600ce8273549c3f63f05171b05f.apk",
+          "name": "63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4.apk",
           "role": "split",
-          "sha256": "0595ddd932b021e35733398ee60ad6c11d549600ce8273549c3f63f05171b05f",
+          "sha256": "63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4",
           "size": 175198567,
           "split": "config.arm64_v8a",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/0595ddd932b021e35733398ee60ad6c11d549600ce8273549c3f63f05171b05f.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4.apk"
         }
       ],
       "certificate_scope": {
@@ -102497,14 +103019,14 @@
       "certificate_sha256": [
         "c56f50a826029dbd893a527103a224ca1ca2074ed79deee76fae18e1d6e6c768"
       ],
-      "manifest_sha256": "ca92f21aae5e0c4e02aead251e80c86d8a263280641a2d882082071880b6c829",
+      "manifest_sha256": "4054ab361d2a964a7da2e49481102ceaeb1c442fa6c8330705c46f3e5b8cacd8",
       "manifest_size": 829,
-      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/manifest-ca92f21aae5e0c4e02aead251e80c86d8a263280641a2d882082071880b6c829.json",
+      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/manifest-4054ab361d2a964a7da2e49481102ceaeb1c442fa6c8330705c46f3e5b8cacd8.json",
       "metadata_url": "https://raw.githubusercontent.com/wyrtensi/wystore-library/main/library/apps/com.facebook.stella/metadata.json",
       "package": "com.facebook.stella",
       "profile": "px_9a",
       "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.facebook.stella-library",
-      "version_code": 970402455,
+      "version_code": 970402458,
       "version_name": "304.1.0.26.160"
     },
     {
