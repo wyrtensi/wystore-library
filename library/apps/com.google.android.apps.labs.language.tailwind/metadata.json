@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "package": "com.google.android.apps.labs.language.tailwind",
+  "market": "us",
+  "locales": {
+    "ru_RU": {
+      "title": "Gemini Notebook",
+      "developer": "Google LLC",
+      "description": "Turn complexity into clarity with Gemini Notebook, your brain’s new best friend. Join the millions of students, creators, researchers, professionals, CEOs, and more who are saving time, getting stuff done, and learning in new ways.<br><br>“One of the most compelling and completely flabbergasting demonstrations of AI’s potential yet.” – The Wall Street Journal<br><br>Now, with the Gemini Notebook app, you can create and access notebooks, ask questions whenever you think of them, and listen to your podcast-style Audio Overviews on the go with background playback and offline support.<br><br>📚 UPLOAD SOURCES<br>Upload all your long and complex PDFs, websites, YouTube videos, or text into a notebook.<br><br>💬 INSIGHTS YOU CAN TRUST<br>Gemini Notebook becomes an expert on your sources, summarizing them and making interesting connections. Then, you can ask it questions about, well, anything — and you can trust the answers, since your sources are cited in-line.<br><br>🎧 LEARN ON YOUR TERMS<br>Long blocks of text not your preferred way to learn? Transform what you uploaded into something more your speed, like a podcast-style audio discussion with two engaging AI hosts. You can even join the show to ask questions or steer the conversation in a different direction.",
+      "shortDescription": "Поймите что угодно с персонализированным помощником по исследованиям в области искусственного интеллекта",
+      "versionName": null,
+      "updatedDate": "2026-12-12",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.language.tailwind",
+      "changelog": "Refreshed Design<br>• Experience a cleaner, redesigned interface across your home page, notebooks, chat composer, and Studio customization sheets in both light and dark modes.<br><br>Immersive Audio Overviews<br>• Turn your sources into immersive audio shows in the Studio tab by picking from suggested shows or customizing your own length and language.",
+      "icon": "images/de7d3ed96ff6dedcfcb2643460b453b83379035a45b821c24e64b70630cb8b8c.png",
+      "screenshots": [
+        "images/ce5d48605e93d97df7dda8b83a18efccebe748814a002a10d5b4d07e86b69fbf.jpg",
+        "images/ad316d295e7c28269daadc5ab5e31ebe3ff2b60793db947a2e10a60ca9fea584.jpg",
+        "images/58469e5d3f2d6d099b02ce2d9cfbf9b67e51fa01800bd6331cac8c91b6906a7f.jpg",
+        "images/c0c08d2df87be4e784289dbaab418da6a5e090e6005bdff28df710579b855bde.jpg",
+        "images/e48b32c6ef5d09186953b48c51cb47f3207125352c7ed4ea79d871cbad61b155.jpg",
+        "images/db3d0754dd2e6d522e8f66f79880d6d1ab8cff1eaf944cd82434f4fb5fa50b5e.jpg",
+        "images/81c1e9d5a680b2763d77abbd57cfde4912c182edf022cdee1aa215a14589ea2f.jpg",
+        "images/6fd2ac96863582d46d61dc6f467b0ce7f321aff257952174924a729d4fda7efc.jpg"
+      ]
+    },
+    "en_US": {
+      "title": "Gemini Notebook",
+      "developer": "Google LLC",
+      "description": "Turn complexity into clarity with Gemini Notebook, your brain’s new best friend. Join the millions of students, creators, researchers, professionals, CEOs, and more who are saving time, getting stuff done, and learning in new ways.<br><br>“One of the most compelling and completely flabbergasting demonstrations of AI’s potential yet.” – The Wall Street Journal<br><br>Now, with the Gemini Notebook app, you can create and access notebooks, ask questions whenever you think of them, and listen to your podcast-style Audio Overviews on the go with background playback and offline support.<br><br>📚 UPLOAD SOURCES<br>Upload all your long and complex PDFs, websites, YouTube videos, or text into a notebook.<br><br>💬 INSIGHTS YOU CAN TRUST<br>Gemini Notebook becomes an expert on your sources, summarizing them and making interesting connections. Then, you can ask it questions about, well, anything — and you can trust the answers, since your sources are cited in-line.<br><br>🎧 LEARN ON YOUR TERMS<br>Long blocks of text not your preferred way to learn? Transform what you uploaded into something more your speed, like a podcast-style audio discussion with two engaging AI hosts. You can even join the show to ask questions or steer the conversation in a different direction.",
+      "shortDescription": "Understand anything with a personalized AI research assistant",
+      "versionName": null,
+      "updatedDate": "2026-12-12",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.language.tailwind",
+      "changelog": "Refreshed Design<br>• Experience a cleaner, redesigned interface across your home page, notebooks, chat composer, and Studio customization sheets in both light and dark modes.<br><br>Immersive Audio Overviews<br>• Turn your sources into immersive audio shows in the Studio tab by picking from suggested shows or customizing your own length and language.",
+      "icon": "images/de7d3ed96ff6dedcfcb2643460b453b83379035a45b821c24e64b70630cb8b8c.png",
+      "screenshots": [
+        "images/ce5d48605e93d97df7dda8b83a18efccebe748814a002a10d5b4d07e86b69fbf.jpg",
+        "images/ad316d295e7c28269daadc5ab5e31ebe3ff2b60793db947a2e10a60ca9fea584.jpg",
+        "images/58469e5d3f2d6d099b02ce2d9cfbf9b67e51fa01800bd6331cac8c91b6906a7f.jpg",
+        "images/c0c08d2df87be4e784289dbaab418da6a5e090e6005bdff28df710579b855bde.jpg",
+        "images/e48b32c6ef5d09186953b48c51cb47f3207125352c7ed4ea79d871cbad61b155.jpg",
+        "images/db3d0754dd2e6d522e8f66f79880d6d1ab8cff1eaf944cd82434f4fb5fa50b5e.jpg",
+        "images/81c1e9d5a680b2763d77abbd57cfde4912c182edf022cdee1aa215a14589ea2f.jpg",
+        "images/6fd2ac96863582d46d61dc6f467b0ce7f321aff257952174924a729d4fda7efc.jpg"
+      ]
+    }
+  },
+  "changelogHistory": {
+    "ru_RU": [
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-12",
+        "text": "Refreshed Design<br>• Experience a cleaner, redesigned interface across your home page, notebooks, chat composer, and Studio customization sheets in both light and dark modes.<br><br>Immersive Audio Overviews<br>• Turn your sources into immersive audio shows in the Studio tab by picking from suggested shows or customizing your own length and language."
+      }
+    ],
+    "en_US": [
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-12",
+        "text": "Refreshed Design<br>• Experience a cleaner, redesigned interface across your home page, notebooks, chat composer, and Studio customization sheets in both light and dark modes.<br><br>Immersive Audio Overviews<br>• Turn your sources into immersive audio shows in the Studio tab by picking from suggested shows or customizing your own length and language."
+      }
+    ]
+  },
+  "imageSources": {
+    "https://play-lh.googleusercontent.com/gQAp2_D_utKEdDI4Nr6_We5DAl2y7kPzoBKo8IE36rSDZyM_R5emL_t9zG4wHop8iMbFHzDVMlYKNTNSnzPCVw": "de7d3ed96ff6dedcfcb2643460b453b83379035a45b821c24e64b70630cb8b8c.png",
+    "https://play-lh.googleusercontent.com/tH94kslfSi5mmdk_j4dCyU-CwDbEg_AU3HomP8WiCGGQUkrSf0IWotN2qhZWYofY8qAhGc7fZDqvO_HZRr6zuN4": "ce5d48605e93d97df7dda8b83a18efccebe748814a002a10d5b4d07e86b69fbf.jpg",
+    "https://play-lh.googleusercontent.com/uLO8dYzKCwPkNb4SIhXKNFSFUr7jQo7MuTfeLXNhXnvIMi8Ke8Z6eDvSIEvPG6lgS2GY2rV8AEJeb3UedOLCHyc": "ad316d295e7c28269daadc5ab5e31ebe3ff2b60793db947a2e10a60ca9fea584.jpg",
+    "https://play-lh.googleusercontent.com/SsJFQrTCVXQTmwuQQ6H4W-xV3IKRS20KeQTFeaqnh0lVUxOwPoBMEzIwDjS89ci1peq8Jd6mtjgHHNTgW7uroQ": "58469e5d3f2d6d099b02ce2d9cfbf9b67e51fa01800bd6331cac8c91b6906a7f.jpg",
+    "https://play-lh.googleusercontent.com/yEVCMlaQjH22yhaQ6XA3ZeQrD43zSGLEo6aPpOHMhUjw_3UhrNGZWB_YnZWQGbGYq1TOwSVZJEciZl-_FoXADw": "c0c08d2df87be4e784289dbaab418da6a5e090e6005bdff28df710579b855bde.jpg",
+    "https://play-lh.googleusercontent.com/XPZzhBaOnyIzN0NJhYQ5RhjLElpLlvuVP7KLwx568YNIqlEGD9uWT6Pixv_g7kT-H0cpg8g-WBu1Wrupq8z3": "e48b32c6ef5d09186953b48c51cb47f3207125352c7ed4ea79d871cbad61b155.jpg",
+    "https://play-lh.googleusercontent.com/_9bmgdvBDE04TNrvby0PqXUy5NXISjf8Uha-K_sZdVPuLryuuCba6PaQtwUoT7fzHDvBbIDU0aVWiIT3rnzG8w": "db3d0754dd2e6d522e8f66f79880d6d1ab8cff1eaf944cd82434f4fb5fa50b5e.jpg",
+    "https://play-lh.googleusercontent.com/-BHW7hxnZLvyb6q_nH-Y3D2jz0zqSQ1NIH5wkHRSbm_ivSQkdK7bi5oDMjZuQf6QP9jmcXSa7gsLsQTyfmD6tg": "81c1e9d5a680b2763d77abbd57cfde4912c182edf022cdee1aa215a14589ea2f.jpg",
+    "https://play-lh.googleusercontent.com/10MNkeuS3Sr_pkehMrotdodfOgTFaXpZpaL7Frx09fsEq94EbiQCp1QPrq1TbUy44hVLHkzBwRcGMjPFJc2RBg": "6fd2ac96863582d46d61dc6f467b0ce7f321aff257952174924a729d4fda7efc.jpg"
+  }
+}

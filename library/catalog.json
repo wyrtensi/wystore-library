@@ -1366,6 +1366,27 @@
       "categories": [
         "social"
       ]
+    },
+    {
+      "package": "com.google.android.apps.labs.language.tailwind",
+      "metadataPath": "apps/com.google.android.apps.labs.language.tailwind/metadata.json",
+      "title": "Gemini Notebook",
+      "developer": "Google LLC",
+      "icon": "apps/com.google.android.apps.labs.language.tailwind/images/de7d3ed96ff6dedcfcb2643460b453b83379035a45b821c24e64b70630cb8b8c.png",
+      "foreign_category": true,
+      "locales": {
+        "ru_RU": {
+          "title": "Gemini Notebook",
+          "shortDescription": "Поймите что угодно с персонализированным помощником по исследованиям в области искусственного интеллекта"
+        },
+        "en_US": {
+          "title": "Gemini Notebook",
+          "shortDescription": "Understand anything with a personalized AI research assistant"
+        }
+      },
+      "categories": [
+        "ai"
+      ]
     }
   ]
 }
