@@ -31935,10 +31935,10 @@
       "package": "com.deepl.mobiletranslator",
       "publication": {
         "catalog": {
-          "name": "catalog-54d8e0e71484e45a3cc25fe74fd19ebeaa1036e5d1453c27c636d3850f29b75b.json",
-          "sha256": "54d8e0e71484e45a3cc25fe74fd19ebeaa1036e5d1453c27c636d3850f29b75b",
-          "size": 23121,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.deepl.mobiletranslator-library/catalog-54d8e0e71484e45a3cc25fe74fd19ebeaa1036e5d1453c27c636d3850f29b75b.json"
+          "name": "catalog-c290d2be027b4668b913bcc4232fecefe59220ba75581e36340ef0d9a32a27ef.json",
+          "sha256": "c290d2be027b4668b913bcc4232fecefe59220ba75581e36340ef0d9a32a27ef",
+          "size": 30897,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.deepl.mobiletranslator-library/catalog-c290d2be027b4668b913bcc4232fecefe59220ba75581e36340ef0d9a32a27ef.json"
         },
         "compat_manifest": {
           "name": "manifest-00c6dc5ce5cd3fabedc89dc51e7b0cf4a7a0663e172dbb16ca4226c9014daada.json",
@@ -32527,6 +32527,158 @@
               "split": "config.xxhdpi"
             }
           ],
+          "id": "android14_arm64_en",
+          "profile_fingerprint": "817e5b30eda20f150ef80bcfe8a17503cdafbc532f37cbddb095f7f2db9381e2",
+          "version_code": 294,
+          "version_name": "26.51"
+        },
+        {
+          "certificate_sha256": [
+            "efedf66e6429f7f0c6796f64ad08a6d1f05582bf21483656deb400651d1ef5be"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": null,
+            "languages": [
+              "ar",
+              "cs",
+              "de",
+              "es",
+              "es-ES",
+              "fr",
+              "in",
+              "it",
+              "ja",
+              "ko",
+              "nl",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ru",
+              "sv",
+              "tr",
+              "uk",
+              "zh"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 26,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "required_features": [
+              "android.hardware.faketouch",
+              "android.hardware.microphone"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "f4211545d807931a8950e219eff5a80411de97f97721bc631ad7c79cc44ff577",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "342f944e20e21ea74c3d2e46ad688820501052ae044059d16b8ebced29b2a887",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "ae4b449e4f32a85b1c3c8da84a5d87eddd44d3c5cfcb1189bdf742f707572b88",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            }
+          ],
+          "id": "android14_arm64_ru",
+          "profile_fingerprint": "947fca5462f7782be468e8919bb892e745690ef55c87e2d86f44a25ae8dfe6f1",
+          "version_code": 294,
+          "version_name": "26.51"
+        },
+        {
+          "certificate_sha256": [
+            "efedf66e6429f7f0c6796f64ad08a6d1f05582bf21483656deb400651d1ef5be"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": null,
+            "languages": [
+              "ar",
+              "cs",
+              "de",
+              "es",
+              "es-ES",
+              "fr",
+              "in",
+              "it",
+              "ja",
+              "ko",
+              "nl",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ru",
+              "sv",
+              "tr",
+              "uk",
+              "zh"
+            ],
+            "locale": "en_US",
+            "min_sdk": 26,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "required_features": [
+              "android.hardware.faketouch",
+              "android.hardware.microphone"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "f4211545d807931a8950e219eff5a80411de97f97721bc631ad7c79cc44ff577",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "342f944e20e21ea74c3d2e46ad688820501052ae044059d16b8ebced29b2a887",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "ae4b449e4f32a85b1c3c8da84a5d87eddd44d3c5cfcb1189bdf742f707572b88",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            }
+          ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
           "version_code": 294,
@@ -32605,6 +32757,158 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
+          "version_code": 294,
+          "version_name": "26.51"
+        },
+        {
+          "certificate_sha256": [
+            "efedf66e6429f7f0c6796f64ad08a6d1f05582bf21483656deb400651d1ef5be"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": null,
+            "languages": [
+              "ar",
+              "cs",
+              "de",
+              "es",
+              "es-ES",
+              "fr",
+              "in",
+              "it",
+              "ja",
+              "ko",
+              "nl",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ru",
+              "sv",
+              "tr",
+              "uk",
+              "zh"
+            ],
+            "locale": "en_US",
+            "min_sdk": 26,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "required_features": [
+              "android.hardware.faketouch",
+              "android.hardware.microphone"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "f4211545d807931a8950e219eff5a80411de97f97721bc631ad7c79cc44ff577",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "342f944e20e21ea74c3d2e46ad688820501052ae044059d16b8ebced29b2a887",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "ae4b449e4f32a85b1c3c8da84a5d87eddd44d3c5cfcb1189bdf742f707572b88",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            }
+          ],
+          "id": "android17_arm64_en",
+          "profile_fingerprint": "5e33f56bf84fcc5034cbe965454665fee842cabe2477ded98b6969a93198a3d6",
+          "version_code": 294,
+          "version_name": "26.51"
+        },
+        {
+          "certificate_sha256": [
+            "efedf66e6429f7f0c6796f64ad08a6d1f05582bf21483656deb400651d1ef5be"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": null,
+            "languages": [
+              "ar",
+              "cs",
+              "de",
+              "es",
+              "es-ES",
+              "fr",
+              "in",
+              "it",
+              "ja",
+              "ko",
+              "nl",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ru",
+              "sv",
+              "tr",
+              "uk",
+              "zh"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 26,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "required_features": [
+              "android.hardware.faketouch",
+              "android.hardware.microphone"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "f4211545d807931a8950e219eff5a80411de97f97721bc631ad7c79cc44ff577",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "342f944e20e21ea74c3d2e46ad688820501052ae044059d16b8ebced29b2a887",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "ae4b449e4f32a85b1c3c8da84a5d87eddd44d3c5cfcb1189bdf742f707572b88",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            }
+          ],
+          "id": "android17_arm64_ru",
+          "profile_fingerprint": "3351568f3a3d51fcbad509795cb339fb6093176d29ef9865b2a4809ac4398a6f",
           "version_code": 294,
           "version_name": "26.51"
         },
