@@ -7,7 +7,7 @@
 App descriptions, screenshots and release notes from Google Play.<br>
 A companion catalog with verified original app packages.
 
-**Available in [Wy Store 0.6.0 and newer](https://github.com/wyrtensi/wystore/releases/tag/v0.6.0).**
+**Available in [Wy Store 0.6.0 and newer](https://github.com/wyrtensi/wystore/releases/latest).**
 Install selected apps unavailable in the Russian Google Play catalog without
 signing in to Google. The library is a built-in Wy Store source alongside
 RuStore and GitHub; app service availability remains subject to publisher rules.
