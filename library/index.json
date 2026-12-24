@@ -47000,10 +47000,10 @@
       "package": "com.gm.chevrolet.nomad.ownership",
       "publication": {
         "catalog": {
-          "name": "catalog-5927cfaaf988a50b9e393ea01cd3269b703800749abe6cf9325b35386df9925d.json",
-          "sha256": "5927cfaaf988a50b9e393ea01cd3269b703800749abe6cf9325b35386df9925d",
-          "size": 27574,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.gm.chevrolet.nomad.ownership-library/catalog-5927cfaaf988a50b9e393ea01cd3269b703800749abe6cf9325b35386df9925d.json"
+          "name": "catalog-f502b250bb8c6b40cea051ebaeeba9b46daa2b49df4843161e8b91564d118d6f.json",
+          "sha256": "f502b250bb8c6b40cea051ebaeeba9b46daa2b49df4843161e8b91564d118d6f",
+          "size": 36804,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.gm.chevrolet.nomad.ownership-library/catalog-f502b250bb8c6b40cea051ebaeeba9b46daa2b49df4843161e8b91564d118d6f.json"
         },
         "compat_manifest": {
           "name": "manifest-259a1dce89d3de6d151e253f760ee4d15753635e293685ee634be3237c815e1b.json",
@@ -47588,6 +47588,156 @@
               "split": "config.xxhdpi"
             }
           ],
+          "id": "android14_arm64_en",
+          "profile_fingerprint": "817e5b30eda20f150ef80bcfe8a17503cdafbc532f37cbddb095f7f2db9381e2",
+          "version_code": 8209,
+          "version_name": "8.24.0"
+        },
+        {
+          "certificate_sha256": [
+            "a7df0f1c97c703e586161ff1d992e6585728915d7e4b60f352343affee70bfc3"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": 131072,
+            "languages": [
+              "ru"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 29,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.camera.any",
+              "android.hardware.faketouch",
+              "android.hardware.location",
+              "android.hardware.location.gps",
+              "android.hardware.location.network",
+              "android.hardware.microphone",
+              "android.hardware.screen.portrait",
+              "android.hardware.sensor.accelerometer",
+              "android.hardware.wifi",
+              "android.software.companion_device_setup"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "86b3c7b3d7a0bc01df4833d2f156b9914a64847ec913241606cd6fc327a8c3b3",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "2f54078b828ed15c4cdfe12f854fadcf39ef1b3eeca3c3f3bb3ea6bcbd479b85",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "fab099642fb73efd88e0147814a9346c07de77cd554eb5e31e9ce22331548be9",
+              "original_name": "split_config.ru.apk",
+              "role": "split",
+              "split": "config.ru"
+            },
+            {
+              "artifact": "22ac93bbdf0686fdda12ceae18d580f9c2a40194b76914bbce9052a43adc45c2",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            }
+          ],
+          "id": "android14_arm64_ru",
+          "profile_fingerprint": "947fca5462f7782be468e8919bb892e745690ef55c87e2d86f44a25ae8dfe6f1",
+          "version_code": 8209,
+          "version_name": "8.24.0"
+        },
+        {
+          "certificate_sha256": [
+            "a7df0f1c97c703e586161ff1d992e6585728915d7e4b60f352343affee70bfc3"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": 131072,
+            "languages": [
+              "en-AU",
+              "en-CA",
+              "en-GB",
+              "en-IN",
+              "en-SG",
+              "en-US",
+              "en-XC"
+            ],
+            "locale": "en_US",
+            "min_sdk": 29,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.camera.any",
+              "android.hardware.faketouch",
+              "android.hardware.location",
+              "android.hardware.location.gps",
+              "android.hardware.location.network",
+              "android.hardware.microphone",
+              "android.hardware.screen.portrait",
+              "android.hardware.sensor.accelerometer",
+              "android.hardware.wifi",
+              "android.software.companion_device_setup"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "86b3c7b3d7a0bc01df4833d2f156b9914a64847ec913241606cd6fc327a8c3b3",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "2f54078b828ed15c4cdfe12f854fadcf39ef1b3eeca3c3f3bb3ea6bcbd479b85",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "50e1e0c817c028c88cf4c6b1548875020442bc635eee354512cdbc0e78a16470",
+              "original_name": "split_config.en.apk",
+              "role": "split",
+              "split": "config.en"
+            },
+            {
+              "artifact": "22ac93bbdf0686fdda12ceae18d580f9c2a40194b76914bbce9052a43adc45c2",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            }
+          ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
           "version_code": 8209,
@@ -47662,6 +47812,156 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
+          "version_code": 8209,
+          "version_name": "8.24.0"
+        },
+        {
+          "certificate_sha256": [
+            "a7df0f1c97c703e586161ff1d992e6585728915d7e4b60f352343affee70bfc3"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": 131072,
+            "languages": [
+              "en-AU",
+              "en-CA",
+              "en-GB",
+              "en-IN",
+              "en-SG",
+              "en-US",
+              "en-XC"
+            ],
+            "locale": "en_US",
+            "min_sdk": 29,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.camera.any",
+              "android.hardware.faketouch",
+              "android.hardware.location",
+              "android.hardware.location.gps",
+              "android.hardware.location.network",
+              "android.hardware.microphone",
+              "android.hardware.screen.portrait",
+              "android.hardware.sensor.accelerometer",
+              "android.hardware.wifi",
+              "android.software.companion_device_setup"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "86b3c7b3d7a0bc01df4833d2f156b9914a64847ec913241606cd6fc327a8c3b3",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "2f54078b828ed15c4cdfe12f854fadcf39ef1b3eeca3c3f3bb3ea6bcbd479b85",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "50e1e0c817c028c88cf4c6b1548875020442bc635eee354512cdbc0e78a16470",
+              "original_name": "split_config.en.apk",
+              "role": "split",
+              "split": "config.en"
+            },
+            {
+              "artifact": "22ac93bbdf0686fdda12ceae18d580f9c2a40194b76914bbce9052a43adc45c2",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            }
+          ],
+          "id": "android17_arm64_en",
+          "profile_fingerprint": "5e33f56bf84fcc5034cbe965454665fee842cabe2477ded98b6969a93198a3d6",
+          "version_code": 8209,
+          "version_name": "8.24.0"
+        },
+        {
+          "certificate_sha256": [
+            "a7df0f1c97c703e586161ff1d992e6585728915d7e4b60f352343affee70bfc3"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": 131072,
+            "languages": [
+              "ru"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 29,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.camera.any",
+              "android.hardware.faketouch",
+              "android.hardware.location",
+              "android.hardware.location.gps",
+              "android.hardware.location.network",
+              "android.hardware.microphone",
+              "android.hardware.screen.portrait",
+              "android.hardware.sensor.accelerometer",
+              "android.hardware.wifi",
+              "android.software.companion_device_setup"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "86b3c7b3d7a0bc01df4833d2f156b9914a64847ec913241606cd6fc327a8c3b3",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "2f54078b828ed15c4cdfe12f854fadcf39ef1b3eeca3c3f3bb3ea6bcbd479b85",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "fab099642fb73efd88e0147814a9346c07de77cd554eb5e31e9ce22331548be9",
+              "original_name": "split_config.ru.apk",
+              "role": "split",
+              "split": "config.ru"
+            },
+            {
+              "artifact": "22ac93bbdf0686fdda12ceae18d580f9c2a40194b76914bbce9052a43adc45c2",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            }
+          ],
+          "id": "android17_arm64_ru",
+          "profile_fingerprint": "3351568f3a3d51fcbad509795cb339fb6093176d29ef9865b2a4809ac4398a6f",
           "version_code": 8209,
           "version_name": "8.24.0"
         },
