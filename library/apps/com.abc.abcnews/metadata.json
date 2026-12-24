@@ -11,7 +11,7 @@
       "versionName": null,
       "updatedDate": "2026-12-11",
       "playUrl": "https://play.google.com/store/apps/details?id=com.abc.abcnews",
-      "changelog": "- Introducing Verts — our all-new vertical video experience. Swipe through a continuous stream of breaking news, exclusive reporting and must-watch moments.<br><br>- Live coverage of the 2026 midterm elections: results, analysis and on-the-ground reporting as races unfold.<br><br>- Plus performance improvements and bug fixes.",
+      "changelog": "This release includes various bug fixes and improvements to continue providing a best-in-class news experience.",
       "icon": "images/2ee0f1bdeb43abc5e673fe66e7edf180934baee86c115609d6f6320e7c91feb2.png",
       "screenshots": [
         "images/989f88fbb0cddbc7d1b4142fb46e47230760e2b4e312c503f32b308d2b86687a.jpg",
@@ -32,7 +32,7 @@
       "versionName": null,
       "updatedDate": "2026-12-11",
       "playUrl": "https://play.google.com/store/apps/details?id=com.abc.abcnews",
-      "changelog": "- Introducing Verts — our all-new vertical video experience. Swipe through a continuous stream of breaking news, exclusive reporting and must-watch moments.<br><br>- Live coverage of the 2026 midterm elections: results, analysis and on-the-ground reporting as races unfold.<br><br>- Plus performance improvements and bug fixes.",
+      "changelog": "This release includes various bug fixes and improvements to continue providing a best-in-class news experience.",
       "icon": "images/2ee0f1bdeb43abc5e673fe66e7edf180934baee86c115609d6f6320e7c91feb2.png",
       "screenshots": [
         "images/989f88fbb0cddbc7d1b4142fb46e47230760e2b4e312c503f32b308d2b86687a.jpg",
@@ -77,6 +77,11 @@
         "versionName": null,
         "updatedDate": "2026-12-11",
         "text": "- Introducing Verts — our all-new vertical video experience. Swipe through a continuous stream of breaking news, exclusive reporting and must-watch moments.<br><br>- Live coverage of the 2026 midterm elections: results, analysis and on-the-ground reporting as races unfold.<br><br>- Plus performance improvements and bug fixes."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-11",
+        "text": "This release includes various bug fixes and improvements to continue providing a best-in-class news experience."
       }
     ],
     "en_US": [
@@ -109,6 +114,11 @@
         "versionName": null,
         "updatedDate": "2026-12-11",
         "text": "- Introducing Verts — our all-new vertical video experience. Swipe through a continuous stream of breaking news, exclusive reporting and must-watch moments.<br><br>- Live coverage of the 2026 midterm elections: results, analysis and on-the-ground reporting as races unfold.<br><br>- Plus performance improvements and bug fixes."
+      },
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-11",
+        "text": "This release includes various bug fixes and improvements to continue providing a best-in-class news experience."
       }
     ]
   },
