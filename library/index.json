@@ -97435,6 +97435,12 @@
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.zhiliaoapp.musically-library/99223d2c215ce684f361c7990f41c6fbc5601739dbd01707df8f37b6a45aca48.apk"
         },
         {
+          "name": "9d31dd9b668613ad21318800dfa57b3847c3966d4278d745bcacceb903f665bc.apk",
+          "sha256": "9d31dd9b668613ad21318800dfa57b3847c3966d4278d745bcacceb903f665bc",
+          "size": 155792727,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.zhiliaoapp.musically-library/9d31dd9b668613ad21318800dfa57b3847c3966d4278d745bcacceb903f665bc.apk"
+        },
+        {
           "name": "cc0ba623b28249d0e526c8b79d509923416aefd401554143100737bea6f214a0.apk",
           "sha256": "cc0ba623b28249d0e526c8b79d509923416aefd401554143100737bea6f214a0",
           "size": 135671,
@@ -97470,10 +97476,10 @@
       "package": "com.zhiliaoapp.musically",
       "publication": {
         "catalog": {
-          "name": "catalog-b16de5a52e889f49b5a249cffbc52303e087d66344ffc986ef4908a388051cb8.json",
-          "sha256": "b16de5a52e889f49b5a249cffbc52303e087d66344ffc986ef4908a388051cb8",
-          "size": 69591,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.zhiliaoapp.musically-library/catalog-b16de5a52e889f49b5a249cffbc52303e087d66344ffc986ef4908a388051cb8.json"
+          "name": "catalog-722cfa5e967c26145d95455ad1aec42fb060f35df666046d826b306629df8f96.json",
+          "sha256": "722cfa5e967c26145d95455ad1aec42fb060f35df666046d826b306629df8f96",
+          "size": 87546,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.zhiliaoapp.musically-library/catalog-722cfa5e967c26145d95455ad1aec42fb060f35df666046d826b306629df8f96.json"
         },
         "compat_manifest": {
           "name": "manifest-4086db72e0b9280750464f5712fd7a5d58a17309c2ef516f21a1d26748026441.json",
@@ -98427,6 +98433,269 @@
           },
           "files": [
             {
+              "artifact": "9d31dd9b668613ad21318800dfa57b3847c3966d4278d745bcacceb903f665bc",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "83f82135701bd49d9650eaf33857d8ba29385c65210faf3d329a88fa0f4b08f2",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "8e99dd1ac815e17b12f478f3d74af37ac5a72318459fc4955185b5f065dea34e",
+              "original_name": "split_config.en.apk",
+              "role": "split",
+              "split": "config.en"
+            },
+            {
+              "artifact": "43ea4545bd553a498b9eb00eceb9dfd9cb57b695c31eaacd65133f154a6c2748",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            },
+            {
+              "artifact": "fc2b33152f86d3828c746c8836df529256f166d34ede6fd60c250805941f58ee",
+              "original_name": "split_df_a_dex.apk",
+              "role": "split",
+              "split": "df_a_dex"
+            },
+            {
+              "artifact": "848f99bc831c27ec9cda3e6f64f36fae73a896a616c158a21a635aa380e47cb8",
+              "original_name": "split_df_kakao.apk",
+              "role": "split",
+              "split": "df_kakao"
+            },
+            {
+              "artifact": "5c9f337bd59e77fba750f3e991288ae53bae3cabcb88c2a4beb8fa8c9a7f4a82",
+              "original_name": "split_df_kakao.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_kakao.config.arm64_v8a"
+            },
+            {
+              "artifact": "e149fbc7daae06adc80be4aea0ad8927568ff31ae860446d1c0f056e43686f35",
+              "original_name": "split_df_line.apk",
+              "role": "split",
+              "split": "df_line"
+            },
+            {
+              "artifact": "711680c5851745ef68dac5bf840630d921ff3a54f0e5c495b1dbe2a1139a21bf",
+              "original_name": "split_df_line.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_line.config.arm64_v8a"
+            },
+            {
+              "artifact": "e9aa2f383ffc8ff8afce3bef760565df6aff6f6af704928380dafece46d2e4b9",
+              "original_name": "split_df_location.apk",
+              "role": "split",
+              "split": "df_location"
+            },
+            {
+              "artifact": "cc0ba623b28249d0e526c8b79d509923416aefd401554143100737bea6f214a0",
+              "original_name": "split_df_location.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_location.config.arm64_v8a"
+            },
+            {
+              "artifact": "d6c9954335950f273d1de00a73e65e5544863bf6bd112d9b0a7f9d09ce6a8b60",
+              "original_name": "split_df_pns_biz.apk",
+              "role": "split",
+              "split": "df_pns_biz"
+            },
+            {
+              "artifact": "852d61f1852e00db55fca8be78d76d2cc029d1d10ad2c312079469cefc149b25",
+              "original_name": "split_df_pns_biz.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_pns_biz.config.arm64_v8a"
+            }
+          ],
+          "id": "android14_arm64_en",
+          "profile_fingerprint": "817e5b30eda20f150ef80bcfe8a17503cdafbc532f37cbddb095f7f2db9381e2",
+          "version_code": 2024803030,
+          "version_name": "48.3.3"
+        },
+        {
+          "certificate_sha256": [
+            "9041803e91bcb814b4b4399fb5c85a91640b755e5e8ba76813814bf4cf2ab5ba"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": 131072,
+            "languages": [
+              "ru",
+              "ru-RU"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 23,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density",
+              "df_a_dex__module",
+              "df_kakao__abi",
+              "df_kakao__module",
+              "df_line__abi",
+              "df_line__module",
+              "df_location__abi",
+              "df_location__module",
+              "df_pns_biz__abi",
+              "df_pns_biz__module"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.faketouch",
+              "android.hardware.location"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density",
+              "df_kakao__abi",
+              "df_line__abi",
+              "df_location__abi",
+              "df_pns_biz__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "9d31dd9b668613ad21318800dfa57b3847c3966d4278d745bcacceb903f665bc",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "83f82135701bd49d9650eaf33857d8ba29385c65210faf3d329a88fa0f4b08f2",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "99223d2c215ce684f361c7990f41c6fbc5601739dbd01707df8f37b6a45aca48",
+              "original_name": "split_config.ru.apk",
+              "role": "split",
+              "split": "config.ru"
+            },
+            {
+              "artifact": "43ea4545bd553a498b9eb00eceb9dfd9cb57b695c31eaacd65133f154a6c2748",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            },
+            {
+              "artifact": "fc2b33152f86d3828c746c8836df529256f166d34ede6fd60c250805941f58ee",
+              "original_name": "split_df_a_dex.apk",
+              "role": "split",
+              "split": "df_a_dex"
+            },
+            {
+              "artifact": "848f99bc831c27ec9cda3e6f64f36fae73a896a616c158a21a635aa380e47cb8",
+              "original_name": "split_df_kakao.apk",
+              "role": "split",
+              "split": "df_kakao"
+            },
+            {
+              "artifact": "5c9f337bd59e77fba750f3e991288ae53bae3cabcb88c2a4beb8fa8c9a7f4a82",
+              "original_name": "split_df_kakao.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_kakao.config.arm64_v8a"
+            },
+            {
+              "artifact": "e149fbc7daae06adc80be4aea0ad8927568ff31ae860446d1c0f056e43686f35",
+              "original_name": "split_df_line.apk",
+              "role": "split",
+              "split": "df_line"
+            },
+            {
+              "artifact": "711680c5851745ef68dac5bf840630d921ff3a54f0e5c495b1dbe2a1139a21bf",
+              "original_name": "split_df_line.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_line.config.arm64_v8a"
+            },
+            {
+              "artifact": "e9aa2f383ffc8ff8afce3bef760565df6aff6f6af704928380dafece46d2e4b9",
+              "original_name": "split_df_location.apk",
+              "role": "split",
+              "split": "df_location"
+            },
+            {
+              "artifact": "cc0ba623b28249d0e526c8b79d509923416aefd401554143100737bea6f214a0",
+              "original_name": "split_df_location.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_location.config.arm64_v8a"
+            },
+            {
+              "artifact": "d6c9954335950f273d1de00a73e65e5544863bf6bd112d9b0a7f9d09ce6a8b60",
+              "original_name": "split_df_pns_biz.apk",
+              "role": "split",
+              "split": "df_pns_biz"
+            },
+            {
+              "artifact": "852d61f1852e00db55fca8be78d76d2cc029d1d10ad2c312079469cefc149b25",
+              "original_name": "split_df_pns_biz.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_pns_biz.config.arm64_v8a"
+            }
+          ],
+          "id": "android14_arm64_ru",
+          "profile_fingerprint": "947fca5462f7782be468e8919bb892e745690ef55c87e2d86f44a25ae8dfe6f1",
+          "version_code": 2024803030,
+          "version_name": "48.3.3"
+        },
+        {
+          "certificate_sha256": [
+            "9041803e91bcb814b4b4399fb5c85a91640b755e5e8ba76813814bf4cf2ab5ba"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": 131072,
+            "languages": [
+              "en-GB"
+            ],
+            "locale": "en_US",
+            "min_sdk": 23,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density",
+              "df_a_dex__module",
+              "df_kakao__abi",
+              "df_kakao__module",
+              "df_line__abi",
+              "df_line__module",
+              "df_location__abi",
+              "df_location__module",
+              "df_pns_biz__abi",
+              "df_pns_biz__module"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.faketouch",
+              "android.hardware.location"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density",
+              "df_kakao__abi",
+              "df_line__abi",
+              "df_location__abi",
+              "df_pns_biz__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
               "artifact": "556a1aedd3068a15917573ac94caef94be6d8afc13ebe4c6ff9e0824cb371c36",
               "original_name": "base.apk",
               "role": "base",
@@ -98639,6 +98908,269 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
+          "version_code": 2024803030,
+          "version_name": "48.3.3"
+        },
+        {
+          "certificate_sha256": [
+            "9041803e91bcb814b4b4399fb5c85a91640b755e5e8ba76813814bf4cf2ab5ba"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": 131072,
+            "languages": [
+              "en-GB"
+            ],
+            "locale": "en_US",
+            "min_sdk": 23,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density",
+              "df_a_dex__module",
+              "df_kakao__abi",
+              "df_kakao__module",
+              "df_line__abi",
+              "df_line__module",
+              "df_location__abi",
+              "df_location__module",
+              "df_pns_biz__abi",
+              "df_pns_biz__module"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.faketouch",
+              "android.hardware.location"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density",
+              "df_kakao__abi",
+              "df_line__abi",
+              "df_location__abi",
+              "df_pns_biz__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "9d31dd9b668613ad21318800dfa57b3847c3966d4278d745bcacceb903f665bc",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "83f82135701bd49d9650eaf33857d8ba29385c65210faf3d329a88fa0f4b08f2",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "8e99dd1ac815e17b12f478f3d74af37ac5a72318459fc4955185b5f065dea34e",
+              "original_name": "split_config.en.apk",
+              "role": "split",
+              "split": "config.en"
+            },
+            {
+              "artifact": "43ea4545bd553a498b9eb00eceb9dfd9cb57b695c31eaacd65133f154a6c2748",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            },
+            {
+              "artifact": "fc2b33152f86d3828c746c8836df529256f166d34ede6fd60c250805941f58ee",
+              "original_name": "split_df_a_dex.apk",
+              "role": "split",
+              "split": "df_a_dex"
+            },
+            {
+              "artifact": "848f99bc831c27ec9cda3e6f64f36fae73a896a616c158a21a635aa380e47cb8",
+              "original_name": "split_df_kakao.apk",
+              "role": "split",
+              "split": "df_kakao"
+            },
+            {
+              "artifact": "5c9f337bd59e77fba750f3e991288ae53bae3cabcb88c2a4beb8fa8c9a7f4a82",
+              "original_name": "split_df_kakao.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_kakao.config.arm64_v8a"
+            },
+            {
+              "artifact": "e149fbc7daae06adc80be4aea0ad8927568ff31ae860446d1c0f056e43686f35",
+              "original_name": "split_df_line.apk",
+              "role": "split",
+              "split": "df_line"
+            },
+            {
+              "artifact": "711680c5851745ef68dac5bf840630d921ff3a54f0e5c495b1dbe2a1139a21bf",
+              "original_name": "split_df_line.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_line.config.arm64_v8a"
+            },
+            {
+              "artifact": "e9aa2f383ffc8ff8afce3bef760565df6aff6f6af704928380dafece46d2e4b9",
+              "original_name": "split_df_location.apk",
+              "role": "split",
+              "split": "df_location"
+            },
+            {
+              "artifact": "cc0ba623b28249d0e526c8b79d509923416aefd401554143100737bea6f214a0",
+              "original_name": "split_df_location.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_location.config.arm64_v8a"
+            },
+            {
+              "artifact": "d6c9954335950f273d1de00a73e65e5544863bf6bd112d9b0a7f9d09ce6a8b60",
+              "original_name": "split_df_pns_biz.apk",
+              "role": "split",
+              "split": "df_pns_biz"
+            },
+            {
+              "artifact": "852d61f1852e00db55fca8be78d76d2cc029d1d10ad2c312079469cefc149b25",
+              "original_name": "split_df_pns_biz.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_pns_biz.config.arm64_v8a"
+            }
+          ],
+          "id": "android17_arm64_en",
+          "profile_fingerprint": "5e33f56bf84fcc5034cbe965454665fee842cabe2477ded98b6969a93198a3d6",
+          "version_code": 2024803030,
+          "version_name": "48.3.3"
+        },
+        {
+          "certificate_sha256": [
+            "9041803e91bcb814b4b4399fb5c85a91640b755e5e8ba76813814bf4cf2ab5ba"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": 131072,
+            "languages": [
+              "ru",
+              "ru-RU"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 23,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi",
+              "base__density",
+              "df_a_dex__module",
+              "df_kakao__abi",
+              "df_kakao__module",
+              "df_line__abi",
+              "df_line__module",
+              "df_location__abi",
+              "df_location__module",
+              "df_pns_biz__abi",
+              "df_pns_biz__module"
+            ],
+            "required_features": [
+              "android.hardware.bluetooth",
+              "android.hardware.faketouch",
+              "android.hardware.location"
+            ],
+            "required_split_types": [
+              "base__abi",
+              "base__density",
+              "df_kakao__abi",
+              "df_line__abi",
+              "df_location__abi",
+              "df_pns_biz__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "9d31dd9b668613ad21318800dfa57b3847c3966d4278d745bcacceb903f665bc",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "83f82135701bd49d9650eaf33857d8ba29385c65210faf3d329a88fa0f4b08f2",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            },
+            {
+              "artifact": "99223d2c215ce684f361c7990f41c6fbc5601739dbd01707df8f37b6a45aca48",
+              "original_name": "split_config.ru.apk",
+              "role": "split",
+              "split": "config.ru"
+            },
+            {
+              "artifact": "43ea4545bd553a498b9eb00eceb9dfd9cb57b695c31eaacd65133f154a6c2748",
+              "original_name": "split_config.xxhdpi.apk",
+              "role": "split",
+              "split": "config.xxhdpi"
+            },
+            {
+              "artifact": "fc2b33152f86d3828c746c8836df529256f166d34ede6fd60c250805941f58ee",
+              "original_name": "split_df_a_dex.apk",
+              "role": "split",
+              "split": "df_a_dex"
+            },
+            {
+              "artifact": "848f99bc831c27ec9cda3e6f64f36fae73a896a616c158a21a635aa380e47cb8",
+              "original_name": "split_df_kakao.apk",
+              "role": "split",
+              "split": "df_kakao"
+            },
+            {
+              "artifact": "5c9f337bd59e77fba750f3e991288ae53bae3cabcb88c2a4beb8fa8c9a7f4a82",
+              "original_name": "split_df_kakao.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_kakao.config.arm64_v8a"
+            },
+            {
+              "artifact": "e149fbc7daae06adc80be4aea0ad8927568ff31ae860446d1c0f056e43686f35",
+              "original_name": "split_df_line.apk",
+              "role": "split",
+              "split": "df_line"
+            },
+            {
+              "artifact": "711680c5851745ef68dac5bf840630d921ff3a54f0e5c495b1dbe2a1139a21bf",
+              "original_name": "split_df_line.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_line.config.arm64_v8a"
+            },
+            {
+              "artifact": "e9aa2f383ffc8ff8afce3bef760565df6aff6f6af704928380dafece46d2e4b9",
+              "original_name": "split_df_location.apk",
+              "role": "split",
+              "split": "df_location"
+            },
+            {
+              "artifact": "cc0ba623b28249d0e526c8b79d509923416aefd401554143100737bea6f214a0",
+              "original_name": "split_df_location.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_location.config.arm64_v8a"
+            },
+            {
+              "artifact": "d6c9954335950f273d1de00a73e65e5544863bf6bd112d9b0a7f9d09ce6a8b60",
+              "original_name": "split_df_pns_biz.apk",
+              "role": "split",
+              "split": "df_pns_biz"
+            },
+            {
+              "artifact": "852d61f1852e00db55fca8be78d76d2cc029d1d10ad2c312079469cefc149b25",
+              "original_name": "split_df_pns_biz.config.arm64_v8a.apk",
+              "role": "split",
+              "split": "df_pns_biz.config.arm64_v8a"
+            }
+          ],
+          "id": "android17_arm64_ru",
+          "profile_fingerprint": "3351568f3a3d51fcbad509795cb339fb6093176d29ef9865b2a4809ac4398a6f",
           "version_code": 2024803030,
           "version_name": "48.3.3"
         },
