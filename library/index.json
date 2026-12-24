@@ -3419,10 +3419,10 @@
       "package": "cn.xender",
       "publication": {
         "catalog": {
-          "name": "catalog-82cacf6385ab37cc15336008594e6dd870c80142569e8827eb9e911732a1b549.json",
-          "sha256": "82cacf6385ab37cc15336008594e6dd870c80142569e8827eb9e911732a1b549",
-          "size": 32105,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/catalog-82cacf6385ab37cc15336008594e6dd870c80142569e8827eb9e911732a1b549.json"
+          "name": "catalog-ae942512563dd79aaa7ee3aa7c3c7ffa30bf791b61e7c492ca3f6b6b38b5b30f.json",
+          "sha256": "ae942512563dd79aaa7ee3aa7c3c7ffa30bf791b61e7c492ca3f6b6b38b5b30f",
+          "size": 39049,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/cn.xender-library/catalog-ae942512563dd79aaa7ee3aa7c3c7ffa30bf791b61e7c492ca3f6b6b38b5b30f.json"
         },
         "compat_manifest": {
           "name": "manifest-49919396ead2ead1aae46ebf38095918c2264a53169f5537b246b6f37546dad5.json",
@@ -4168,6 +4168,170 @@
               "split": ""
             }
           ],
+          "id": "android14_arm64_en",
+          "profile_fingerprint": "817e5b30eda20f150ef80bcfe8a17503cdafbc532f37cbddb095f7f2db9381e2",
+          "version_code": 1000322,
+          "version_name": "19.5.1.prime"
+        },
+        {
+          "certificate_sha256": [
+            "2dc51edb11905e74e712c123b42ce8ad6f623687d912eb051f14116646ef9ab3"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": 131072,
+            "languages": [
+              "am",
+              "ar",
+              "bg",
+              "bn",
+              "cs",
+              "de",
+              "el",
+              "en",
+              "es",
+              "fa",
+              "fil",
+              "fr",
+              "gu",
+              "ha",
+              "hi",
+              "hu",
+              "ig",
+              "in",
+              "it",
+              "ja",
+              "ko",
+              "ml",
+              "mr",
+              "ms",
+              "my",
+              "nl",
+              "om",
+              "pa",
+              "pl",
+              "ps",
+              "pt",
+              "ro",
+              "sd",
+              "sv",
+              "sw",
+              "th",
+              "tr",
+              "uk",
+              "ur",
+              "vi",
+              "yo",
+              "zh",
+              "zh-HK",
+              "zh-TW"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 24,
+            "native_abis": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "provided_split_types": [],
+            "required_features": [],
+            "required_split_types": [],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "d2615147ec73be10aba01fbe180e5b208f824de035234c66485366a6cf05f591",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            }
+          ],
+          "id": "android14_arm64_ru",
+          "profile_fingerprint": "947fca5462f7782be468e8919bb892e745690ef55c87e2d86f44a25ae8dfe6f1",
+          "version_code": 1000322,
+          "version_name": "19.5.1.prime"
+        },
+        {
+          "certificate_sha256": [
+            "2dc51edb11905e74e712c123b42ce8ad6f623687d912eb051f14116646ef9ab3"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": 131072,
+            "languages": [
+              "am",
+              "ar",
+              "bg",
+              "bn",
+              "cs",
+              "de",
+              "el",
+              "en",
+              "es",
+              "fa",
+              "fil",
+              "fr",
+              "gu",
+              "ha",
+              "hi",
+              "hu",
+              "ig",
+              "in",
+              "it",
+              "ja",
+              "ko",
+              "ml",
+              "mr",
+              "ms",
+              "my",
+              "nl",
+              "om",
+              "pa",
+              "pl",
+              "ps",
+              "pt",
+              "ro",
+              "sd",
+              "sv",
+              "sw",
+              "th",
+              "tr",
+              "uk",
+              "ur",
+              "vi",
+              "yo",
+              "zh",
+              "zh-HK",
+              "zh-TW"
+            ],
+            "locale": "en_US",
+            "min_sdk": 24,
+            "native_abis": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "provided_split_types": [],
+            "required_features": [],
+            "required_split_types": [],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "d2615147ec73be10aba01fbe180e5b208f824de035234c66485366a6cf05f591",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            }
+          ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
           "version_code": 1000322,
@@ -4252,6 +4416,170 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
+          "version_code": 1000322,
+          "version_name": "19.5.1.prime"
+        },
+        {
+          "certificate_sha256": [
+            "2dc51edb11905e74e712c123b42ce8ad6f623687d912eb051f14116646ef9ab3"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": 131072,
+            "languages": [
+              "am",
+              "ar",
+              "bg",
+              "bn",
+              "cs",
+              "de",
+              "el",
+              "en",
+              "es",
+              "fa",
+              "fil",
+              "fr",
+              "gu",
+              "ha",
+              "hi",
+              "hu",
+              "ig",
+              "in",
+              "it",
+              "ja",
+              "ko",
+              "ml",
+              "mr",
+              "ms",
+              "my",
+              "nl",
+              "om",
+              "pa",
+              "pl",
+              "ps",
+              "pt",
+              "ro",
+              "sd",
+              "sv",
+              "sw",
+              "th",
+              "tr",
+              "uk",
+              "ur",
+              "vi",
+              "yo",
+              "zh",
+              "zh-HK",
+              "zh-TW"
+            ],
+            "locale": "en_US",
+            "min_sdk": 24,
+            "native_abis": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "provided_split_types": [],
+            "required_features": [],
+            "required_split_types": [],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "d2615147ec73be10aba01fbe180e5b208f824de035234c66485366a6cf05f591",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            }
+          ],
+          "id": "android17_arm64_en",
+          "profile_fingerprint": "5e33f56bf84fcc5034cbe965454665fee842cabe2477ded98b6969a93198a3d6",
+          "version_code": 1000322,
+          "version_name": "19.5.1.prime"
+        },
+        {
+          "certificate_sha256": [
+            "2dc51edb11905e74e712c123b42ce8ad6f623687d912eb051f14116646ef9ab3"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": 131072,
+            "languages": [
+              "am",
+              "ar",
+              "bg",
+              "bn",
+              "cs",
+              "de",
+              "el",
+              "en",
+              "es",
+              "fa",
+              "fil",
+              "fr",
+              "gu",
+              "ha",
+              "hi",
+              "hu",
+              "ig",
+              "in",
+              "it",
+              "ja",
+              "ko",
+              "ml",
+              "mr",
+              "ms",
+              "my",
+              "nl",
+              "om",
+              "pa",
+              "pl",
+              "ps",
+              "pt",
+              "ro",
+              "sd",
+              "sv",
+              "sw",
+              "th",
+              "tr",
+              "uk",
+              "ur",
+              "vi",
+              "yo",
+              "zh",
+              "zh-HK",
+              "zh-TW"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 24,
+            "native_abis": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "provided_split_types": [],
+            "required_features": [],
+            "required_split_types": [],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "d2615147ec73be10aba01fbe180e5b208f824de035234c66485366a6cf05f591",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            }
+          ],
+          "id": "android17_arm64_ru",
+          "profile_fingerprint": "3351568f3a3d51fcbad509795cb339fb6093176d29ef9865b2a4809ac4398a6f",
           "version_code": 1000322,
           "version_name": "19.5.1.prime"
         },
