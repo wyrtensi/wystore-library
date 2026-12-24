@@ -51361,10 +51361,10 @@
       "package": "com.google.earth",
       "publication": {
         "catalog": {
-          "name": "catalog-7c39483750b1110504c82b77296068223f9d69dc3cfa986e160c78d28705509b.json",
-          "sha256": "7c39483750b1110504c82b77296068223f9d69dc3cfa986e160c78d28705509b",
-          "size": 57893,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.earth-library/catalog-7c39483750b1110504c82b77296068223f9d69dc3cfa986e160c78d28705509b.json"
+          "name": "catalog-96a01a0f50bdcf7b6e8b431d926ac75ee78830219436af5c5be7024d68f11482.json",
+          "sha256": "96a01a0f50bdcf7b6e8b431d926ac75ee78830219436af5c5be7024d68f11482",
+          "size": 69537,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.google.earth-library/catalog-96a01a0f50bdcf7b6e8b431d926ac75ee78830219436af5c5be7024d68f11482.json"
         },
         "compat_manifest": {
           "name": "manifest-262dc61328b48e63fbd29a9dd57ff94af113cd90507ec3c96e702a3aab245c11.json",
@@ -52532,6 +52532,284 @@
         {
           "certificate_scope": {
             "mode": "android-sdk",
+            "sdk": 34
+          },
+          "certificate_sha256": [
+            "5aad2bee6db95d17e05a08d7d1e64c10a1511879154483916b6ae6c7fd9cb0c6"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": 131072,
+            "languages": [
+              "af",
+              "am",
+              "ar",
+              "as",
+              "az",
+              "be",
+              "bg",
+              "bn",
+              "bs",
+              "ca",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "en-AU",
+              "en-CA",
+              "en-GB",
+              "en-IN",
+              "en-XC",
+              "es",
+              "es-419",
+              "es-US",
+              "et",
+              "eu",
+              "fa",
+              "fi",
+              "fr",
+              "fr-CA",
+              "gl",
+              "gu",
+              "hi",
+              "hr",
+              "hu",
+              "hy",
+              "in",
+              "is",
+              "it",
+              "iw",
+              "ja",
+              "ka",
+              "kk",
+              "km",
+              "kn",
+              "ko",
+              "ky",
+              "lo",
+              "lt",
+              "lv",
+              "mk",
+              "ml",
+              "mn",
+              "mr",
+              "ms",
+              "my",
+              "nb",
+              "ne",
+              "nl",
+              "or",
+              "pa",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ro",
+              "ru",
+              "si",
+              "sk",
+              "sl",
+              "sq",
+              "sr",
+              "sr-Latn",
+              "sv",
+              "sw",
+              "ta",
+              "te",
+              "th",
+              "tl",
+              "tr",
+              "uk",
+              "ur",
+              "uz",
+              "vi",
+              "zh-CN",
+              "zh-HK",
+              "zh-TW",
+              "zu"
+            ],
+            "locale": "en_US",
+            "min_sdk": 32,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi"
+            ],
+            "required_features": [
+              "android.hardware.faketouch",
+              "android.hardware.touchscreen",
+              "android.hardware.touchscreen.multitouch"
+            ],
+            "required_split_types": [
+              "base__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "899073a3dfa27457694d9909fd3340f58f4871db3d1d4312e56453c7b2f4afc2",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "291ddd7b6e0f0164acabd32cd9855a46ad3794b8755724f8e5bb5a8d89a76f0b",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            }
+          ],
+          "id": "android14_arm64_en",
+          "profile_fingerprint": "817e5b30eda20f150ef80bcfe8a17503cdafbc532f37cbddb095f7f2db9381e2",
+          "version_code": 253476456,
+          "version_name": "10.131.84.01"
+        },
+        {
+          "certificate_scope": {
+            "mode": "android-sdk",
+            "sdk": 34
+          },
+          "certificate_sha256": [
+            "5aad2bee6db95d17e05a08d7d1e64c10a1511879154483916b6ae6c7fd9cb0c6"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 420,
+            "gl_es_version": 131072,
+            "languages": [
+              "af",
+              "am",
+              "ar",
+              "as",
+              "az",
+              "be",
+              "bg",
+              "bn",
+              "bs",
+              "ca",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "en-AU",
+              "en-CA",
+              "en-GB",
+              "en-IN",
+              "en-XC",
+              "es",
+              "es-419",
+              "es-US",
+              "et",
+              "eu",
+              "fa",
+              "fi",
+              "fr",
+              "fr-CA",
+              "gl",
+              "gu",
+              "hi",
+              "hr",
+              "hu",
+              "hy",
+              "in",
+              "is",
+              "it",
+              "iw",
+              "ja",
+              "ka",
+              "kk",
+              "km",
+              "kn",
+              "ko",
+              "ky",
+              "lo",
+              "lt",
+              "lv",
+              "mk",
+              "ml",
+              "mn",
+              "mr",
+              "ms",
+              "my",
+              "nb",
+              "ne",
+              "nl",
+              "or",
+              "pa",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ro",
+              "ru",
+              "si",
+              "sk",
+              "sl",
+              "sq",
+              "sr",
+              "sr-Latn",
+              "sv",
+              "sw",
+              "ta",
+              "te",
+              "th",
+              "tl",
+              "tr",
+              "uk",
+              "ur",
+              "uz",
+              "vi",
+              "zh-CN",
+              "zh-HK",
+              "zh-TW",
+              "zu"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 32,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi"
+            ],
+            "required_features": [
+              "android.hardware.faketouch",
+              "android.hardware.touchscreen",
+              "android.hardware.touchscreen.multitouch"
+            ],
+            "required_split_types": [
+              "base__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "899073a3dfa27457694d9909fd3340f58f4871db3d1d4312e56453c7b2f4afc2",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "291ddd7b6e0f0164acabd32cd9855a46ad3794b8755724f8e5bb5a8d89a76f0b",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            }
+          ],
+          "id": "android14_arm64_ru",
+          "profile_fingerprint": "947fca5462f7782be468e8919bb892e745690ef55c87e2d86f44a25ae8dfe6f1",
+          "version_code": 253476456,
+          "version_name": "10.131.84.01"
+        },
+        {
+          "certificate_scope": {
+            "mode": "android-sdk",
             "sdk": 36
           },
           "certificate_sha256": [
@@ -52804,6 +53082,284 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
+          "version_code": 253476456,
+          "version_name": "10.131.84.01"
+        },
+        {
+          "certificate_scope": {
+            "mode": "android-sdk",
+            "sdk": 37
+          },
+          "certificate_sha256": [
+            "5aad2bee6db95d17e05a08d7d1e64c10a1511879154483916b6ae6c7fd9cb0c6"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": 131072,
+            "languages": [
+              "af",
+              "am",
+              "ar",
+              "as",
+              "az",
+              "be",
+              "bg",
+              "bn",
+              "bs",
+              "ca",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "en-AU",
+              "en-CA",
+              "en-GB",
+              "en-IN",
+              "en-XC",
+              "es",
+              "es-419",
+              "es-US",
+              "et",
+              "eu",
+              "fa",
+              "fi",
+              "fr",
+              "fr-CA",
+              "gl",
+              "gu",
+              "hi",
+              "hr",
+              "hu",
+              "hy",
+              "in",
+              "is",
+              "it",
+              "iw",
+              "ja",
+              "ka",
+              "kk",
+              "km",
+              "kn",
+              "ko",
+              "ky",
+              "lo",
+              "lt",
+              "lv",
+              "mk",
+              "ml",
+              "mn",
+              "mr",
+              "ms",
+              "my",
+              "nb",
+              "ne",
+              "nl",
+              "or",
+              "pa",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ro",
+              "ru",
+              "si",
+              "sk",
+              "sl",
+              "sq",
+              "sr",
+              "sr-Latn",
+              "sv",
+              "sw",
+              "ta",
+              "te",
+              "th",
+              "tl",
+              "tr",
+              "uk",
+              "ur",
+              "uz",
+              "vi",
+              "zh-CN",
+              "zh-HK",
+              "zh-TW",
+              "zu"
+            ],
+            "locale": "en_US",
+            "min_sdk": 32,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi"
+            ],
+            "required_features": [
+              "android.hardware.faketouch",
+              "android.hardware.touchscreen",
+              "android.hardware.touchscreen.multitouch"
+            ],
+            "required_split_types": [
+              "base__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "899073a3dfa27457694d9909fd3340f58f4871db3d1d4312e56453c7b2f4afc2",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "291ddd7b6e0f0164acabd32cd9855a46ad3794b8755724f8e5bb5a8d89a76f0b",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            }
+          ],
+          "id": "android17_arm64_en",
+          "profile_fingerprint": "5e33f56bf84fcc5034cbe965454665fee842cabe2477ded98b6969a93198a3d6",
+          "version_code": 253476456,
+          "version_name": "10.131.84.01"
+        },
+        {
+          "certificate_scope": {
+            "mode": "android-sdk",
+            "sdk": 37
+          },
+          "certificate_sha256": [
+            "5aad2bee6db95d17e05a08d7d1e64c10a1511879154483916b6ae6c7fd9cb0c6"
+          ],
+          "compatibility": {
+            "abis": [
+              "arm64-v8a"
+            ],
+            "density": 480,
+            "gl_es_version": 131072,
+            "languages": [
+              "af",
+              "am",
+              "ar",
+              "as",
+              "az",
+              "be",
+              "bg",
+              "bn",
+              "bs",
+              "ca",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "en-AU",
+              "en-CA",
+              "en-GB",
+              "en-IN",
+              "en-XC",
+              "es",
+              "es-419",
+              "es-US",
+              "et",
+              "eu",
+              "fa",
+              "fi",
+              "fr",
+              "fr-CA",
+              "gl",
+              "gu",
+              "hi",
+              "hr",
+              "hu",
+              "hy",
+              "in",
+              "is",
+              "it",
+              "iw",
+              "ja",
+              "ka",
+              "kk",
+              "km",
+              "kn",
+              "ko",
+              "ky",
+              "lo",
+              "lt",
+              "lv",
+              "mk",
+              "ml",
+              "mn",
+              "mr",
+              "ms",
+              "my",
+              "nb",
+              "ne",
+              "nl",
+              "or",
+              "pa",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ro",
+              "ru",
+              "si",
+              "sk",
+              "sl",
+              "sq",
+              "sr",
+              "sr-Latn",
+              "sv",
+              "sw",
+              "ta",
+              "te",
+              "th",
+              "tl",
+              "tr",
+              "uk",
+              "ur",
+              "uz",
+              "vi",
+              "zh-CN",
+              "zh-HK",
+              "zh-TW",
+              "zu"
+            ],
+            "locale": "ru_RU",
+            "min_sdk": 32,
+            "native_abis": [
+              "arm64-v8a"
+            ],
+            "provided_split_types": [
+              "base__abi"
+            ],
+            "required_features": [
+              "android.hardware.faketouch",
+              "android.hardware.touchscreen",
+              "android.hardware.touchscreen.multitouch"
+            ],
+            "required_split_types": [
+              "base__abi"
+            ],
+            "uses_splits": []
+          },
+          "files": [
+            {
+              "artifact": "899073a3dfa27457694d9909fd3340f58f4871db3d1d4312e56453c7b2f4afc2",
+              "original_name": "base.apk",
+              "role": "base",
+              "split": ""
+            },
+            {
+              "artifact": "291ddd7b6e0f0164acabd32cd9855a46ad3794b8755724f8e5bb5a8d89a76f0b",
+              "original_name": "split_config.arm64_v8a.apk",
+              "role": "split",
+              "split": "config.arm64_v8a"
+            }
+          ],
+          "id": "android17_arm64_ru",
+          "profile_fingerprint": "3351568f3a3d51fcbad509795cb339fb6093176d29ef9865b2a4809ac4398a6f",
           "version_code": 253476456,
           "version_name": "10.131.84.01"
         },
