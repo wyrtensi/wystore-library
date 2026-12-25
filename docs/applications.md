@@ -1,6 +1,6 @@
 # Configured applications
 
-This list describes the 66 packages configured in [apps.json](../apps.json). Configuration does not guarantee metadata or APK publication. Consult the [catalog](../library/catalog.json) for collected metadata and the [APK index](../library/index.json) for current published sets.
+This list describes the 68 packages configured in [apps.json](../apps.json). Configuration does not guarantee metadata or APK publication. Consult the [catalog](../library/catalog.json) for collected metadata and the [APK index](../library/index.json) for current published sets.
 
 | Application | Package | Official listing |
 | --- | --- | --- |
@@ -71,9 +71,11 @@ This list describes the 66 packages configured in [apps.json](../apps.json). Con
 | Outline | `org.outline.android.client` | [Google Play](https://play.google.com/store/apps/details?id=org.outline.android.client) |
 | X | `com.twitter.android` | [Google Play](https://play.google.com/store/apps/details?id=com.twitter.android) |
 | Gemini Notebook | `com.google.android.apps.labs.language.tailwind` | [Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.language.tailwind) |
+| Google Antigravity | `com.google.android.apps.antigravity` | [Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity) |
+| Google Flow | `com.google.android.apps.labs.whisk` | [Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) |
 
 ## Regional and product distinctions
 
-McDonald's is the international `com.mcdonalds.mobileapp`; Starbucks is the US `com.starbucks.mobilecard`. These are specific regional choices, not a promise that ordering, payment or rewards work elsewhere. Bilibili is the international Play listing; Kwai is `com.kwai.video`. HBO Max is the current name on the listed `com.wbd.stream` Play page. Google Wallet is listed rather than a separate Google Pay app. Microsoft Copilot points to the combined Microsoft 365 Copilot app. Gemini Notebook is the current name on the listed `com.google.android.apps.labs.language.tailwind` Play page (formerly NotebookLM).
+McDonald's is the international `com.mcdonalds.mobileapp`; Starbucks is the US `com.starbucks.mobilecard`. These are specific regional choices, not a promise that ordering, payment or rewards work elsewhere. Bilibili is the international Play listing; Kwai is `com.kwai.video`. HBO Max is the current name on the listed `com.wbd.stream` Play page. Google Wallet is listed rather than a separate Google Pay app. Microsoft Copilot points to the combined Microsoft 365 Copilot app. Gemini Notebook is the current name on the listed `com.google.android.apps.labs.language.tailwind` Play page (formerly NotebookLM). Google Flow is the current name on the listed `com.google.android.apps.labs.whisk` Play page.
 
 Google Play availability can vary by account, country and device. Downloading an APK does not ensure that the service, content, sign-in, payments or other features are available in a given region. Check the individual Play listings and service terms for current availability.

@@ -528,6 +528,22 @@
       ],
       "name": "Gemini Notebook",
       "category": "AI assistants"
+    },
+    {
+      "package": "com.google.android.apps.antigravity",
+      "profiles": [
+        "px_9a"
+      ],
+      "name": "Google Antigravity",
+      "category": "AI assistants"
+    },
+    {
+      "package": "com.google.android.apps.labs.whisk",
+      "profiles": [
+        "px_9a"
+      ],
+      "name": "Google Flow",
+      "category": "Creativity"
     }
   ]
 }
