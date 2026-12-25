@@ -1,12 +1,63 @@
 import hashlib
+import shutil
 import struct
+import subprocess
 import tempfile
 import unittest
 import zipfile
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 from wystore_library import delta
+
+
+def parse_zstd_frame_header(data: bytes) -> dict:
+    """Parse an RFC 8878 Zstandard frame header directly from raw bytes."""
+    if len(data) < 5 or data[:4] != b'\x28\xb5\x2f\xfd':
+        raise AssertionError(f'Not a standard ZSTD frame: magic={data[:4]!r}')
+    fhd = data[4]
+    fcs_flag = (fhd >> 6) & 0x03
+    single_segment = bool((fhd >> 5) & 0x01)
+    dict_id_flag = fhd & 0x03
+    pos = 5
+
+    window_size = None
+    if not single_segment:
+        window_desc = data[pos]
+        pos += 1
+        exponent = (window_desc >> 3) & 0x1F
+        mantissa = window_desc & 0x07
+        window_base = 1 << (10 + exponent)
+        window_size = window_base + (window_base >> 3) * mantissa
+
+    dict_id_len = (0, 1, 2, 4)[dict_id_flag]
+    pos += dict_id_len
+
+    if fcs_flag == 0:
+        fcs_len = 1 if single_segment else 0
+    elif fcs_flag == 1:
+        fcs_len = 2
+    elif fcs_flag == 2:
+        fcs_len = 4
+    else:
+        fcs_len = 8
+
+    frame_content_size = None
+    if fcs_len == 1:
+        frame_content_size = data[pos]
+    elif fcs_len == 2:
+        frame_content_size = struct.unpack_from('<H', data, pos)[0] + 256
+    elif fcs_len == 4:
+        frame_content_size = struct.unpack_from('<I', data, pos)[0]
+    elif fcs_len == 8:
+        frame_content_size = struct.unpack_from('<Q', data, pos)[0]
+
+    return {
+        'single_segment': single_segment,
+        'window_size': window_size,
+        'frame_content_size': frame_content_size,
+        'dict_id_flag': dict_id_flag,
+    }
 
 
 def make_synthetic_apk(path: Path, payload: bytes, *, with_signing_block: bool = True, sig_payload: bytes = b'sig-v2-block') -> bytes:
@@ -68,6 +119,29 @@ class DeltaTests(unittest.TestCase):
             apk = root / 'v1.apk'
             make_synthetic_apk(apk, b'B' * 1024, with_signing_block=False)
             self.assertIsNone(delta.normalize_apk(apk, root / 'v1.norm'))
+
+    def test_find_signing_block_rejects_mismatched_leading_and_trailing_size(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            apk = root / 'bad_sig.apk'
+            raw = bytearray(make_synthetic_apk(apk, b'A' * 4096, with_signing_block=True, sig_payload=b'cert-chain'))
+            with apk.open('rb') as stream:
+                eocd = delta.find_eocd(stream, len(raw))
+                self.assertIsNotNone(eocd)
+                _, cd_offset = eocd
+                sig_block = delta.find_signing_block(stream, cd_offset)
+                self.assertIsNotNone(sig_block)
+                start_offset, total_size = sig_block
+
+            # Corrupt the leading 8-byte size_of_block while leaving trailing size + magic intact
+            trailing_block_size = total_size - 8
+            struct.pack_into('<Q', raw, start_offset, trailing_block_size + 8)
+            corrupt_apk = root / 'corrupt_sig.apk'
+            corrupt_apk.write_bytes(bytes(raw))
+
+            with corrupt_apk.open('rb') as stream:
+                self.assertIsNone(delta.find_signing_block(stream, cd_offset))
+            self.assertIsNone(delta.normalize_apk(corrupt_apk, root / 'corrupt.norm'))
 
     def test_build_apk_delta_emits_content_addressed_assets_when_below_threshold(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -141,7 +215,7 @@ class DeltaTests(unittest.TestCase):
             self.assertEqual(called, [])
 
     def test_ci_safe_and_volume_bounded_defaults(self):
-        self.assertEqual(delta.DEFAULT_COMPRESSION_LEVEL, 15)
+        self.assertEqual(delta.DEFAULT_COMPRESSION_LEVEL, 12)
         self.assertEqual(delta.DEFAULT_MIN_WINDOW_LOG, 20)
         self.assertEqual(delta.DEFAULT_MAX_WINDOW_LOG, 28)
         self.assertEqual(delta.DEFAULT_MAX_SOURCE_BYTES, 256 * 1024 * 1024)
@@ -240,10 +314,91 @@ class DeltaTests(unittest.TestCase):
                     min_target_bytes=1024,
                 )
             self.assertIsNotNone(built)
-            self.assertEqual(captured, [(15, 20)])
+            self.assertEqual(captured, [(12, 20)])
             self.assertEqual(built[0]['window_log'], 20)
 
-    def test_real_zstd_roundtrip_with_adaptive_window_log(self):
+    def test_generate_zstd_patch_prefers_cli_with_patch_from_and_multithreading(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            old_norm = root / 'old.norm'
+            new_norm = root / 'new.norm'
+            patch_out = root / 'out.zst'
+            old_norm.write_bytes(b'old-content')
+            new_norm.write_bytes(b'new-content')
+
+            recorded = {}
+
+            def fake_run(cmd, **kwargs):
+                recorded['cmd'] = cmd
+                recorded['kwargs'] = kwargs
+                patch_out.write_bytes(b'\x28\xb5\x2f\xfd-cli-frame')
+                return subprocess.CompletedProcess(cmd, 0, '', '')
+
+            with patch('wystore_library.delta.shutil.which', return_value='/usr/bin/zstd'), \
+                    patch('wystore_library.delta._load_zstandard', side_effect=AssertionError('CLI must be preferred')), \
+                    patch('wystore_library.delta.subprocess.run', side_effect=fake_run):
+                delta.generate_zstd_patch(old_norm, new_norm, patch_out, level=12, window_log=24)
+
+            self.assertEqual(
+                recorded['cmd'],
+                [
+                    '/usr/bin/zstd',
+                    f'--patch-from={old_norm}',
+                    '--long=24',
+                    '-12',
+                    '-T0',
+                    '--force',
+                    '--quiet',
+                    '-o',
+                    str(patch_out),
+                    str(new_norm),
+                ],
+            )
+            self.assertTrue(patch_out.is_file())
+
+            # Non-zero exit raises RuntimeError
+            with patch('wystore_library.delta.shutil.which', return_value='/usr/bin/zstd'), \
+                    patch(
+                        'wystore_library.delta.subprocess.run',
+                        return_value=subprocess.CompletedProcess(['zstd'], 1, '', 'boom'),
+                    ):
+                with self.assertRaisesRegex(RuntimeError, 'zstd delta compression failed: boom'):
+                    delta.generate_zstd_patch(old_norm, new_norm, root / 'fail.zst', level=12, window_log=24)
+
+    def test_generate_zstd_patch_python_fallback_passes_size_and_threads(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            old_norm = root / 'old.norm'
+            new_norm = root / 'new.norm'
+            patch_out = root / 'out.zst'
+            old_norm.write_bytes(b'old-bytes')
+            new_payload = b'new-bytes-payload-12345'
+            new_norm.write_bytes(new_payload)
+
+            fake_zstd = MagicMock()
+            fake_zstd.DICT_TYPE_RAWCONTENT = 1
+            fake_compressor = MagicMock()
+            fake_zstd.ZstdCompressor.return_value = fake_compressor
+
+            with patch('wystore_library.delta.shutil.which', return_value=None), \
+                    patch('wystore_library.delta._load_zstandard', return_value=fake_zstd):
+                delta.generate_zstd_patch(old_norm, new_norm, patch_out, level=12, window_log=23)
+
+            fake_zstd.ZstdCompressionDict.assert_called_once_with(
+                b'old-bytes',
+                dict_type=fake_zstd.DICT_TYPE_RAWCONTENT,
+            )
+            fake_zstd.ZstdCompressionParameters.from_level.assert_called_once_with(
+                12,
+                window_log=23,
+                enable_ldm=1,
+                threads=-1,
+            )
+            fake_compressor.copy_stream.assert_called_once()
+            _, call_kwargs = fake_compressor.copy_stream.call_args
+            self.assertEqual(call_kwargs.get('size'), len(new_payload))
+
+    def test_real_python_zstandard_fallback_roundtrip_and_frame_content_size(self):
         zstd = delta._load_zstandard()
         if zstd is None:
             self.skipTest('python-zstandard not installed')
@@ -258,17 +413,26 @@ class DeltaTests(unittest.TestCase):
             new_sha = hashlib.sha256(new_bytes).hexdigest()
             url_for = lambda name: f'https://github.com/owner/repo/releases/download/org.example.app-library/{name}'
 
-            built = delta.build_apk_delta(
-                old_apk, new_apk, root, url_for,
-                from_version_code=5, to_artifact_sha256=new_sha,
-                min_target_bytes=1024,
-            )
+            with patch('wystore_library.delta.shutil.which', return_value=None):
+                built = delta.build_apk_delta(
+                    old_apk, new_apk, root, url_for,
+                    from_version_code=5, to_artifact_sha256=new_sha,
+                    min_target_bytes=1024,
+                )
             self.assertIsNotNone(built)
             desc, paths = built
             self.assertEqual(desc['window_log'], 20)
 
             old_norm = root / 'old.norm'
+            new_norm = root / 'new.norm'
             delta.normalize_apk(old_apk, old_norm)
+            new_norm_info = delta.normalize_apk(new_apk, new_norm)
+            self.assertIsNotNone(new_norm_info)
+
+            # Parse ZSTD frame header directly and verify Frame_Content_Size == len(new_normalized_apk)
+            header = parse_zstd_frame_header(paths['patch'].read_bytes())
+            self.assertEqual(header['frame_content_size'], new_norm_info['norm_size'])
+
             dict_data = zstd.ZstdCompressionDict(old_norm.read_bytes(), dict_type=zstd.DICT_TYPE_RAWCONTENT)
             dctx = zstd.ZstdDecompressor(dict_data=dict_data, max_window_size=1 << desc['window_log'])
             restored_norm = root / 'restored.norm'
@@ -276,5 +440,53 @@ class DeltaTests(unittest.TestCase):
                 dctx.copy_stream(src, dst)
 
             rebuilt = root / 'rebuilt.apk'
+            delta.reattach_signing_block(restored_norm, paths['signature_block'].read_bytes(), rebuilt)
+            self.assertEqual(rebuilt.read_bytes(), new_bytes)
+
+    def test_real_zstd_cli_roundtrip_and_frame_content_size(self):
+        cli = shutil.which('zstd')
+        if cli is None:
+            self.skipTest('zstd CLI not installed')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            old_apk = root / 'old.apk'
+            new_apk = root / 'new.apk'
+            shared = hashlib.sha256(b'cli-seed').digest() * 4096
+            make_synthetic_apk(old_apk, shared, sig_payload=b'sig-v1')
+            new_bytes = make_synthetic_apk(new_apk, shared[:65536] + b'PATCHED' + shared[65543:], sig_payload=b'sig-v2-longer')
+            new_sha = hashlib.sha256(new_bytes).hexdigest()
+            url_for = lambda name: f'https://github.com/owner/repo/releases/download/org.example.app-library/{name}'
+
+            with patch('wystore_library.delta._load_zstandard', return_value=None):
+                built = delta.build_apk_delta(
+                    old_apk, new_apk, root, url_for,
+                    from_version_code=6, to_artifact_sha256=new_sha,
+                    min_target_bytes=1024,
+                )
+            self.assertIsNotNone(built)
+            desc, paths = built
+            self.assertEqual(desc['window_log'], 20)
+
+            old_norm = root / 'old.norm'
+            new_norm = root / 'new.norm'
+            delta.normalize_apk(old_apk, old_norm)
+            new_norm_info = delta.normalize_apk(new_apk, new_norm)
+            self.assertIsNotNone(new_norm_info)
+
+            # Parse ZSTD frame header directly and verify Frame_Content_Size == len(new_normalized_apk)
+            header = parse_zstd_frame_header(paths['patch'].read_bytes())
+            self.assertEqual(header['frame_content_size'], new_norm_info['norm_size'])
+
+            restored_norm = root / 'restored_cli.norm'
+            run_kwargs = {'capture_output': True, 'text': True, 'check': False}
+            if hasattr(subprocess, 'CREATE_NO_WINDOW'):
+                run_kwargs['creationflags'] = subprocess.CREATE_NO_WINDOW
+            res = subprocess.run(
+                [cli, '-d', f'--patch-from={old_norm}', '--force', '--quiet', '-o', str(restored_norm), str(paths['patch'])],
+                **run_kwargs,
+            )
+            self.assertEqual(res.returncode, 0, res.stderr)
+
+            rebuilt = root / 'rebuilt_cli.apk'
             delta.reattach_signing_block(restored_norm, paths['signature_block'].read_bytes(), rebuilt)
             self.assertEqual(rebuilt.read_bytes(), new_bytes)

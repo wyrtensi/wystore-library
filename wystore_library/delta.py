@@ -25,7 +25,12 @@ MIN_SIG_BLOCK_TOTAL_SIZE = 32
 DEFAULT_MIN_WINDOW_LOG = 20
 DEFAULT_MAX_WINDOW_LOG = 28
 DEFAULT_WINDOW_LOG = DEFAULT_MAX_WINDOW_LOG
-DEFAULT_COMPRESSION_LEVEL = 15
+# Level 12 (ZSTD_lazy2) is the CI-safe sweet spot for 100-256 MiB APKs on 2-vCPU / 7 GB
+# GitHub Actions runners: with `zstd --patch-from` (zero-copy ZSTD_CCtx_refPrefix + LDM),
+# long-distance matching captures unchanged APK blocks across the entire reference file, so
+# level 12 preserves strong delta ratios while avoiding level 15's ~4-5x slower btlazy2
+# binary-tree match-finder and higher per-worker memory footprint.
+DEFAULT_COMPRESSION_LEVEL = 12
 DEFAULT_MAX_DELTA_RATIO = 0.65
 DEFAULT_MIN_TARGET_BYTES = 2 * 1024 * 1024
 DEFAULT_MAX_SOURCE_BYTES = 256 * 1024 * 1024
@@ -59,8 +64,8 @@ def _load_zstandard():
 
 
 def zstd_available() -> bool:
-    """Return True when either python-zstandard or the zstd CLI is usable."""
-    return _load_zstandard() is not None or shutil.which('zstd') is not None
+    """Return True when either the zstd CLI or python-zstandard is usable."""
+    return shutil.which('zstd') is not None or _load_zstandard() is not None
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -118,6 +123,13 @@ def find_signing_block(stream, cd_offset: int):
         return None
     start_offset = cd_offset - total_size
     if start_offset < 0 or start_offset >= cd_offset:
+        return None
+    stream.seek(start_offset)
+    leading_size_raw = stream.read(8)
+    if len(leading_size_raw) != 8:
+        return None
+    leading_block_size = struct.unpack('<Q', leading_size_raw)[0]
+    if leading_block_size != block_size:
         return None
     return start_offset, total_size
 
@@ -239,14 +251,51 @@ def generate_zstd_patch(
     level: int = DEFAULT_COMPRESSION_LEVEL,
     window_log: int = DEFAULT_MAX_WINDOW_LOG,
 ) -> None:
-    """Compress new_norm_path using old_norm_path as a raw ZSTD prefix dictionary."""
+    """Compress new_norm_path using old_norm_path as a raw ZSTD prefix dictionary.
+
+    Prefers the `zstd --patch-from` CLI when installed because it uses zero-copy
+    `ZSTD_CCtx_refPrefix` (indexing the full reference APK into LDM without the 64 MiB
+    CDict ceiling), writes `Frame_Content_Size` automatically, and supports `-T0`
+    multi-threading. Falls back to `python-zstandard` with explicit `size=` (so
+    `Frame_Content_Size` is emitted and Android clients do not over-allocate ring
+    buffers) and `threads=-1`.
+    """
     old_norm_path = Path(old_norm_path)
     new_norm_path = Path(new_norm_path)
     patch_out_path = Path(patch_out_path)
     patch_out_path.parent.mkdir(parents=True, exist_ok=True)
 
+    cli = shutil.which('zstd')
+    if cli is not None:
+        run_kwargs = {
+            'capture_output': True,
+            'text': True,
+            'check': False,
+        }
+        if hasattr(subprocess, 'CREATE_NO_WINDOW'):
+            run_kwargs['creationflags'] = subprocess.CREATE_NO_WINDOW
+        result = subprocess.run(
+            [
+                cli,
+                f'--patch-from={old_norm_path}',
+                f'--long={window_log}',
+                f'-{level}',
+                '-T0',
+                '--force',
+                '--quiet',
+                '-o',
+                str(patch_out_path),
+                str(new_norm_path),
+            ],
+            **run_kwargs,
+        )
+        if result.returncode != 0 or not patch_out_path.is_file():
+            raise RuntimeError(f'zstd delta compression failed: {result.stderr.strip()}')
+        return
+
     zstd = _load_zstandard()
     if zstd is not None:
+        new_size = new_norm_path.stat().st_size
         dict_data = zstd.ZstdCompressionDict(
             old_norm_path.read_bytes(),
             dict_type=zstd.DICT_TYPE_RAWCONTENT,
@@ -255,33 +304,14 @@ def generate_zstd_patch(
             level,
             window_log=window_log,
             enable_ldm=1,
+            threads=-1,
         )
         compressor = zstd.ZstdCompressor(dict_data=dict_data, compression_params=params)
         with new_norm_path.open('rb') as src, patch_out_path.open('wb') as dst:
-            compressor.copy_stream(src, dst)
+            compressor.copy_stream(src, dst, size=new_size)
         return
 
-    cli = shutil.which('zstd')
-    if cli is None:
-        raise RuntimeError('Neither python-zstandard nor zstd CLI is available')
-    result = subprocess.run(
-        [
-            cli,
-            f'--patch-from={old_norm_path}',
-            f'--long={window_log}',
-            f'-{level}',
-            '--force',
-            '--quiet',
-            '-o',
-            str(patch_out_path),
-            str(new_norm_path),
-        ],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    if result.returncode != 0 or not patch_out_path.is_file():
-        raise RuntimeError(f'zstd delta compression failed: {result.stderr.strip()}')
+    raise RuntimeError('Neither zstd CLI nor python-zstandard is available')
 
 
 def build_apk_delta(
