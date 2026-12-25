@@ -42196,18 +42196,6 @@
     {
       "artifacts": [
         {
-          "name": "0595ddd932b021e35733398ee60ad6c11d549600ce8273549c3f63f05171b05f.apk",
-          "sha256": "0595ddd932b021e35733398ee60ad6c11d549600ce8273549c3f63f05171b05f",
-          "size": 175198567,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/0595ddd932b021e35733398ee60ad6c11d549600ce8273549c3f63f05171b05f.apk"
-        },
-        {
-          "name": "16d5a50cd8521d10ebf456bc447a8d61dfb132303b9042dd6ce687b9b59bbb42.apk",
-          "sha256": "16d5a50cd8521d10ebf456bc447a8d61dfb132303b9042dd6ce687b9b59bbb42",
-          "size": 117035731,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/16d5a50cd8521d10ebf456bc447a8d61dfb132303b9042dd6ce687b9b59bbb42.apk"
-        },
-        {
           "name": "50a670e38a646d548adf85b6580e5f37b85331f93cbf1576df64139418b78937.apk",
           "sha256": "50a670e38a646d548adf85b6580e5f37b85331f93cbf1576df64139418b78937",
           "size": 117035731,
@@ -42218,24 +42206,6 @@
           "sha256": "63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4",
           "size": 175198567,
           "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4.apk"
-        },
-        {
-          "name": "74aedd4ab300f04b2a961ffb25334202210f7c5814adc02e8dab268444517e4b.apk",
-          "sha256": "74aedd4ab300f04b2a961ffb25334202210f7c5814adc02e8dab268444517e4b",
-          "size": 1425817,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/74aedd4ab300f04b2a961ffb25334202210f7c5814adc02e8dab268444517e4b.apk"
-        },
-        {
-          "name": "75a8e4202d9863525400b516d32f9149861eb02c217acf9871c1ac5e8d111d11.apk",
-          "sha256": "75a8e4202d9863525400b516d32f9149861eb02c217acf9871c1ac5e8d111d11",
-          "size": 175198567,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/75a8e4202d9863525400b516d32f9149861eb02c217acf9871c1ac5e8d111d11.apk"
-        },
-        {
-          "name": "98bf6b21570cf52c50330be18aa75cc17614d2393a91eee87f213a477638ea3f.apk",
-          "sha256": "98bf6b21570cf52c50330be18aa75cc17614d2393a91eee87f213a477638ea3f",
-          "size": 61063950,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/98bf6b21570cf52c50330be18aa75cc17614d2393a91eee87f213a477638ea3f.apk"
         }
       ],
       "default_variant": "px_9a",
@@ -42243,10 +42213,10 @@
       "package": "com.facebook.stella",
       "publication": {
         "catalog": {
-          "name": "catalog-b44b5709537a15d7ee672737d7cfd427b9e763391a2fa9ad6101e7a93b561b5f.json",
-          "sha256": "b44b5709537a15d7ee672737d7cfd427b9e763391a2fa9ad6101e7a93b561b5f",
-          "size": 41784,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/catalog-b44b5709537a15d7ee672737d7cfd427b9e763391a2fa9ad6101e7a93b561b5f.json"
+          "name": "catalog-54ae2d678ee01315cfa3cf6be35e0585d516ce0af63d898864482430dc251434.json",
+          "sha256": "54ae2d678ee01315cfa3cf6be35e0585d516ce0af63d898864482430dc251434",
+          "size": 41078,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.facebook.stella-library/catalog-54ae2d678ee01315cfa3cf6be35e0585d516ce0af63d898864482430dc251434.json"
         },
         "compat_manifest": {
           "name": "manifest-4054ab361d2a964a7da2e49481102ceaeb1c442fa6c8330705c46f3e5b8cacd8.json",
@@ -43617,13 +43587,13 @@
           },
           "files": [
             {
-              "artifact": "16d5a50cd8521d10ebf456bc447a8d61dfb132303b9042dd6ce687b9b59bbb42",
+              "artifact": "50a670e38a646d548adf85b6580e5f37b85331f93cbf1576df64139418b78937",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "0595ddd932b021e35733398ee60ad6c11d549600ce8273549c3f63f05171b05f",
+              "artifact": "63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
@@ -43631,7 +43601,7 @@
           ],
           "id": "android17_arm64_en",
           "profile_fingerprint": "5e33f56bf84fcc5034cbe965454665fee842cabe2477ded98b6969a93198a3d6",
-          "version_code": 970402455,
+          "version_code": 970402458,
           "version_name": "304.1.0.26.160"
         },
         {
@@ -43649,7 +43619,93 @@
             "density": 480,
             "gl_es_version": 131072,
             "languages": [
-              "ru"
+              "af",
+              "am",
+              "ar",
+              "as",
+              "az",
+              "be",
+              "bg",
+              "bn",
+              "bs",
+              "ca",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "en-AU",
+              "en-CA",
+              "en-GB",
+              "en-IN",
+              "en-XC",
+              "es",
+              "es-ES",
+              "es-US",
+              "et",
+              "eu",
+              "fa",
+              "fi",
+              "fr",
+              "fr-CA",
+              "gl",
+              "gu",
+              "he",
+              "hi",
+              "hr",
+              "hu",
+              "hy",
+              "in",
+              "is",
+              "it",
+              "iw",
+              "ja",
+              "ka",
+              "kk",
+              "km",
+              "kn",
+              "ko",
+              "ky",
+              "lo",
+              "lt",
+              "lv",
+              "mk",
+              "ml",
+              "mn",
+              "mr",
+              "ms",
+              "my",
+              "nb",
+              "ne",
+              "nl",
+              "or",
+              "pa",
+              "pl",
+              "pt",
+              "pt-BR",
+              "pt-PT",
+              "ro",
+              "ru",
+              "si",
+              "sk",
+              "sl",
+              "sq",
+              "sr",
+              "sr-Latn",
+              "sv",
+              "sw",
+              "ta",
+              "te",
+              "th",
+              "tl",
+              "tr",
+              "uk",
+              "ur",
+              "uz",
+              "vi",
+              "zh-CN",
+              "zh-HK",
+              "zh-TW",
+              "zu"
             ],
             "locale": "ru_RU",
             "min_sdk": 29,
@@ -43677,27 +43733,21 @@
           },
           "files": [
             {
-              "artifact": "98bf6b21570cf52c50330be18aa75cc17614d2393a91eee87f213a477638ea3f",
+              "artifact": "50a670e38a646d548adf85b6580e5f37b85331f93cbf1576df64139418b78937",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "75a8e4202d9863525400b516d32f9149861eb02c217acf9871c1ac5e8d111d11",
+              "artifact": "63acebd043aedfe397c5bd71526cc7a578f14ea4b386751b9377d4e2a66f3ee4",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
-            },
-            {
-              "artifact": "74aedd4ab300f04b2a961ffb25334202210f7c5814adc02e8dab268444517e4b",
-              "original_name": "split_config.ru.apk",
-              "role": "split",
-              "split": "config.ru"
             }
           ],
           "id": "android17_arm64_ru",
           "profile_fingerprint": "3351568f3a3d51fcbad509795cb339fb6093176d29ef9865b2a4809ac4398a6f",
-          "version_code": 970402456,
+          "version_code": 970402458,
           "version_name": "304.1.0.26.160"
         },
         {
