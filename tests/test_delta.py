@@ -4,6 +4,7 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest.mock import patch
 
 from wystore_library import delta
 
@@ -94,7 +95,7 @@ class DeltaTests(unittest.TestCase):
             self.assertIsNotNone(built)
             desc, paths = built
             self.assertEqual(desc['algorithm'], 'ZSTD')
-            self.assertEqual(desc['window_log'], delta.DEFAULT_WINDOW_LOG)
+            self.assertEqual(desc['window_log'], delta.DEFAULT_MIN_WINDOW_LOG)
             self.assertEqual(desc['from_version_code'], 10)
             self.assertEqual(desc['to_artifact'], new_sha)
             self.assertTrue(desc['patch']['name'].startswith('delta-'))
@@ -138,3 +139,142 @@ class DeltaTests(unittest.TestCase):
                 )
             )
             self.assertEqual(called, [])
+
+    def test_ci_safe_and_volume_bounded_defaults(self):
+        self.assertEqual(delta.DEFAULT_COMPRESSION_LEVEL, 15)
+        self.assertEqual(delta.DEFAULT_MIN_WINDOW_LOG, 20)
+        self.assertEqual(delta.DEFAULT_MAX_WINDOW_LOG, 28)
+        self.assertEqual(delta.DEFAULT_MAX_SOURCE_BYTES, 256 * 1024 * 1024)
+        self.assertEqual(delta.DEFAULT_MIN_TARGET_BYTES, 2 * 1024 * 1024)
+        self.assertEqual(delta.DEFAULT_MAX_DELTA_RATIO, 0.65)
+        self.assertEqual(delta.MAX_DELTAS_PER_APP, 12)
+        self.assertEqual(delta.MAX_DELTA_BYTES_PER_APP, 256 * 1024 * 1024)
+
+    def test_choose_window_log_scales_and_clamps_to_bounds(self):
+        mib = 1024 * 1024
+        self.assertEqual(delta.choose_window_log(0, 0), 20)
+        self.assertEqual(delta.choose_window_log(100_000, 100_000), 20)
+        self.assertEqual(delta.choose_window_log(512 * 1024, 512 * 1024), 20)
+        self.assertEqual(delta.choose_window_log(512 * 1024, 512 * 1024 + 1), 21)
+        self.assertEqual(delta.choose_window_log(10 * mib, 10 * mib), 25)  # 20 MiB <= 32 MiB (2^25)
+        self.assertEqual(delta.choose_window_log(64 * mib, 64 * mib), 27)  # 128 MiB == 2^27 (32-bit safe)
+        self.assertEqual(delta.choose_window_log(64 * mib + 1, 64 * mib), 28)
+        self.assertEqual(delta.choose_window_log(256 * mib, 256 * mib), 28)  # clamped to max_log
+        self.assertEqual(delta.choose_window_log(10, 10, 22, 26), 22)
+        self.assertEqual(delta.choose_window_log(1 << 27, 0, min_log=20, max_log=26), 26)
+        with self.assertRaises(ValueError):
+            delta.choose_window_log(10, 10, min_log=28, max_log=20)
+
+    def test_build_apk_delta_respects_max_source_bytes_ratio_and_explicit_window_log(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            old_apk = root / 'old.apk'
+            new_apk = root / 'new.apk'
+            old_bytes = make_synthetic_apk(old_apk, b'A' * 10000, sig_payload=b'old-sig')
+            new_bytes = make_synthetic_apk(new_apk, b'A' * 9000 + b'B' * 1000, sig_payload=b'new-sig')
+            new_sha = hashlib.sha256(new_bytes).hexdigest()
+            url_for = lambda name: f'https://github.com/owner/repo/releases/download/org.example.app-library/{name}'
+
+            # Oversized old or new APK is skipped before calling compressor
+            called = []
+            self.assertIsNone(
+                delta.build_apk_delta(
+                    old_apk, new_apk, root, url_for,
+                    from_version_code=1, to_artifact_sha256=new_sha,
+                    min_target_bytes=1024, max_source_bytes=min(len(old_bytes), len(new_bytes)) - 1,
+                    compressor=lambda *a: called.append(a),
+                )
+            )
+            self.assertEqual(called, [])
+
+            # Ratio of 70% is rejected under default max_ratio=0.65
+            def ratio_70_compressor(old_norm, new_norm, patch_out):
+                patch_out.write_bytes(b'P' * int(len(new_bytes) * 0.70))
+
+            self.assertIsNone(
+                delta.build_apk_delta(
+                    old_apk, new_apk, root, url_for,
+                    from_version_code=1, to_artifact_sha256=new_sha,
+                    min_target_bytes=1024, compressor=ratio_70_compressor,
+                )
+            )
+
+            # Explicit window_log overrides adaptive choice
+            built = delta.build_apk_delta(
+                old_apk, new_apk, root, url_for,
+                from_version_code=1, to_artifact_sha256=new_sha,
+                min_target_bytes=1024, window_log=24,
+                compressor=lambda _o, _n, dst: Path(dst).write_bytes(b'small-patch'),
+            )
+            self.assertIsNotNone(built)
+            self.assertEqual(built[0]['window_log'], 24)
+
+            with self.assertRaises(ValueError):
+                delta.build_apk_delta(
+                    old_apk, new_apk, root, url_for,
+                    from_version_code=1, to_artifact_sha256=new_sha,
+                    min_target_bytes=1024, window_log=32,
+                    compressor=lambda _o, _n, dst: Path(dst).write_bytes(b'small-patch'),
+                )
+
+    def test_build_apk_delta_forwards_default_level_and_adaptive_window_log_to_generate_zstd_patch(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            old_apk = root / 'old.apk'
+            new_apk = root / 'new.apk'
+            make_synthetic_apk(old_apk, b'A' * 8192, sig_payload=b'old-sig')
+            new_bytes = make_synthetic_apk(new_apk, b'A' * 7500 + b'B' * 692, sig_payload=b'new-sig')
+            new_sha = hashlib.sha256(new_bytes).hexdigest()
+            url_for = lambda name: f'https://github.com/owner/repo/releases/download/org.example.app-library/{name}'
+
+            captured = []
+
+            def fake_generate(old_norm, new_norm, patch_out, *, level, window_log):
+                captured.append((level, window_log))
+                Path(patch_out).write_bytes(b'fake-zstd-frame')
+
+            with patch('wystore_library.delta.generate_zstd_patch', side_effect=fake_generate):
+                built = delta.build_apk_delta(
+                    old_apk, new_apk, root, url_for,
+                    from_version_code=3, to_artifact_sha256=new_sha,
+                    min_target_bytes=1024,
+                )
+            self.assertIsNotNone(built)
+            self.assertEqual(captured, [(15, 20)])
+            self.assertEqual(built[0]['window_log'], 20)
+
+    def test_real_zstd_roundtrip_with_adaptive_window_log(self):
+        zstd = delta._load_zstandard()
+        if zstd is None:
+            self.skipTest('python-zstandard not installed')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            old_apk = root / 'old.apk'
+            new_apk = root / 'new.apk'
+            # Build ~128 KiB pseudo-random shared payload with a small diff
+            shared = hashlib.sha256(b'seed').digest() * 4096
+            make_synthetic_apk(old_apk, shared, sig_payload=b'sig-v1')
+            new_bytes = make_synthetic_apk(new_apk, shared[:65536] + b'PATCHED' + shared[65543:], sig_payload=b'sig-v2-longer')
+            new_sha = hashlib.sha256(new_bytes).hexdigest()
+            url_for = lambda name: f'https://github.com/owner/repo/releases/download/org.example.app-library/{name}'
+
+            built = delta.build_apk_delta(
+                old_apk, new_apk, root, url_for,
+                from_version_code=5, to_artifact_sha256=new_sha,
+                min_target_bytes=1024,
+            )
+            self.assertIsNotNone(built)
+            desc, paths = built
+            self.assertEqual(desc['window_log'], 20)
+
+            old_norm = root / 'old.norm'
+            delta.normalize_apk(old_apk, old_norm)
+            dict_data = zstd.ZstdCompressionDict(old_norm.read_bytes(), dict_type=zstd.DICT_TYPE_RAWCONTENT)
+            dctx = zstd.ZstdDecompressor(dict_data=dict_data, max_window_size=1 << desc['window_log'])
+            restored_norm = root / 'restored.norm'
+            with paths['patch'].open('rb') as src, restored_norm.open('wb') as dst:
+                dctx.copy_stream(src, dst)
+
+            rebuilt = root / 'rebuilt.apk'
+            delta.reattach_signing_block(restored_norm, paths['signature_block'].read_bytes(), rebuilt)
+            self.assertEqual(rebuilt.read_bytes(), new_bytes)

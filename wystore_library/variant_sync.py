@@ -2,15 +2,159 @@
 import copy
 import hashlib
 import json
+import re
 import shutil
 import tempfile
 from pathlib import Path
 
 from .compatibility import ProfileIncompatible, collect_compatibility
-from .delta import MAX_DELTAS_PER_APP, build_apk_delta, zstd_available
+from .delta import (
+    DEFAULT_MAX_DELTA_RATIO,
+    DEFAULT_MAX_SOURCE_BYTES,
+    DEFAULT_MAX_WINDOW_LOG,
+    DEFAULT_MIN_TARGET_BYTES,
+    DEFAULT_MIN_WINDOW_LOG,
+    MAX_DELTAS_PER_APP,
+    MAX_DELTA_BYTES_PER_APP,
+    build_apk_delta,
+    zstd_available,
+)
 from .profiles import profile_fingerprint
 from .sync import REPOSITORY, read_config
 from .verification import verify_manifest
+
+_HEX64 = re.compile(r'[0-9a-f]{64}')
+
+
+def _is_valid_delta_asset(desc, prefix, suffix, url_for):
+    if not isinstance(desc, dict):
+        return False
+    sha = desc.get('sha256')
+    size = desc.get('size')
+    if not isinstance(sha, str) or not _HEX64.fullmatch(sha) or type(size) is not int or size <= 0:
+        return False
+    name = f'{prefix}{sha}{suffix}'
+    return desc.get('name') == name and desc.get('url') == url_for(name)
+
+
+def _preserved_deltas(old, used, artifacts, url_for, seen_delta_keys, publisher, tag, *, enforce_min_target: bool):
+    raw = old.get('deltas') if isinstance(old, dict) else None
+    if not isinstance(raw, list) or not raw:
+        return []
+    min_target = DEFAULT_MIN_TARGET_BYTES if enforce_min_target else 0
+    candidates = []
+    for item in raw:
+        if not isinstance(item, dict) or item.get('algorithm') != 'ZSTD':
+            continue
+        window_log = item.get('window_log')
+        if type(window_log) is not int or not (DEFAULT_MIN_WINDOW_LOG <= window_log <= DEFAULT_MAX_WINDOW_LOG):
+            continue
+        from_vc = item.get('from_version_code')
+        if type(from_vc) is not int or from_vc <= 0:
+            continue
+        from_norm = item.get('from_norm_sha256')
+        if not isinstance(from_norm, str) or not _HEX64.fullmatch(from_norm):
+            continue
+        to_artifact = item.get('to_artifact')
+        if not isinstance(to_artifact, str) or to_artifact not in used or to_artifact not in artifacts:
+            continue
+        if (from_norm, to_artifact) in seen_delta_keys:
+            continue
+        patch_desc = item.get('patch')
+        sig_desc = item.get('signature_block')
+        if (not _is_valid_delta_asset(patch_desc, 'delta-', '.zst', url_for)
+                or not _is_valid_delta_asset(sig_desc, 'sigblock-', '.bin', url_for)):
+            continue
+        target_size = artifacts[to_artifact]['size']
+        if target_size < min_target or target_size > DEFAULT_MAX_SOURCE_BYTES:
+            continue
+        delta_total = patch_desc['size'] + sig_desc['size']
+        if delta_total >= int(target_size * DEFAULT_MAX_DELTA_RATIO) or delta_total > MAX_DELTA_BYTES_PER_APP:
+            continue
+        candidates.append(copy.deepcopy(item))
+    if not candidates:
+        return []
+    candidates.sort(key=lambda d: (-d['from_version_code'], d['to_artifact'], d['from_norm_sha256']))
+    deduped = []
+    local_seen = set()
+    for d in candidates:
+        key = (d['from_norm_sha256'], d['to_artifact'])
+        if key in local_seen:
+            continue
+        local_seen.add(key)
+        deduped.append(d)
+    release_fn = getattr(publisher, 'release', None)
+    if callable(release_fn):
+        try:
+            live_release = release_fn(tag)
+        except Exception as err:
+            print(f'{tag}: skipping preserved deltas because live release check failed: {err}', flush=True)
+            return []
+        if not isinstance(live_release, dict) or not isinstance(live_release.get('assets'), list):
+            print(f'{tag}: skipping preserved deltas because live release is unavailable', flush=True)
+            return []
+        live_assets = {
+            asset_item['name']: asset_item
+            for asset_item in live_release['assets']
+            if isinstance(asset_item, dict) and isinstance(asset_item.get('name'), str)
+        }
+        verified = []
+        for d in deduped:
+            ok = True
+            for kind in ('patch', 'signature_block'):
+                desc = d[kind]
+                live = live_assets.get(desc['name'])
+                if (not isinstance(live, dict)
+                        or live.get('state') != 'uploaded'
+                        or live.get('size') != desc['size']
+                        or live.get('digest') != 'sha256:' + desc['sha256']
+                        or live.get('browser_download_url') != desc['url']):
+                    ok = False
+                    break
+            if ok:
+                verified.append(d)
+            else:
+                print(f'{tag}: dropping preserved delta {d["patch"]["name"]} missing from live release', flush=True)
+        return verified
+    return deduped
+
+
+def _select_deltas(built_deltas, preserved_deltas, artifacts, *, max_count=MAX_DELTAS_PER_APP, max_bytes=MAX_DELTA_BYTES_PER_APP):
+    tagged = [(True, d) for d in built_deltas] + [(False, d) for d in preserved_deltas]
+
+    def _priority(entry):
+        is_new, d = entry
+        target_size = artifacts[d['to_artifact']]['size']
+        delta_size = d['patch']['size'] + d['signature_block']['size']
+        savings = max(0, target_size - delta_size)
+        return (-savings, -target_size, -d['from_version_code'], 0 if is_new else 1, d['to_artifact'], d['from_norm_sha256'])
+
+    tagged.sort(key=_priority)
+    selected = []
+    counted_assets = {}
+    total_bytes = 0
+    for _, d in tagged:
+        if len(selected) >= max_count:
+            break
+        conflict = False
+        added_bytes = 0
+        for kind in ('patch', 'signature_block'):
+            desc = d[kind]
+            existing = counted_assets.get(desc['name'])
+            if existing is not None:
+                if existing != desc:
+                    conflict = True
+                    break
+            else:
+                added_bytes += desc['size']
+        if conflict or total_bytes + added_bytes > max_bytes:
+            continue
+        selected.append(d)
+        total_bytes += added_bytes
+        for kind in ('patch', 'signature_block'):
+            counted_assets[d[kind]['name']] = d[kind]
+    selected.sort(key=lambda d: (d['to_artifact'], -d['from_version_code'], d['from_norm_sha256']))
+    return selected, counted_assets
 
 
 def _json_bytes(value):
@@ -197,12 +341,19 @@ def run(config, repository, output, client, publisher, profiles, check_only=Fals
                 tag = package + '-library'
                 url = lambda name: f'https://github.com/{repository}/releases/download/{tag}/{name}'
                 built_deltas = []
-                delta_descriptors = {}
+                seen_delta_keys = set()
                 active_pairs = [
                     (from_vc, old_desc, new_sha)
                     for (_, new_sha), (from_vc, old_desc, _) in upgrade_pairs.items()
                     if new_sha in used and new_sha in new_paths
                 ]
+                if delta_builder is None:
+                    active_pairs = [
+                        (from_vc, old_desc, new_sha)
+                        for from_vc, old_desc, new_sha in active_pairs
+                        if (DEFAULT_MIN_TARGET_BYTES <= artifacts[new_sha]['size'] <= DEFAULT_MAX_SOURCE_BYTES
+                            and 0 < old_desc.get('size', 0) <= DEFAULT_MAX_SOURCE_BYTES)
+                    ]
                 active_pairs.sort(key=lambda item: (-artifacts[item[2]]['size'], item[2], -item[0]))
                 active_pairs = active_pairs[:MAX_DELTAS_PER_APP]
                 download_fn = getattr(publisher, 'download_asset', None)
@@ -214,7 +365,6 @@ def run(config, repository, output, client, publisher, profiles, check_only=Fals
                     pairs_by_old = {}
                     for from_vc, old_desc, new_sha in active_pairs:
                         pairs_by_old.setdefault(old_desc['sha256'], []).append((from_vc, old_desc, new_sha))
-                    seen_delta_keys = set()
                     for old_sha, group in pairs_by_old.items():
                         old_desc = group[0][1]
                         old_apk_path = root / f'.old-{old_sha}.apk'
@@ -243,16 +393,30 @@ def run(config, repository, output, client, publisher, profiles, check_only=Fals
                                 built_deltas.append(delta_desc)
                                 for kind in ('patch', 'signature_block'):
                                     desc = delta_desc[kind]
-                                    delta_descriptors[desc['name']] = desc
                                     delta_paths[desc['name']] = paths_map[kind]
                         except Exception as fetch_error:
                             print(f'{package}: skipping deltas from {old_sha[:12]}: {fetch_error}', flush=True)
                         finally:
                             if old_apk_path.exists():
                                 old_apk_path.unlink()
-                    if built_deltas:
-                        built_deltas.sort(key=lambda d: (d['to_artifact'], -d['from_version_code'], d['from_norm_sha256']))
-                        app['deltas'] = built_deltas
+                preserved_deltas = _preserved_deltas(
+                    old,
+                    used,
+                    artifacts,
+                    url,
+                    seen_delta_keys,
+                    publisher,
+                    tag,
+                    enforce_min_target=delta_builder is None,
+                )
+                final_deltas, delta_descriptors = _select_deltas(built_deltas, preserved_deltas, artifacts)
+                for name in list(delta_paths):
+                    if name not in delta_descriptors:
+                        discarded = delta_paths.pop(name)
+                        if discarded.exists():
+                            discarded.unlink()
+                if final_deltas:
+                    app['deltas'] = final_deltas
                 default = variants['px_9a']
                 compat = {'package': package, 'version_code': default['version_code'], 'version_name': default['version_name'], 'profile': 'px_9a', 'certificate_sha256': default['certificate_sha256'], 'files': [{'name': artifacts[f['artifact']]['name'], 'sha256': f['artifact'], 'size': artifacts[f['artifact']]['size'], 'role': f['role'], 'split': f['split']} for f in default['files']]}
                 if 'certificate_scope' in default:
@@ -262,8 +426,8 @@ def run(config, repository, output, client, publisher, profiles, check_only=Fals
                 app['publication'] = {'tag': tag, 'release_url': f'https://github.com/{repository}/releases/tag/{tag}', 'catalog': catalog_desc, 'compat_manifest': manifest_desc}
                 all_expected_descs = app['artifacts'] + [catalog_desc, manifest_desc] + list(delta_descriptors.values())
                 expected = {a['name']: {'sha256': a['sha256'], 'size': a['size']} for a in all_expected_descs}
-                paths = [new_paths[k] for k in used if k in new_paths] + [catalog_path, manifest_path] + list(delta_paths.values())
-                print(f'{package}: publishing {len(variants)} variants, {len(used)} unique APKs, {len(built_deltas)} deltas', flush=True)
+                paths = [new_paths[k] for k in used if k in new_paths] + [catalog_path, manifest_path] + [delta_paths[name] for name in delta_descriptors if name in delta_paths]
+                print(f'{package}: publishing {len(variants)} variants, {len(used)} unique APKs, {len(final_deltas)} deltas', flush=True)
                 actual = publisher.publish_application(package, paths, expected, title=app['name'], notes='Choose one compatible variant from the library index.')
                 if actual != {a['name']: a['url'] for a in all_expected_descs}:
                     raise RuntimeError('Published asset URLs differ from the expected stable URLs')

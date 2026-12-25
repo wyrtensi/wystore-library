@@ -251,7 +251,7 @@ class AppPublisherTests(unittest.TestCase):
         app = application()
         app['deltas'] = [{
             'algorithm': 'ZSTD',
-            'window_log': 30,
+            'window_log': 28,
             'from_version_code': 1,
             'from_norm_sha256': '3' * 64,
             'to_artifact': 'f' * 64,
@@ -260,5 +260,140 @@ class AppPublisherTests(unittest.TestCase):
         }]
         self.pub.release.return_value = keeper(app)
         with self.assertRaises(ValueError):
+            self.pub.cleanup_applications([app], [])
+        self.pub._gh.assert_not_called()
+
+    def test_cleanup_prunes_superseded_apks_old_deltas_unreferenced_sigblocks_and_old_metadata(self):
+        app = application()
+        patch_sha = '1' * 64
+        sig_sha = '2' * 64
+        patch_name = f'delta-{patch_sha}.zst'
+        sig_name = f'sigblock-{sig_sha}.bin'
+        app['deltas'] = [{
+            'algorithm': 'ZSTD',
+            'window_log': 26,
+            'from_version_code': 1,
+            'from_norm_sha256': '3' * 64,
+            'to_artifact': SHA,
+            'patch': {'name': patch_name, 'sha256': patch_sha, 'size': 12, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/{patch_name}'},
+            'signature_block': {'name': sig_name, 'sha256': sig_sha, 'size': 8, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/{sig_name}'},
+        }]
+        state = keeper(app)
+        state['assets'].extend([
+            asset(patch_name, patch_sha, 12, 10),
+            asset(sig_name, sig_sha, 8, 11),
+            # Superseded / orphaned assets that must all be deleted
+            asset('d' * 64 + '.apk', 'd' * 64, 50, 91),
+            asset('delta-' + '9' * 64 + '.zst', '9' * 64, 15, 92),
+            asset('sigblock-' + '8' * 64 + '.bin', '8' * 64, 8, 93),
+            asset('catalog-' + '7' * 64 + '.json', '7' * 64, 4, 94),
+            asset('manifest-' + '6' * 64 + '.json', '6' * 64, 4, 95),
+        ])
+        self.pub.release.return_value = state
+        self.pub._gh.side_effect = ['[]', '{}', '', '', '', '', '']
+        self.pub.cleanup_applications([app], [])
+        deleted = {
+            call.args[3].split('/')[-1]
+            for call in self.pub._gh.call_args_list
+            if call.args[:3] == ('api', '--method', 'DELETE')
+        }
+        self.assertEqual(deleted, {'91', '92', '93', '94', '95'})
+
+    def test_cleanup_supports_shared_sigblock_across_multiple_deltas_and_prunes_when_removed(self):
+        app = application()
+        p1_sha, p2_sha = '1' * 64, '2' * 64
+        shared_sig_sha, orphan_sig_sha = '3' * 64, '4' * 64
+        p1_name, p2_name = f'delta-{p1_sha}.zst', f'delta-{p2_sha}.zst'
+        shared_sig_name = f'sigblock-{shared_sig_sha}.bin'
+        orphan_sig_name = f'sigblock-{orphan_sig_sha}.bin'
+        shared_sig_desc = {
+            'name': shared_sig_name,
+            'sha256': shared_sig_sha,
+            'size': 16,
+            'url': f'https://github.com/owner/repo/releases/download/{TAG}/{shared_sig_name}',
+        }
+        app['deltas'] = [
+            {
+                'algorithm': 'ZSTD',
+                'window_log': 25,
+                'from_version_code': 2,
+                'from_norm_sha256': 'a' * 64,
+                'to_artifact': SHA,
+                'patch': {'name': p1_name, 'sha256': p1_sha, 'size': 12, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/{p1_name}'},
+                'signature_block': copy.deepcopy(shared_sig_desc),
+            },
+            {
+                'algorithm': 'ZSTD',
+                'window_log': 25,
+                'from_version_code': 1,
+                'from_norm_sha256': 'b' * 64,
+                'to_artifact': SHA,
+                'patch': {'name': p2_name, 'sha256': p2_sha, 'size': 14, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/{p2_name}'},
+                'signature_block': copy.deepcopy(shared_sig_desc),
+            },
+        ]
+        state = keeper(app)
+        state['assets'].extend([
+            asset(p1_name, p1_sha, 12, 10),
+            asset(p2_name, p2_sha, 14, 11),
+            asset(shared_sig_name, shared_sig_sha, 16, 12),
+            asset(orphan_sig_name, orphan_sig_sha, 16, 99),
+        ])
+        self.pub.release.return_value = state
+        self.pub._gh.side_effect = ['[]', '{}', '']
+        self.pub.cleanup_applications([app], [])
+        deleted = [
+            call.args[3].split('/')[-1]
+            for call in self.pub._gh.call_args_list
+            if call.args[:3] == ('api', '--method', 'DELETE')
+        ]
+        self.assertEqual(deleted, ['99'])
+
+        # When deltas are later dropped completely, both patches and the shared sigblock are deleted
+        app_no_deltas = copy.deepcopy(app)
+        app_no_deltas.pop('deltas')
+        state2 = keeper(app_no_deltas)
+        state2['assets'].extend([
+            asset(p1_name, p1_sha, 12, 10),
+            asset(p2_name, p2_sha, 14, 11),
+            asset(shared_sig_name, shared_sig_sha, 16, 12),
+        ])
+        self.pub._gh.reset_mock()
+        self.pub.release.return_value = state2
+        self.pub._gh.side_effect = ['[]', '{}', '', '', '']
+        self.pub.cleanup_applications([app_no_deltas], [])
+        deleted2 = {
+            call.args[3].split('/')[-1]
+            for call in self.pub._gh.call_args_list
+            if call.args[:3] == ('api', '--method', 'DELETE')
+        }
+        self.assertEqual(deleted2, {'10', '11', '12'})
+
+    def test_cleanup_rejects_conflicting_shared_sigblock_descriptors_before_mutation(self):
+        app = application()
+        p1_sha, p2_sha, sig_sha = '1' * 64, '2' * 64, '3' * 64
+        sig_name = f'sigblock-{sig_sha}.bin'
+        app['deltas'] = [
+            {
+                'algorithm': 'ZSTD',
+                'window_log': 25,
+                'from_version_code': 2,
+                'from_norm_sha256': 'a' * 64,
+                'to_artifact': SHA,
+                'patch': {'name': f'delta-{p1_sha}.zst', 'sha256': p1_sha, 'size': 12, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/delta-{p1_sha}.zst'},
+                'signature_block': {'name': sig_name, 'sha256': sig_sha, 'size': 16, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/{sig_name}'},
+            },
+            {
+                'algorithm': 'ZSTD',
+                'window_log': 25,
+                'from_version_code': 1,
+                'from_norm_sha256': 'b' * 64,
+                'to_artifact': SHA,
+                'patch': {'name': f'delta-{p2_sha}.zst', 'sha256': p2_sha, 'size': 14, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/delta-{p2_sha}.zst'},
+                'signature_block': {'name': sig_name, 'sha256': sig_sha, 'size': 32, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/{sig_name}'},
+            },
+        ]
+        self.pub.release.return_value = keeper(app)
+        with self.assertRaisesRegex(ValueError, 'Conflicting delta asset descriptor'):
             self.pub.cleanup_applications([app], [])
         self.pub._gh.assert_not_called()

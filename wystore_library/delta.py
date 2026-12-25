@@ -4,7 +4,7 @@ Mirrors Wy Store's Android `NormalizedApkInputStream` + `RuStoreDeltaPatcher`:
 - Strips the APK Signing Block v2/v3 immediately preceding the ZIP Central Directory
   and rewrites the EOCD 4-byte LE central directory offset to the shifted offset.
 - Compresses the normalized target APK using the normalized source APK as a raw
-  ZSTD prefix dictionary (`--patch-from` / `DICT_TYPE_RAWCONTENT`, `--long=30`).
+  ZSTD prefix dictionary (`--patch-from` / `DICT_TYPE_RAWCONTENT`, adaptive `--long=20..28`).
 - Publishes the target APK's signing block separately (`sigblock-<sha256>.bin`) so
   the client can reattach it and verify the exact final APK SHA-256.
 """
@@ -22,12 +22,32 @@ EOCD_CD_OFFSET_FIELD = 16
 MAX_EOCD_SEARCH_WINDOW = 65536 + EOCD_MIN_SIZE
 MIN_SIG_BLOCK_TOTAL_SIZE = 32
 
-DEFAULT_WINDOW_LOG = 30
-DEFAULT_COMPRESSION_LEVEL = 19
-DEFAULT_MAX_DELTA_RATIO = 0.75
-DEFAULT_MIN_TARGET_BYTES = 256 * 1024
-MAX_DELTAS_PER_APP = 32
+DEFAULT_MIN_WINDOW_LOG = 20
+DEFAULT_MAX_WINDOW_LOG = 28
+DEFAULT_WINDOW_LOG = DEFAULT_MAX_WINDOW_LOG
+DEFAULT_COMPRESSION_LEVEL = 15
+DEFAULT_MAX_DELTA_RATIO = 0.65
+DEFAULT_MIN_TARGET_BYTES = 2 * 1024 * 1024
+DEFAULT_MAX_SOURCE_BYTES = 256 * 1024 * 1024
+MAX_DELTAS_PER_APP = 12
+MAX_DELTA_BYTES_PER_APP = 256 * 1024 * 1024
 _CHUNK_SIZE = 256 * 1024
+
+
+def choose_window_log(
+    old_norm_size: int,
+    new_norm_size: int,
+    min_log: int = DEFAULT_MIN_WINDOW_LOG,
+    max_log: int = DEFAULT_MAX_WINDOW_LOG,
+) -> int:
+    """Choose the smallest ZSTD window_log k in [min_log, max_log] with (1 << k) >= old + new."""
+    if min_log > max_log:
+        raise ValueError('min_log must not exceed max_log')
+    total = max(0, int(old_norm_size)) + max(0, int(new_norm_size))
+    k = min_log
+    while k < max_log and (1 << k) < total:
+        k += 1
+    return k
 
 
 def _load_zstandard():
@@ -217,7 +237,7 @@ def generate_zstd_patch(
     patch_out_path: Path,
     *,
     level: int = DEFAULT_COMPRESSION_LEVEL,
-    window_log: int = DEFAULT_WINDOW_LOG,
+    window_log: int = DEFAULT_MAX_WINDOW_LOG,
 ) -> None:
     """Compress new_norm_path using old_norm_path as a raw ZSTD prefix dictionary."""
     old_norm_path = Path(old_norm_path)
@@ -274,14 +294,15 @@ def build_apk_delta(
     to_artifact_sha256: str,
     max_ratio: float = DEFAULT_MAX_DELTA_RATIO,
     min_target_bytes: int = DEFAULT_MIN_TARGET_BYTES,
+    max_source_bytes: int = DEFAULT_MAX_SOURCE_BYTES,
     level: int = DEFAULT_COMPRESSION_LEVEL,
-    window_log: int = DEFAULT_WINDOW_LOG,
+    window_log=None,
     compressor=None,
 ):
     """Build a static ZSTD delta + signing block pair if smaller than max_ratio of new_apk.
 
     Returns `(descriptor, {'patch': patch_path, 'signature_block': sig_path})` or None when
-    either APK cannot be normalized, sizes are identical/too small, or the delta does not save
+    either APK cannot be normalized, sizes are identical/out of bounds, or the delta does not save
     enough bytes to justify publishing.
     """
     old_apk = Path(old_apk)
@@ -289,8 +310,11 @@ def build_apk_delta(
     out_dir = Path(out_dir)
     if not old_apk.is_file() or not new_apk.is_file():
         return None
+    source_size = old_apk.stat().st_size
     target_size = new_apk.stat().st_size
     if target_size < min_target_bytes:
+        return None
+    if max_source_bytes is not None and (source_size > max_source_bytes or target_size > max_source_bytes):
         return None
 
     old_norm_tmp = out_dir / f'.norm-old-{to_artifact_sha256[:12]}.tmp'
@@ -306,9 +330,16 @@ def build_apk_delta(
         if old_info['final_sha256'] == new_info['final_sha256']:
             return None
 
+        if window_log is None:
+            effective_window_log = choose_window_log(old_info['norm_size'], new_info['norm_size'])
+        else:
+            if type(window_log) is not int or window_log < 10 or window_log > 31:
+                raise ValueError('Invalid window_log')
+            effective_window_log = window_log
+
         compress_fn = compressor or (
             lambda src_old, src_new, dst: generate_zstd_patch(
-                src_old, src_new, dst, level=level, window_log=window_log
+                src_old, src_new, dst, level=level, window_log=effective_window_log
             )
         )
         compress_fn(old_norm_tmp, new_norm_tmp, patch_tmp)
@@ -336,7 +367,7 @@ def build_apk_delta(
 
         descriptor = {
             'algorithm': 'ZSTD',
-            'window_log': window_log,
+            'window_log': effective_window_log,
             'from_version_code': from_version_code,
             'from_norm_sha256': old_info['norm_sha256'],
             'to_artifact': to_artifact_sha256,
