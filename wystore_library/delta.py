@@ -21,6 +21,10 @@ EOCD_MIN_SIZE = 22
 EOCD_CD_OFFSET_FIELD = 16
 MAX_EOCD_SEARCH_WINDOW = 65536 + EOCD_MIN_SIZE
 MIN_SIG_BLOCK_TOTAL_SIZE = 32
+ZSTD_FRAME_MAGIC = 0xFD2FB528
+ZSTD_SKIPPABLE_MAGIC_MASK = 0xFFFFFFF0
+ZSTD_SKIPPABLE_MAGIC_VALUE = 0x184D2A50
+MAX_ZSTD_SKIPPABLE_FRAMES = 8
 
 DEFAULT_MIN_WINDOW_LOG = 20
 DEFAULT_MAX_WINDOW_LOG = 28
@@ -103,9 +107,129 @@ def find_eocd(stream, file_length: int):
     return None
 
 
+def parse_zstd_frame_header(data: bytes):
+    """Parse an RFC 8878 Zstandard frame header from bytes, returning header metadata or None.
+
+    Mirrors Android's `ZstdFrameHeader.readWindowSize`:
+    - Skips up to `MAX_ZSTD_SKIPPABLE_FRAMES` skippable frames before the standard frame.
+    - Returns `{'single_segment': bool, 'window_size': int, 'frame_content_size': int | None,
+      'dict_id_flag': int}` where `window_size` is the exact decoder ring-buffer window size
+      required by RFC 8878 (`Frame_Content_Size` when `single_segment` is True, otherwise
+      decoded from `Window_Descriptor`).
+    """
+    view = memoryview(data)
+    length = len(view)
+    pos = 0
+    skipped = 0
+    while True:
+        if pos + 4 > length:
+            return None
+        magic = struct.unpack_from('<I', view, pos)[0]
+        pos += 4
+        if magic == ZSTD_FRAME_MAGIC:
+            break
+        if (magic & ZSTD_SKIPPABLE_MAGIC_MASK) == ZSTD_SKIPPABLE_MAGIC_VALUE and skipped < MAX_ZSTD_SKIPPABLE_FRAMES:
+            if pos + 4 > length:
+                return None
+            frame_size = struct.unpack_from('<I', view, pos)[0]
+            pos += 4 + frame_size
+            if pos > length:
+                return None
+            skipped += 1
+            continue
+        return None
+
+    if pos >= length:
+        return None
+    fhd = view[pos]
+    pos += 1
+    fcs_flag = (fhd >> 6) & 0x03
+    single_segment = bool((fhd >> 5) & 0x01)
+    dict_id_flag = fhd & 0x03
+
+    window_size = None
+    if not single_segment:
+        if pos >= length:
+            return None
+        window_desc = view[pos]
+        pos += 1
+        exponent = (window_desc >> 3) & 0x1F
+        mantissa = window_desc & 0x07
+        window_base = 1 << (10 + exponent)
+        window_size = window_base + (window_base >> 3) * mantissa
+
+    dict_id_len = (0, 1, 2, 4)[dict_id_flag]
+    pos += dict_id_len
+    if pos > length:
+        return None
+
+    if fcs_flag == 0:
+        fcs_len = 1 if single_segment else 0
+    elif fcs_flag == 1:
+        fcs_len = 2
+    elif fcs_flag == 2:
+        fcs_len = 4
+    else:
+        fcs_len = 8
+
+    if pos + fcs_len > length:
+        return None
+    frame_content_size = None
+    if fcs_len == 1:
+        frame_content_size = view[pos]
+    elif fcs_len == 2:
+        frame_content_size = struct.unpack_from('<H', view, pos)[0] + 256
+    elif fcs_len == 4:
+        frame_content_size = struct.unpack_from('<I', view, pos)[0]
+    elif fcs_len == 8:
+        frame_content_size = struct.unpack_from('<Q', view, pos)[0]
+
+    if single_segment:
+        window_size = frame_content_size
+
+    return {
+        'single_segment': single_segment,
+        'window_size': window_size,
+        'frame_content_size': frame_content_size,
+        'dict_id_flag': dict_id_flag,
+    }
+
+
+def read_zstd_frame_header(path: Path):
+    """Read and parse the first standard ZSTD frame header from a file without loading its payload."""
+    path = Path(path)
+    if not path.is_file():
+        return None
+    file_size = path.stat().st_size
+    with path.open('rb') as stream:
+        skipped = 0
+        while True:
+            magic_raw = stream.read(4)
+            if len(magic_raw) != 4:
+                return None
+            magic = struct.unpack('<I', magic_raw)[0]
+            if magic == ZSTD_FRAME_MAGIC:
+                # Maximum RFC 8878 standard frame header after magic is 14 bytes
+                # (1 FHD + 1 Window_Descriptor + 4 Dict_ID + 8 Frame_Content_Size).
+                rest = stream.read(14)
+                return parse_zstd_frame_header(magic_raw + rest)
+            if (magic & ZSTD_SKIPPABLE_MAGIC_MASK) == ZSTD_SKIPPABLE_MAGIC_VALUE and skipped < MAX_ZSTD_SKIPPABLE_FRAMES:
+                size_raw = stream.read(4)
+                if len(size_raw) != 4:
+                    return None
+                frame_size = struct.unpack('<I', size_raw)[0]
+                next_pos = stream.tell() + frame_size
+                if next_pos > file_size:
+                    return None
+                stream.seek(next_pos)
+                skipped += 1
+                continue
+            return None
+
+
 def find_signing_block(stream, cd_offset: int):
     """Locate the APK Signing Block preceding cd_offset, returning (start_offset, total_size) or None."""
-    if cd_offset < 24:
+    if cd_offset < MIN_SIG_BLOCK_TOTAL_SIZE:
         return None
     magic_offset = cd_offset - 16
     stream.seek(magic_offset)
@@ -274,21 +398,25 @@ def generate_zstd_patch(
         }
         if hasattr(subprocess, 'CREATE_NO_WINDOW'):
             run_kwargs['creationflags'] = subprocess.CREATE_NO_WINDOW
-        result = subprocess.run(
-            [
-                cli,
-                f'--patch-from={old_norm_path}',
-                f'--long={window_log}',
-                f'-{level}',
-                '-T0',
-                '--force',
-                '--quiet',
-                '-o',
-                str(patch_out_path),
-                str(new_norm_path),
-            ],
-            **run_kwargs,
-        )
+        cmd = [
+            cli,
+            f'--patch-from={old_norm_path}',
+            f'--long={window_log}',
+        ]
+        # `zstd --patch-from` defaults its dictionary memory limit to 128 MiB (2^27);
+        # raise `--memory` to match `1 << window_log` for 128-256 MiB reference APKs.
+        if window_log > 27:
+            cmd.append(f'--memory={1 << (window_log - 20)}MB')
+        cmd.extend([
+            f'-{level}',
+            '-T0',
+            '--force',
+            '--quiet',
+            '-o',
+            str(patch_out_path),
+            str(new_norm_path),
+        ])
+        result = subprocess.run(cmd, **run_kwargs)
         if result.returncode != 0 or not patch_out_path.is_file():
             raise RuntimeError(f'zstd delta compression failed: {result.stderr.strip()}')
         return
@@ -381,6 +509,22 @@ def build_apk_delta(
         sig_size = len(sig_bytes)
         if patch_size <= 0 or sig_size <= 0:
             return None
+
+        header = read_zstd_frame_header(patch_tmp)
+        if header is None:
+            raise ValueError('Generated delta patch is not a valid ZSTD frame')
+        if header['frame_content_size'] != new_info['norm_size']:
+            raise ValueError(
+                f"Generated ZSTD delta Frame_Content_Size ({header['frame_content_size']}) "
+                f"does not match normalized APK size ({new_info['norm_size']})"
+            )
+        max_window_bytes = 1 << effective_window_log
+        if header['window_size'] is None or header['window_size'] > max_window_bytes:
+            raise ValueError(
+                f"Generated ZSTD delta window_size ({header['window_size']}) "
+                f"exceeds published window_log={effective_window_log} ({max_window_bytes} bytes)"
+            )
+
         if patch_size + sig_size >= int(target_size * max_ratio):
             return None
 

@@ -286,7 +286,7 @@ class VariantSyncTests(unittest.TestCase):
     @patch('wystore_library.variant_sync.collect_compatibility', return_value={'min_sdk': 26})
     @patch('wystore_library.variant_sync.verify_manifest')
     def test_version_upgrade_builds_publishes_and_indexes_static_delta(self, verify, compatibility):
-        from test_delta import make_synthetic_apk
+        from test_delta import make_synthetic_apk, make_zstd_frame_stub
         from wystore_library import delta
 
         v2_apk = self.root / 'v2.apk'
@@ -335,7 +335,9 @@ class VariantSyncTests(unittest.TestCase):
                 from_version_code=from_version_code,
                 to_artifact_sha256=to_artifact_sha256,
                 min_target_bytes=1024,
-                compressor=lambda _old, _new, dst: Path(dst).write_bytes(b'tiny-zstd-frame'),
+                compressor=lambda _old, new_norm, dst: Path(dst).write_bytes(
+                    make_zstd_frame_stub(Path(new_norm).stat().st_size, payload=b'tiny-zstd-frame')
+                ),
             )
 
         self.assertTrue(
@@ -354,7 +356,7 @@ class VariantSyncTests(unittest.TestCase):
     @patch('wystore_library.variant_sync.collect_compatibility', return_value={'min_sdk': 26})
     @patch('wystore_library.variant_sync.verify_manifest')
     def test_staggered_profile_upgrade_preserves_live_delta_and_drops_missing_assets(self, verify, compatibility):
-        from test_delta import make_synthetic_apk
+        from test_delta import make_synthetic_apk, make_zstd_frame_stub
         from wystore_library import delta
 
         arm64_v2 = make_synthetic_apk(self.root / 'arm64_v2.apk', b'A' * 8192, sig_payload=b'sig-a2')
@@ -407,7 +409,9 @@ class VariantSyncTests(unittest.TestCase):
                 from_version_code=from_version_code,
                 to_artifact_sha256=to_artifact_sha256,
                 min_target_bytes=1024,
-                compressor=lambda _old, _new, dst: Path(dst).write_bytes(b'patch-' + to_artifact_sha256[:8].encode()),
+                compressor=lambda _old, new_norm, dst: Path(dst).write_bytes(
+                    make_zstd_frame_stub(Path(new_norm).stat().st_size, payload=b'patch-' + to_artifact_sha256[:8].encode())
+                ),
             )
 
         # Run 1: publish v2 for all profiles
