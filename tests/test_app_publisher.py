@@ -216,3 +216,49 @@ class AppPublisherTests(unittest.TestCase):
         self.pub._gh.side_effect = ['[]']
         self.pub.cleanup_applications([app], ['px_9a'])
         self.assertEqual(len(self.pub._gh.call_args_list), 1)
+
+    def test_cleanup_retains_referenced_delta_assets_and_removes_obsolete_deltas(self):
+        app = application()
+        patch_sha = '1' * 64
+        sig_sha = '2' * 64
+        old_patch_sha = '9' * 64
+        patch_name = f'delta-{patch_sha}.zst'
+        sig_name = f'sigblock-{sig_sha}.bin'
+        app['deltas'] = [{
+            'algorithm': 'ZSTD',
+            'window_log': 30,
+            'from_version_code': 1,
+            'from_norm_sha256': '3' * 64,
+            'to_artifact': SHA,
+            'patch': {'name': patch_name, 'sha256': patch_sha, 'size': 12, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/{patch_name}'},
+            'signature_block': {'name': sig_name, 'sha256': sig_sha, 'size': 8, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/{sig_name}'},
+        }]
+        state = keeper(app)
+        state['assets'].extend([
+            asset(patch_name, patch_sha, 12, 10),
+            asset(sig_name, sig_sha, 8, 11),
+            asset(f'delta-{old_patch_sha}.zst', old_patch_sha, 15, 99),
+        ])
+        self.pub.release.return_value = state
+        self.pub._gh.side_effect = ['[]', '{}', '']
+        self.pub.cleanup_applications([app], [])
+        calls = [call.args for call in self.pub._gh.call_args_list]
+        self.assertIn(('api', '--method', 'DELETE', 'repos/owner/repo/releases/assets/99'), calls)
+        self.assertNotIn(('api', '--method', 'DELETE', 'repos/owner/repo/releases/assets/10'), calls)
+        self.assertNotIn(('api', '--method', 'DELETE', 'repos/owner/repo/releases/assets/11'), calls)
+
+    def test_cleanup_rejects_delta_for_unknown_artifact_or_wrong_extension(self):
+        app = application()
+        app['deltas'] = [{
+            'algorithm': 'ZSTD',
+            'window_log': 30,
+            'from_version_code': 1,
+            'from_norm_sha256': '3' * 64,
+            'to_artifact': 'f' * 64,
+            'patch': {'name': 'delta-' + '1' * 64 + '.zst', 'sha256': '1' * 64, 'size': 12, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/delta-' + '1' * 64 + '.zst'},
+            'signature_block': {'name': 'sigblock-' + '2' * 64 + '.bin', 'sha256': '2' * 64, 'size': 8, 'url': f'https://github.com/owner/repo/releases/download/{TAG}/sigblock-' + '2' * 64 + '.bin'},
+        }]
+        self.pub.release.return_value = keeper(app)
+        with self.assertRaises(ValueError):
+            self.pub.cleanup_applications([app], [])
+        self.pub._gh.assert_not_called()

@@ -7,6 +7,7 @@ import tempfile
 from pathlib import Path
 
 from .compatibility import ProfileIncompatible, collect_compatibility
+from .delta import MAX_DELTAS_PER_APP, build_apk_delta, zstd_available
 from .profiles import profile_fingerprint
 from .sync import REPOSITORY, read_config
 from .verification import verify_manifest
@@ -39,7 +40,7 @@ def _projection(app, repository):
     return result
 
 
-def run(config, repository, output, client, publisher, profiles, check_only=False, packages=None):
+def run(config, repository, output, client, publisher, profiles, check_only=False, packages=None, *, delta_builder=None):
     if not isinstance(repository, str) or not REPOSITORY.fullmatch(repository):
         raise ValueError('Invalid repository')
     pairs = read_config(config)
@@ -83,11 +84,14 @@ def run(config, repository, output, client, publisher, profiles, check_only=Fals
         for package in selected:
             old = applications.get(package)
             old_variants = {v['id']: copy.deepcopy(v) for v in old.get('variants', [])} if old else {}
+            old_artifacts = {a['sha256']: copy.deepcopy(a) for a in old.get('artifacts', [])} if old else {}
             variants = dict(old_variants)
             unavailable = {u['id']: copy.deepcopy(u) for u in old.get('unavailable', [])} if old else {}
             artifacts = {a['sha256']: copy.deepcopy(a) for a in old.get('artifacts', [])} if old else {}
             legacy = entries.get((package, 'px_9a')) if not old else None
             new_paths = {}
+            delta_paths = {}
+            upgrade_pairs = {}
             dirty = False
             app_folder_prefix = f'{package}-'
             try:
@@ -167,6 +171,16 @@ def run(config, repository, output, client, publisher, profiles, check_only=Fals
                     variant = {'id': profile_id, 'profile_fingerprint': fingerprints[profile_id], 'version_code': version, 'version_name': version_name or '', 'certificate_sha256': verified['certificate_sha256'], 'compatibility': compatibility, 'files': files}
                     if 'certificate_scope' in verified:
                         variant['certificate_scope'] = verified['certificate_scope']
+                    if previous and version > previous['version_code']:
+                        prev_by_slot = {(f['role'], f['split']): f['artifact'] for f in previous.get('files', [])}
+                        for f in files:
+                            prev_sha = prev_by_slot.get((f['role'], f['split']))
+                            new_sha = f['artifact']
+                            if prev_sha and prev_sha != new_sha and prev_sha in old_artifacts and new_sha in new_paths:
+                                pair_key = (prev_sha, new_sha)
+                                existing_pair = upgrade_pairs.get(pair_key)
+                                if existing_pair is None or previous['version_code'] > existing_pair[0]:
+                                    upgrade_pairs[pair_key] = (previous['version_code'], old_artifacts[prev_sha], new_sha)
                     variants[profile_id] = variant
                     unavailable.pop(profile_id, None)
                 if check_only:
@@ -182,6 +196,63 @@ def run(config, repository, output, client, publisher, profiles, check_only=Fals
                 app = {'package': package, 'name': configured[package].get('name') or package, 'default_variant': 'px_9a', 'variants': [variants[k] for k in sorted(variants)], 'artifacts': [artifacts[k] for k in sorted(used)], 'unavailable': [unavailable[k] for k in sorted(unavailable)]}
                 tag = package + '-library'
                 url = lambda name: f'https://github.com/{repository}/releases/download/{tag}/{name}'
+                built_deltas = []
+                delta_descriptors = {}
+                active_pairs = [
+                    (from_vc, old_desc, new_sha)
+                    for (_, new_sha), (from_vc, old_desc, _) in upgrade_pairs.items()
+                    if new_sha in used and new_sha in new_paths
+                ]
+                active_pairs.sort(key=lambda item: (-artifacts[item[2]]['size'], item[2], -item[0]))
+                active_pairs = active_pairs[:MAX_DELTAS_PER_APP]
+                download_fn = getattr(publisher, 'download_asset', None)
+                can_build_deltas = bool(active_pairs) and callable(download_fn) and (
+                    delta_builder is not None or zstd_available()
+                )
+                if can_build_deltas:
+                    builder_fn = delta_builder or build_apk_delta
+                    pairs_by_old = {}
+                    for from_vc, old_desc, new_sha in active_pairs:
+                        pairs_by_old.setdefault(old_desc['sha256'], []).append((from_vc, old_desc, new_sha))
+                    seen_delta_keys = set()
+                    for old_sha, group in pairs_by_old.items():
+                        old_desc = group[0][1]
+                        old_apk_path = root / f'.old-{old_sha}.apk'
+                        try:
+                            download_fn(old_desc['url'], old_apk_path, expected_sha256=old_sha)
+                            for from_vc, _, new_sha in group:
+                                try:
+                                    built = builder_fn(
+                                        old_apk_path,
+                                        new_paths[new_sha],
+                                        root,
+                                        url,
+                                        from_version_code=from_vc,
+                                        to_artifact_sha256=new_sha,
+                                    )
+                                except Exception as delta_error:
+                                    print(f'{package}: skipping delta {old_sha[:12]}->{new_sha[:12]}: {delta_error}', flush=True)
+                                    continue
+                                if built is None:
+                                    continue
+                                delta_desc, paths_map = built
+                                dedup_key = (delta_desc['from_norm_sha256'], delta_desc['to_artifact'])
+                                if dedup_key in seen_delta_keys:
+                                    continue
+                                seen_delta_keys.add(dedup_key)
+                                built_deltas.append(delta_desc)
+                                for kind in ('patch', 'signature_block'):
+                                    desc = delta_desc[kind]
+                                    delta_descriptors[desc['name']] = desc
+                                    delta_paths[desc['name']] = paths_map[kind]
+                        except Exception as fetch_error:
+                            print(f'{package}: skipping deltas from {old_sha[:12]}: {fetch_error}', flush=True)
+                        finally:
+                            if old_apk_path.exists():
+                                old_apk_path.unlink()
+                    if built_deltas:
+                        built_deltas.sort(key=lambda d: (d['to_artifact'], -d['from_version_code'], d['from_norm_sha256']))
+                        app['deltas'] = built_deltas
                 default = variants['px_9a']
                 compat = {'package': package, 'version_code': default['version_code'], 'version_name': default['version_name'], 'profile': 'px_9a', 'certificate_sha256': default['certificate_sha256'], 'files': [{'name': artifacts[f['artifact']]['name'], 'sha256': f['artifact'], 'size': artifacts[f['artifact']]['size'], 'role': f['role'], 'split': f['split']} for f in default['files']]}
                 if 'certificate_scope' in default:
@@ -189,14 +260,16 @@ def run(config, repository, output, client, publisher, profiles, check_only=Fals
                 manifest_desc, manifest_path = _descriptor(_json_bytes(compat), 'manifest', root, url)
                 catalog_desc, catalog_path = _descriptor(_json_bytes(app), 'catalog', root, url)
                 app['publication'] = {'tag': tag, 'release_url': f'https://github.com/{repository}/releases/tag/{tag}', 'catalog': catalog_desc, 'compat_manifest': manifest_desc}
-                expected = {a['name']: {'sha256': a['sha256'], 'size': a['size']} for a in app['artifacts'] + [catalog_desc, manifest_desc]}
-                paths = [new_paths[k] for k in used if k in new_paths] + [catalog_path, manifest_path]
-                print(f'{package}: publishing {len(variants)} variants and {len(used)} unique APKs', flush=True)
+                all_expected_descs = app['artifacts'] + [catalog_desc, manifest_desc] + list(delta_descriptors.values())
+                expected = {a['name']: {'sha256': a['sha256'], 'size': a['size']} for a in all_expected_descs}
+                paths = [new_paths[k] for k in used if k in new_paths] + [catalog_path, manifest_path] + list(delta_paths.values())
+                print(f'{package}: publishing {len(variants)} variants, {len(used)} unique APKs, {len(built_deltas)} deltas', flush=True)
                 actual = publisher.publish_application(package, paths, expected, title=app['name'], notes='Choose one compatible variant from the library index.')
-                if actual != {a['name']: a['url'] for a in app['artifacts'] + [catalog_desc, manifest_desc]}:
+                if actual != {a['name']: a['url'] for a in all_expected_descs}:
                     raise RuntimeError('Published asset URLs differ from the expected stable URLs')
-                for path in [*new_paths.values(), catalog_path, manifest_path]:
-                    path.unlink()
+                for path in [*new_paths.values(), *delta_paths.values(), catalog_path, manifest_path]:
+                    if path.exists():
+                        path.unlink()
                 applications[package] = app
                 for key in [key for key in entries if key[0] == package]:
                     del entries[key]
@@ -215,7 +288,7 @@ def run(config, repository, output, client, publisher, profiles, check_only=Fals
             except (RuntimeError, ValueError) as error:
                 if 'changed during synchronization' in str(error):
                     raise
-                for path in new_paths.values():
+                for path in [*new_paths.values(), *delta_paths.values()]:
                     if path.exists():
                         path.unlink()
                 for child in root.iterdir():

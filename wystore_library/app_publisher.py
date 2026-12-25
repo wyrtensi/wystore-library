@@ -2,22 +2,30 @@
 import hashlib
 import json
 import re
+import urllib.request
 from pathlib import Path
 from urllib.parse import quote
 
 from .github import Publisher
 
 _PACKAGE = re.compile(r'[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+')
-_ASSET = re.compile(r'(?:(?:catalog|manifest)-)?([0-9a-f]{64})\.(?:apk|json)')
+_HEX64 = r'([0-9a-f]{64})'
+_ASSET_PATTERNS = (
+    re.compile(_HEX64 + r'\.apk'),
+    re.compile(r'(?:catalog|manifest)-' + _HEX64 + r'\.json'),
+    re.compile(r'delta-' + _HEX64 + r'\.zst'),
+    re.compile(r'sigblock-' + _HEX64 + r'\.bin'),
+)
 
 
 def _asset_hash(name):
     if not isinstance(name, str):
         raise ValueError('Invalid asset name')
-    match = _ASSET.fullmatch(name)
-    if not match or (name.endswith('.apk') and len(name) != 68) or (name.endswith('.json') and not name.startswith(('catalog-', 'manifest-'))):
-        raise ValueError('Unrecognized managed asset')
-    return match.group(1)
+    for pattern in _ASSET_PATTERNS:
+        match = pattern.fullmatch(name)
+        if match:
+            return match.group(1)
+    raise ValueError('Unrecognized managed asset')
 
 
 class AppPublisher(Publisher):
@@ -120,6 +128,32 @@ class AppPublisher(Publisher):
             actual = self._assets(release, tag, expected)
         return {name: actual[name]['browser_download_url'] for name in expected}
 
+    def download_asset(self, url: str, destination: Path, *, expected_sha256: str) -> Path:
+        prefix = f'https://github.com/{self.repository}/releases/download/'
+        if not isinstance(url, str) or not url.startswith(prefix):
+            raise ValueError('Refusing to download asset outside repository releases')
+        if not isinstance(expected_sha256, str) or not re.fullmatch(r'[0-9a-f]{64}', expected_sha256):
+            raise ValueError('Invalid expected asset SHA-256')
+        destination = Path(destination)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        digest = hashlib.sha256()
+        try:
+            request = urllib.request.Request(url, headers={'User-Agent': 'wystore-library-sync'})
+            with urllib.request.urlopen(request, timeout=120) as response, destination.open('wb') as out:
+                while True:
+                    chunk = response.read(256 * 1024)
+                    if not chunk:
+                        break
+                    digest.update(chunk)
+                    out.write(chunk)
+            if digest.hexdigest() != expected_sha256:
+                raise RuntimeError('Downloaded previous release asset SHA-256 mismatch')
+            return destination
+        except Exception:
+            if destination.exists():
+                destination.unlink()
+            raise
+
     def cleanup_applications(self, applications: list[dict], legacy_profiles: list[str], *, configured_packages=None) -> None:
         if not isinstance(applications, list) or not isinstance(legacy_profiles, list) or any(not isinstance(p, str) or not re.fullmatch(r'[A-Za-z0-9_]+', p) for p in legacy_profiles):
             raise ValueError('Invalid cleanup request')
@@ -152,7 +186,30 @@ class AppPublisher(Publisher):
                 expected[name] = desc
             if not publication['catalog']['name'].startswith('catalog-') or not publication['compat_manifest']['name'].startswith('manifest-') or any(not a['name'].endswith('.apk') for a in artifacts):
                 raise ValueError('Invalid asset type')
-            body = self._presentation(app, {item['sha256'] for item in artifacts})
+            artifact_hashes = {item['sha256'] for item in artifacts}
+            deltas = app.get('deltas')
+            if deltas is not None:
+                if not isinstance(deltas, list):
+                    raise ValueError('Invalid deltas')
+                for delta in deltas:
+                    if not isinstance(delta, dict) or delta.get('to_artifact') not in artifact_hashes:
+                        raise ValueError('Invalid delta target artifact')
+                    patch_desc = delta.get('patch')
+                    sig_desc = delta.get('signature_block')
+                    if (not isinstance(patch_desc, dict) or not isinstance(sig_desc, dict)
+                            or not isinstance(patch_desc.get('name'), str) or not patch_desc['name'].startswith('delta-') or not patch_desc['name'].endswith('.zst')
+                            or not isinstance(sig_desc.get('name'), str) or not sig_desc['name'].startswith('sigblock-') or not sig_desc['name'].endswith('.bin')):
+                        raise ValueError('Invalid delta asset descriptor')
+                    for desc in (patch_desc, sig_desc):
+                        name = desc['name']
+                        _asset_hash(name)
+                        if desc.get('url') != self._url(tag, name):
+                            raise ValueError('Invalid delta asset URL')
+                        existing = expected.get(name)
+                        if existing is not None and existing != desc:
+                            raise ValueError('Conflicting delta asset descriptor')
+                        expected[name] = desc
+            body = self._presentation(app, artifact_hashes)
             release = self.release(tag)
             self._identity(release, tag, draft=False)
             if release.get('html_url') != publication['release_url']:

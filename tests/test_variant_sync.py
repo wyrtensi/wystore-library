@@ -282,3 +282,71 @@ class VariantSyncTests(unittest.TestCase):
         unavailable = self.committed['applications'][0]['unavailable']
         self.assertEqual(len(unavailable), 1)
         self.assertEqual((unavailable[0]['id'], unavailable[0]['reason'], unavailable[0]['maximum_sdk']), ('android17_arm64_en', 'max_sdk', 36))
+
+    @patch('wystore_library.variant_sync.collect_compatibility', return_value={'min_sdk': 26})
+    @patch('wystore_library.variant_sync.verify_manifest')
+    def test_version_upgrade_builds_publishes_and_indexes_static_delta(self, verify, compatibility):
+        from test_delta import make_synthetic_apk
+        from wystore_library import delta
+
+        v2_apk = self.root / 'v2.apk'
+        v3_apk = self.root / 'v3.apk'
+        v2_bytes = make_synthetic_apk(v2_apk, b'A' * 8192, sig_payload=b'sig-v2')
+        v3_bytes = make_synthetic_apk(v3_apk, b'A' * 7000 + b'B' * 1192, sig_payload=b'sig-v3')
+        v2_sha = hashlib.sha256(v2_bytes).hexdigest()
+        v3_sha = hashlib.sha256(v3_bytes).hexdigest()
+
+        # First sync publishes version 2
+        self.client.pull.side_effect = lambda pkg, prof, ver, folder: (
+            (folder / 'base.apk').write_bytes(v2_bytes if ver == 2 else v3_bytes),
+            {'device': self.client.info(pkg, prof)['device']},
+        )[1]
+        verify.side_effect = lambda manifest, folder, pkg, ver, certs, **kw: {
+            'package': pkg,
+            'version_code': ver,
+            'certificate_sha256': ['c' * 64],
+            'files': [{
+                'name': 'base.apk',
+                'size': len(v2_bytes if ver == 2 else v3_bytes),
+                'sha256': v2_sha if ver == 2 else v3_sha,
+                'role': 'base',
+                'split': '',
+            }],
+        }
+        run(self.config, 'owner/repo', self.root / 'out', self.client, self.publisher, self.profiles)
+        self.assertNotIn('deltas', self.committed['applications'][0])
+
+        # Second sync upgrades to version 3 and builds delta from v2 -> v3
+        self.publisher.read_index.return_value = copy.deepcopy(self.committed)
+        self.committed.clear()
+        self.publisher.publish_application.reset_mock()
+        self.client.info.side_effect = lambda pkg, prof: {
+            'app': {'package': pkg, 'version_code': 3, 'version_name': '3', 'free': True},
+            'device': {k: self.profiles[prof][k] for k in ('sdk', 'abis', 'density', 'locale')},
+        }
+        self.publisher.download_asset.side_effect = lambda url, dst, expected_sha256: (
+            Path(dst).write_bytes(v2_bytes),
+            Path(dst),
+        )[1]
+
+        def fake_delta_builder(old_apk, new_apk, out_dir, url_for, *, from_version_code, to_artifact_sha256):
+            return delta.build_apk_delta(
+                old_apk, new_apk, out_dir, url_for,
+                from_version_code=from_version_code,
+                to_artifact_sha256=to_artifact_sha256,
+                min_target_bytes=1024,
+                compressor=lambda _old, _new, dst: Path(dst).write_bytes(b'tiny-zstd-frame'),
+            )
+
+        self.assertTrue(
+            run(self.config, 'owner/repo', self.root / 'out', self.client, self.publisher, self.profiles, delta_builder=fake_delta_builder)
+        )
+        app = self.committed['applications'][0]
+        self.assertIn('deltas', app)
+        self.assertEqual(len(app['deltas']), 1)
+        d = app['deltas'][0]
+        self.assertEqual(d['from_version_code'], 2)
+        self.assertEqual(d['to_artifact'], v3_sha)
+        expected_assets = self.publisher.publish_application.call_args.args[2]
+        self.assertIn(d['patch']['name'], expected_assets)
+        self.assertIn(d['signature_block']['name'], expected_assets)
