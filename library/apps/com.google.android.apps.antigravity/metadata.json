@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "package": "com.google.android.apps.antigravity",
+  "market": "us",
+  "locales": {
+    "ru_RU": {
+      "title": "Google Antigravity",
+      "developer": "Google LLC",
+      "description": "Google Antigravity is your mission control for managing agents on your Android phone and Googlebook.<br><br>The mobile app is temporarily unavailable in the EEA, UK, and CH. During this time, only the Googlebook app is supported in these regions. We are working to expand availability and appreciate your patience.<br><br>ON YOUR ANDROID PHONE<br>Manage your agents from anywhere. Build locally or remotely, watch live progress, and guide your agents in real time.<br><br>EVERY TASK, IN SIGHT<br>• Track your agents' active, waiting, and pinned work across all your projects in one unified dashboard.<br>• Filter by status so you can quickly find what needs your input and keep your agents moving.<br><br>WATCH LIVE PROGRESS & GUIDE AGENTS<br>• Follow step-by-step updates as your agents work through every task.<br>• Send mid-task follow-ups or guide direction in real time without waiting for a turn to finish.<br>• Review your agents' work and approve or deny key actions on the go so you're in control.<br><br>WORK FROM ANYWHERE<br>• Use remote control to pair with Antigravity on your Googlebook, or with the Antigravity desktop app or CLI on macOS, Windows, or Linux. Steer your local workspaces over an encrypted connection.<br>• Use remote agents with no laptop required. Kick off tasks in isolated, Google-managed environments and keep building even with your laptop closed.<br>• Tasks keep moving while your device is locked, with push notifications the moment an agent finishes or needs your approval.<br>• Use the plugin marketplace to have agents work across apps like Gmail, Google Docs, Sheets, Slides, and more.<br><br>BUILT FOR DEVELOPERS<br>• Inspect clean, syntax-highlighted line-by-line code diffs, file edits, and test results on your device.<br>• Approve or deny terminal commands on the go across both desktop and remote sessions.<br>• Connect your GitHub repositories to remote agents to kick off coding tasks and keep builds moving across your existing projects.<br><br>ON YOUR GOOGLEBOOK<br>Create, debug, and deploy apps right on your Googlebook. Agents write, edit, and debug your code, and manage your projects and files on the device. Pair it with your phone to check on your agents and approve their work when you step away.<br><br>Notes for the phone app<br>• Sign in with a personal Google Account (@gmail.com) or an eligible Google Workspace account.<br>• Remote agents are available to all users. Remote control works with the Antigravity desktop app (2.11.0+), CLI (1.1.18+), or a recent version of the Antigravity for Googlebook app (2026.11.30.1034257917+).<br><br>Learn more at antigravity.google/docs.",
+      "shortDescription": "Создавайте проекты с помощью агентов где угодно: начинайте, направляйте и утверждайте их работу на ходу.",
+      "versionName": null,
+      "updatedDate": "2026-12-21",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity",
+      "changelog": "Google Antigravity is now on your Android phone.<br><br>• Keep local work moving with remote control using Antigravity on your Googlebook, the desktop app, or the CLI<br>• Kick off remote agent tasks with your laptop closed<br>• Follow step-by-step live progress and guide agents in real time<br>• Review your agents' work and approve or deny key actions on the go with push notifications<br>• Inspect line-by-line code diffs, review agent artifacts, and connect GitHub repositories",
+      "icon": "images/66be312e4de48d388d3c28350ae2c7d8a04e6e6960dfbb850b994081dbee7bf5.png",
+      "screenshots": [
+        "images/320292dbfc4c3b0a18aecff6b61206e13e2f1375bc3bb700efd7f80238f83f8b.png",
+        "images/9da1c0c77e2fc64cf6cc51dfb240d663aa084d1a48d05fe162d6f9a7d4af8366.png",
+        "images/7f4f344f3e9c015a8129c1c72ee8ef0b0511ba28ff9beeceab6069fce46049b3.png",
+        "images/0d38c9afdef57a0cdb619f594cc9939030812d6c1c356bdf5cd68a8c55f631ca.png",
+        "images/fa7e509a9701ef2e0e6ba1b4d22dbb1b2587a02c2a92e3a742bf4a708f123b7d.png",
+        "images/673bff4de02837946f4f69671b40556bbc97f7456c72b65a891aae2f22d4d241.png",
+        "images/3aec1d8bd56d669b0c5a0bcbe583b54c9e64d42e6cc480c0906527335836be93.png",
+        "images/f0b2abaa85b3a97c3c981a2fd822e9366d198194d0947c95085fbfa1fdaf2bc7.png"
+      ]
+    },
+    "en_US": {
+      "title": "Google Antigravity",
+      "developer": "Google LLC",
+      "description": "Google Antigravity is your mission control for managing agents on your Android phone and Googlebook.<br><br>The mobile app is temporarily unavailable in the EEA, UK, and CH. During this time, only the Googlebook app is supported in these regions. We are working to expand availability and appreciate your patience.<br><br>ON YOUR ANDROID PHONE<br>Manage your agents from anywhere. Build locally or remotely, watch live progress, and guide your agents in real time.<br><br>EVERY TASK, IN SIGHT<br>• Track your agents' active, waiting, and pinned work across all your projects in one unified dashboard.<br>• Filter by status so you can quickly find what needs your input and keep your agents moving.<br><br>WATCH LIVE PROGRESS & GUIDE AGENTS<br>• Follow step-by-step updates as your agents work through every task.<br>• Send mid-task follow-ups or guide direction in real time without waiting for a turn to finish.<br>• Review your agents' work and approve or deny key actions on the go so you're in control.<br><br>WORK FROM ANYWHERE<br>• Use remote control to pair with Antigravity on your Googlebook, or with the Antigravity desktop app or CLI on macOS, Windows, or Linux. Steer your local workspaces over an encrypted connection.<br>• Use remote agents with no laptop required. Kick off tasks in isolated, Google-managed environments and keep building even with your laptop closed.<br>• Tasks keep moving while your device is locked, with push notifications the moment an agent finishes or needs your approval.<br>• Use the plugin marketplace to have agents work across apps like Gmail, Google Docs, Sheets, Slides, and more.<br><br>BUILT FOR DEVELOPERS<br>• Inspect clean, syntax-highlighted line-by-line code diffs, file edits, and test results on your device.<br>• Approve or deny terminal commands on the go across both desktop and remote sessions.<br>• Connect your GitHub repositories to remote agents to kick off coding tasks and keep builds moving across your existing projects.<br><br>ON YOUR GOOGLEBOOK<br>Create, debug, and deploy apps right on your Googlebook. Agents write, edit, and debug your code, and manage your projects and files on the device. Pair it with your phone to check on your agents and approve their work when you step away.<br><br>Notes for the phone app<br>• Sign in with a personal Google Account (@gmail.com) or an eligible Google Workspace account.<br>• Remote agents are available to all users. Remote control works with the Antigravity desktop app (2.11.0+), CLI (1.1.18+), or a recent version of the Antigravity for Googlebook app (2026.11.30.1034257917+).<br><br>Learn more at antigravity.google/docs.",
+      "shortDescription": "Build with agents anywhere: start, guide, and approve their work on the go.",
+      "versionName": null,
+      "updatedDate": "2026-12-21",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity",
+      "changelog": "Google Antigravity is now on your Android phone.<br><br>• Keep local work moving with remote control using Antigravity on your Googlebook, the desktop app, or the CLI<br>• Kick off remote agent tasks with your laptop closed<br>• Follow step-by-step live progress and guide agents in real time<br>• Review your agents' work and approve or deny key actions on the go with push notifications<br>• Inspect line-by-line code diffs, review agent artifacts, and connect GitHub repositories",
+      "icon": "images/66be312e4de48d388d3c28350ae2c7d8a04e6e6960dfbb850b994081dbee7bf5.png",
+      "screenshots": [
+        "images/320292dbfc4c3b0a18aecff6b61206e13e2f1375bc3bb700efd7f80238f83f8b.png",
+        "images/9da1c0c77e2fc64cf6cc51dfb240d663aa084d1a48d05fe162d6f9a7d4af8366.png",
+        "images/7f4f344f3e9c015a8129c1c72ee8ef0b0511ba28ff9beeceab6069fce46049b3.png",
+        "images/0d38c9afdef57a0cdb619f594cc9939030812d6c1c356bdf5cd68a8c55f631ca.png",
+        "images/fa7e509a9701ef2e0e6ba1b4d22dbb1b2587a02c2a92e3a742bf4a708f123b7d.png",
+        "images/673bff4de02837946f4f69671b40556bbc97f7456c72b65a891aae2f22d4d241.png",
+        "images/3aec1d8bd56d669b0c5a0bcbe583b54c9e64d42e6cc480c0906527335836be93.png",
+        "images/f0b2abaa85b3a97c3c981a2fd822e9366d198194d0947c95085fbfa1fdaf2bc7.png"
+      ]
+    }
+  },
+  "changelogHistory": {
+    "ru_RU": [
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-21",
+        "text": "Google Antigravity is now on your Android phone.<br><br>• Keep local work moving with remote control using Antigravity on your Googlebook, the desktop app, or the CLI<br>• Kick off remote agent tasks with your laptop closed<br>• Follow step-by-step live progress and guide agents in real time<br>• Review your agents' work and approve or deny key actions on the go with push notifications<br>• Inspect line-by-line code diffs, review agent artifacts, and connect GitHub repositories"
+      }
+    ],
+    "en_US": [
+      {
+        "versionName": null,
+        "updatedDate": "2026-12-21",
+        "text": "Google Antigravity is now on your Android phone.<br><br>• Keep local work moving with remote control using Antigravity on your Googlebook, the desktop app, or the CLI<br>• Kick off remote agent tasks with your laptop closed<br>• Follow step-by-step live progress and guide agents in real time<br>• Review your agents' work and approve or deny key actions on the go with push notifications<br>• Inspect line-by-line code diffs, review agent artifacts, and connect GitHub repositories"
+      }
+    ]
+  },
+  "imageSources": {
+    "https://play-lh.googleusercontent.com/pcsb/AEecphart0E9CjjK7fEos-9o2kTxGZL-NN1e1ptiQ4sEei1LLYSoLN_x8RLDcGCvd5-hgcN2z52lIGdYZTn6R55h5DG108UPUlgJ": "66be312e4de48d388d3c28350ae2c7d8a04e6e6960dfbb850b994081dbee7bf5.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaUC84kTKnLNagQMY84Fz7Ah4q24pKceFrk6_WBEJcseOZBe6EieA0K2GEWZfR4CdfE-SAicvIn_rKivBCMAdUYSplWXaQ": "320292dbfc4c3b0a18aecff6b61206e13e2f1375bc3bb700efd7f80238f83f8b.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbOifZ2-yy3yr8yOmOXFMwCRAnLYdzcPBf98uejY1ztVQiXkMqmr6u1_CDOZo-k5UeVtfaQmZ3H3MbgY6YciEKQy6uKskc": "9da1c0c77e2fc64cf6cc51dfb240d663aa084d1a48d05fe162d6f9a7d4af8366.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphY3n9YWCaN-LSj8oT216zv5pf76BZ52MqP7nOrPfLHKjqWAO03Ta5oMxVpQD8C-nfJQAG76KhheIJofEm699k6kUCi7kj4": "7f4f344f3e9c015a8129c1c72ee8ef0b0511ba28ff9beeceab6069fce46049b3.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaOv7qYbiueVjObugLnQCv4ARJUPOtrCxjpD7kYRW5hmBvDYL7bVirnGkDM-95at8wWwHU2bUm0Ev8rWNuvy6-2b495gg": "0d38c9afdef57a0cdb619f594cc9939030812d6c1c356bdf5cd68a8c55f631ca.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYITMBk5jXkLwjHoUw2UFqle-sRE50EfbyEs5EQMYFyWc2wSBSj4LHRPU_A9RGs7i-kSxm5nfnD5B69wgxctTHMt3ujvQ": "fa7e509a9701ef2e0e6ba1b4d22dbb1b2587a02c2a92e3a742bf4a708f123b7d.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphan8kggzQRjYpj1N2thWoe45_QQWOdKbk_p8SS8rOZQSGvHDBoOvR6EOlckH9_6rLPEriKqpNrjhEujmhH8RCMsxGz0XE9T": "673bff4de02837946f4f69671b40556bbc97f7456c72b65a891aae2f22d4d241.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYsYNVi46_OoqdN674qbhP42nYM6m6waxuc2Xnn9CP-DHOe3-PJXrMRoRLjeDqp6CSaepW4Chy9Pf0QNMv2ytCjFqjd9g": "3aec1d8bd56d669b0c5a0bcbe583b54c9e64d42e6cc480c0906527335836be93.png",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZUyPuRkmf286k6XJEI8tV7Gcdo4u2gHdbKuET9dH2WAIQ3OlyNxIaeFhglgTbJ9GggIgTuywR4WJJZJL1YYVE0C-ot7q0": "f0b2abaa85b3a97c3c981a2fd822e9366d198194d0947c95085fbfa1fdaf2bc7.png"
+  }
+}

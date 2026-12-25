@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "package": "com.google.android.apps.labs.whisk",
+  "market": "us",
+  "locales": {
+    "ru_RU": {
+      "title": "Google Flow",
+      "developer": "Google Labs",
+      "description": "Google Flow<br><br>Step into your AI creative studio with Google Flow app, built with and for creatives. Create and refine images and videos using Google's most advanced generative models, now right from your phone.<br><br>FROM CAPTURE TO CREATION<br>Use direct camera roll and live camera uploads to ground your image and video generations in your own personal experiences.<br><br>YOUR CREATIVE STUDIO, SYNCED<br>Take your work anywhere. Access your projects and assets through a unified library that stays in sync with your desktop experience.<br><br>GET NOTIFICATIONS IN REAL-TIME<br>Don't wait around for your work to render. Run multiple image and video generations in the background, and get a notification when your media is ready.<br><br>DOWNLOAD AND SHARE YOUR CREATIONS<br>Once your vision is realized, download your creations to your device for easy sharing.",
+      "shortDescription": "Ваша креативная студия с использованием искусственного интеллекта",
+      "versionName": "1.649.1",
+      "updatedDate": "2026-12-14",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk",
+      "changelog": "Initial listing for the Flow app.",
+      "icon": "images/fa7f341030991e982c24b4947fc395dfe948c2cface10f00bab9b4dc7c788bb2.png",
+      "screenshots": [
+        "images/e369fc92b19c6585bc0478c931be3037dadd318f2c2c659563d4e80149522a15.jpg",
+        "images/55bd560b45959e22885cb45749c0f61bf5237dcb50b50b1f9785fd2f1bbfc3c2.jpg",
+        "images/bda46c08a7de6b8beaab65541647a479edcbd64f8766da94f381604da1b4f26f.jpg",
+        "images/e0be24666a26a4f40959730abc39dec87aac75a47281b7fb914edb0efa8e3bef.jpg",
+        "images/7d921f043334af6334ed443e8738e47992cdd7de5e42b7a3b9f8364824bc0a22.jpg"
+      ]
+    },
+    "en_US": {
+      "title": "Google Flow",
+      "developer": "Google Labs",
+      "description": "Google Flow<br><br>Step into your AI creative studio with Google Flow app, built with and for creatives. Create and refine images and videos using Google's most advanced generative models, now right from your phone.<br><br>FROM CAPTURE TO CREATION<br>Use direct camera roll and live camera uploads to ground your image and video generations in your own personal experiences.<br><br>YOUR CREATIVE STUDIO, SYNCED<br>Take your work anywhere. Access your projects and assets through a unified library that stays in sync with your desktop experience.<br><br>GET NOTIFICATIONS IN REAL-TIME<br>Don't wait around for your work to render. Run multiple image and video generations in the background, and get a notification when your media is ready.<br><br>DOWNLOAD AND SHARE YOUR CREATIONS<br>Once your vision is realized, download your creations to your device for easy sharing.",
+      "shortDescription": "Your AI creative studio",
+      "versionName": "1.649.1",
+      "updatedDate": "2026-12-14",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk",
+      "changelog": "Initial listing for the Flow app.",
+      "icon": "images/fa7f341030991e982c24b4947fc395dfe948c2cface10f00bab9b4dc7c788bb2.png",
+      "screenshots": [
+        "images/e369fc92b19c6585bc0478c931be3037dadd318f2c2c659563d4e80149522a15.jpg",
+        "images/55bd560b45959e22885cb45749c0f61bf5237dcb50b50b1f9785fd2f1bbfc3c2.jpg",
+        "images/bda46c08a7de6b8beaab65541647a479edcbd64f8766da94f381604da1b4f26f.jpg",
+        "images/e0be24666a26a4f40959730abc39dec87aac75a47281b7fb914edb0efa8e3bef.jpg",
+        "images/7d921f043334af6334ed443e8738e47992cdd7de5e42b7a3b9f8364824bc0a22.jpg"
+      ]
+    }
+  },
+  "changelogHistory": {
+    "ru_RU": [
+      {
+        "versionName": "1.649.1",
+        "updatedDate": "2026-12-14",
+        "text": "Initial listing for the Flow app."
+      }
+    ],
+    "en_US": [
+      {
+        "versionName": "1.649.1",
+        "updatedDate": "2026-12-14",
+        "text": "Initial listing for the Flow app."
+      }
+    ]
+  },
+  "imageSources": {
+    "https://play-lh.googleusercontent.com/c5Afy-teAHSiZTZUfNk66rSUcuFIz7ZubFDMKR7eiXymy5GpL4Loc42Vxac_BHHpPb4N1wNjFlvW1iuOKcIh12o": "fa7f341030991e982c24b4947fc395dfe948c2cface10f00bab9b4dc7c788bb2.png",
+    "https://play-lh.googleusercontent.com/bZwUAw5Xyl-1zRFVIORSPejBQ0zHUZlBHwjKid1ts2P5rGK2E7SohZoOedJz6cN7keRM_gs6k8lTif-QJZt7dw": "e369fc92b19c6585bc0478c931be3037dadd318f2c2c659563d4e80149522a15.jpg",
+    "https://play-lh.googleusercontent.com/UhNFr_zqkErBVJRhzHJvOTeDGwPnGuRv39a4sUhN02n8nw31KVJgr1zIaTt0Tm9hNhbt2XGSuUeEeJsuJbA_tg": "55bd560b45959e22885cb45749c0f61bf5237dcb50b50b1f9785fd2f1bbfc3c2.jpg",
+    "https://play-lh.googleusercontent.com/6hKI_mqHEC82UpLBMM24W9-QPhTA3Tskh4h9cLysRRtuzEJ3FjrjfDGfEUz-06rGE-GpN5KmmytBALGoOeLT": "bda46c08a7de6b8beaab65541647a479edcbd64f8766da94f381604da1b4f26f.jpg",
+    "https://play-lh.googleusercontent.com/CvZNUHgp-Y2gb8OKMhhS9FVa66vqGRa3ouFp3zY57g_lpV5kv-sIvGAH-bS1m3l9pMqfjT_Lj5nYOB3SP0FlULQ": "e0be24666a26a4f40959730abc39dec87aac75a47281b7fb914edb0efa8e3bef.jpg",
+    "https://play-lh.googleusercontent.com/Wwetn4ps6fR6JpObsDJPr4QtVZvIfZ46DKyLzPWOmiPbFx5sKqHmVoaFFfoJLI-_UNKg3eyLvIiggJhaSFmFsA": "7d921f043334af6334ed443e8738e47992cdd7de5e42b7a3b9f8364824bc0a22.jpg"
+  }
+}

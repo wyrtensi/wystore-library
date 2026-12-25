@@ -1387,6 +1387,48 @@
       "categories": [
         "ai"
       ]
+    },
+    {
+      "package": "com.google.android.apps.antigravity",
+      "metadataPath": "apps/com.google.android.apps.antigravity/metadata.json",
+      "title": "Google Antigravity",
+      "developer": "Google LLC",
+      "icon": "apps/com.google.android.apps.antigravity/images/66be312e4de48d388d3c28350ae2c7d8a04e6e6960dfbb850b994081dbee7bf5.png",
+      "foreign_category": true,
+      "locales": {
+        "ru_RU": {
+          "title": "Google Antigravity",
+          "shortDescription": "Создавайте проекты с помощью агентов где угодно: начинайте, направляйте и утверждайте их работу на ходу."
+        },
+        "en_US": {
+          "title": "Google Antigravity",
+          "shortDescription": "Build with agents anywhere: start, guide, and approve their work on the go."
+        }
+      },
+      "categories": [
+        "ai"
+      ]
+    },
+    {
+      "package": "com.google.android.apps.labs.whisk",
+      "metadataPath": "apps/com.google.android.apps.labs.whisk/metadata.json",
+      "title": "Google Flow",
+      "developer": "Google Labs",
+      "icon": "apps/com.google.android.apps.labs.whisk/images/fa7f341030991e982c24b4947fc395dfe948c2cface10f00bab9b4dc7c788bb2.png",
+      "foreign_category": true,
+      "locales": {
+        "ru_RU": {
+          "title": "Google Flow",
+          "shortDescription": "Ваша креативная студия с использованием искусственного интеллекта"
+        },
+        "en_US": {
+          "title": "Google Flow",
+          "shortDescription": "Your AI creative studio"
+        }
+      },
+      "categories": [
+        "creativity"
+      ]
     }
   ]
 }
