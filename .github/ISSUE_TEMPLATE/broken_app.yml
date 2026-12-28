@@ -1,0 +1,45 @@
+name: Broken or outdated app
+description: Report a missing device variant, broken install, stale version, or metadata issue / Сообщить о проблеме с приложением в каталоге
+title: "[Broken App]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report problems specific to an app package, device variant, or metadata in **Wy Store Library**.
+        For bugs in the Wy Store Android app itself, open an issue in [wyrtensi/wystore](https://github.com/wyrtensi/wystore/issues).
+  - type: input
+    id: package_id
+    attributes:
+      label: Package ID / ID пакета
+      placeholder: com.example.app
+    validations:
+      required: true
+  - type: dropdown
+    id: problem_type
+    attributes:
+      label: Problem type / Тип проблемы
+      options:
+        - Missing compatible variant for my device
+        - APK installation or signature error
+        - Outdated version compared to Google Play
+        - Broken or missing icon, screenshots, or description
+        - ZSTD delta patch failure
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: device_info
+    attributes:
+      label: Device, Android version, and ABI / Устройство, Android и ABI
+      description: For example, Android 14, arm64-v8a, Wy Store 0.8.2.
+      placeholder: Android 14, arm64-v8a, Wy Store 0.8.2
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Details / Подробности
+      description: Describe what happened, the expected version or behavior, and any error message shown in Wy Store.
+    validations:
+      required: true

@@ -1,0 +1,81 @@
+name: App request (Google Play / Wy Store Library)
+description: Request a free Google Play app to be added to Wy Store Library / Запросить добавление приложения из Google Play
+title: "[App Request]: "
+labels: ["app-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to request a **free** Android app from Google Play for **Wy Store Library** (apps unavailable in Russian Google Play and RuStore).
+        You can also submit requests without a GitHub account at [wystore.ru/feedback/?tab=app](https://wystore.ru/feedback/?tab=app).
+
+        Для запроса открытых приложений из GitHub Releases или F-Droid используйте [wyrtensi/wystore](https://github.com/wyrtensi/wystore/issues).
+  - type: input
+    id: app_name
+    attributes:
+      label: App name / Название приложения
+      placeholder: Example App
+    validations:
+      required: true
+  - type: input
+    id: package_id
+    attributes:
+      label: Android package ID / ID пакета
+      description: Exact package ID from the Google Play URL (`id=...`).
+      placeholder: com.example.app
+    validations:
+      required: true
+  - type: input
+    id: play_url
+    attributes:
+      label: Google Play URL / Ссылка на Google Play
+      placeholder: https://play.google.com/store/apps/details?id=com.example.app
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested collection / Категория
+      options:
+        - AI assistants
+        - Auto & vehicles
+        - Books
+        - Browsers
+        - Creativity
+        - Dating
+        - Entertainment
+        - Finance
+        - Food & drink
+        - Health & fitness
+        - Maps
+        - Messaging
+        - Music
+        - Music education
+        - News
+        - Productivity
+        - Security
+        - Shopping
+        - Smart home
+        - Social
+        - Tools
+        - Video
+        - Work
+        - Other
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Why this app is useful / Зачем нужно это приложение
+      description: Mention if it is unavailable in Russian Google Play / RuStore, or any regional/device notes.
+    validations:
+      required: false
+  - type: checkboxes
+    id: eligibility
+    attributes:
+      label: Eligibility checks / Проверка условий
+      options:
+        - label: The app is free on Google Play (not a paid app, mod, or cracked build).
+          required: true
+        - label: I checked that this package is not already listed in README.md / apps.json.
+          required: true

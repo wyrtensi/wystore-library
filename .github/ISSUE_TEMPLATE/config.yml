@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Request an app without a GitHub account (wystore.ru)
+    url: https://wystore.ru/feedback/?tab=app
+    about: Submit a Google Play app request directly from the Wy Store website (no login required).
+  - name: Wy Store Android client issues & GitHub/F-Droid requests
+    url: https://github.com/wyrtensi/wystore/issues
+    about: Report Wy Store app bugs, request features, or suggest curated GitHub/F-Droid repositories.
+  - name: Report a security vulnerability privately
+    url: https://github.com/wyrtensi/wystore-library/security/advisories/new
+    about: Disclose APK integrity, signing verification, or workflow security issues privately.

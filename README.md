@@ -1,23 +1,24 @@
 <div align="center">
 
-<img src="assets/library-banner.png" alt="Wy Store Library: Google Play to GitHub Actions to the library index and Wy Store, with device-specific APK sets" width="760">
+<img src="assets/library-banner.png" alt="Wy Store Library: bespoke Wy Store Library wordmark and delivery flow from Google Play via GitHub Actions to the Library and Wy Store" width="760">
 
-**An application library for [Wy Store](https://github.com/wyrtensi/wystore).**
+**Российские приложения — и даже больше · Russian apps — and even more**
 
-App descriptions, screenshots and release notes from Google Play.<br>
-A companion catalog with verified original app packages.
+Открытый каталог 68+ зарубежных Android-приложений для **[Wy Store](https://github.com/wyrtensi/wystore)** — то, чего нет в российском Google Play и RuStore.<br>
+Оригинальные подписи издателей, ежедневные проверки обновлений, без входа в Google, с поддержкой ZSTD дельта-обновлений в Wy Store.
 
-**Available in [Wy Store 0.6.0 and newer](https://github.com/wyrtensi/wystore/releases/latest).**
-Install selected apps unavailable in the Russian Google Play catalog without
-signing in to Google. The library is a built-in Wy Store source alongside
-RuStore and GitHub; app service availability remains subject to publisher rules.
+An open companion catalog of 68+ international Android apps for **[Wy Store](https://github.com/wyrtensi/wystore)** unavailable in Russian Google Play and RuStore.<br>
+Original publisher signatures, daily verified updates, no Google sign-in, and ZSTD delta patches in Wy Store.
+
+**Built into [Wy Store 0.6.0 and newer](https://github.com/wyrtensi/wystore/releases/latest)** alongside **RuStore, GitHub Releases, and F-Droid**.<br>
+App descriptions, screenshots, and release notes are archived from Google Play; app service availability remains subject to publisher rules.
 
 [![Checks](https://github.com/wyrtensi/wystore-library/actions/workflows/verify.yml/badge.svg)](https://github.com/wyrtensi/wystore-library/actions/workflows/verify.yml)
 [![APKs](https://github.com/wyrtensi/wystore-library/actions/workflows/sync.yml/badge.svg)](https://github.com/wyrtensi/wystore-library/actions/workflows/sync.yml)
 [![Metadata](https://github.com/wyrtensi/wystore-library/actions/workflows/metadata.yml/badge.svg)](https://github.com/wyrtensi/wystore-library/actions/workflows/metadata.yml)
 [![License](https://img.shields.io/badge/orchestration-MIT-A85A38?style=flat-square)](LICENSE)
 
-[**Wy Store**](https://github.com/wyrtensi/wystore) · [**Download Wy Store**](https://github.com/wyrtensi/wystore/releases/latest/download/wystore.apk) · [**Catalog**](library/catalog.json) · [**APK releases**](https://github.com/wyrtensi/wystore-library/releases)
+[**Wy Store**](https://github.com/wyrtensi/wystore) · [**Download Wy Store**](https://github.com/wyrtensi/wystore/releases/latest/download/wystore.apk) · [**Web catalog**](https://wystore.ru/catalog/) · [**FAQ**](https://wystore.ru/faq/) · [**Request an app**](https://wystore.ru/feedback/?tab=app) · [**APK releases**](https://github.com/wyrtensi/wystore-library/releases)
 
 </div>
 
@@ -173,10 +174,11 @@ flowchart TB
     Releases -->|"Complete APK downloads"| WyStore
     RuStore["RuStore"] --> WyStore
     GitHub["App publishers on GitHub"] --> WyStore
+    FDroid["F-Droid / IzzyOnDroid"] --> WyStore
     classDef source fill:#242b34,stroke:#66788f,color:#f0f3f7
     classDef ready fill:#23352e,stroke:#688e7a,color:#eef6f1
     classDef store fill:#433026,stroke:#d88e6c,color:#fff0e7
-    class Play,RuStore,GitHub,Publisher source
+    class Play,RuStore,GitHub,FDroid,Publisher source
     class Metadata,Catalog,Verify,Releases,Index ready
     class WyStore store
 ```
@@ -245,15 +247,21 @@ do not need to parse release pages or titles. See the [feed contract](docs/clien
 | Verified files for each published version | [GitHub Releases](https://github.com/wyrtensi/wystore-library/releases) |
 | Configured apps and device profiles | [`apps.json`](apps.json) |
 
-Built as a companion source for Wy Store. Visit the main application: **[wyrtensi/wystore](https://github.com/wyrtensi/wystore)** · [project website](https://wystore.ru).
+Built as a companion source for Wy Store alongside RuStore, GitHub Releases, and F-Droid. Visit **[wyrtensi/wystore](https://github.com/wyrtensi/wystore)** · [wystore.ru](https://wystore.ru) · [Web catalog](https://wystore.ru/catalog/) · [FAQ](https://wystore.ru/faq/) · [Request an app](https://wystore.ru/feedback/?tab=app).
+
+## Rights holders / Для правообладателей
+
+Wy Store Library distributes unmodified, publisher-signed free APKs and retains no rights over third-party apps, icons, or descriptions. If you are a copyright or trademark holder and want an application removed or updated, please use the bot-protected contact address (revealed on click) on [wystore.ru/en/faq/#rightsholders](https://wystore.ru/en/faq/#rightsholders) or [wystore.ru/faq/#rightsholders](https://wystore.ru/faq/#rightsholders), or open a [GitHub Issue](https://github.com/wyrtensi/wystore-library/issues).
+
+Если вы являетесь правообладателем и хотите запросить удаление или корректировку публикации приложения, откройте страницу [wystore.ru/faq/#rightsholders](https://wystore.ru/faq/#rightsholders) (адрес для связи раскрывается по нажатию для защиты от спам-ботов) или создайте [GitHub Issue](https://github.com/wyrtensi/wystore-library/issues).
 
 <details>
 <summary><strong>Development and maintenance</strong></summary>
 
 Setup, authentication, publication formats and schedule limitations are documented in the [operations guide](docs/operations.md).
 
-The [banner source](assets/library-banner.html) keeps the delivery flow editable.
-Its bundled Manrope font is covered by the [SIL Open Font License](assets/fonts/OFL.txt).
+Brand banners (`assets/library-banner.html`, `assets/library-banner.png`, and the `1280x640` GitHub social preview `assets/library-og.png`) are generated deterministically by [`tools/render_banner.py`](tools/render_banner.py) using the bespoke geometric `Wy Store Library` wordmark.
+The bundled Manrope font is covered by the [SIL Open Font License](assets/fonts/OFL.txt).
 
 Library clients receive app data only. Source credentials stay in GitHub Secrets and are excluded from public metadata and manifests.
 
