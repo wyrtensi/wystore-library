@@ -1,6 +1,10 @@
 name: Refresh README catalog
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'apps.json'
   workflow_run:
     workflows: [Sync Google Play APKs, Refresh Play metadata]
     types: [completed]
@@ -15,6 +19,7 @@ concurrency:
 jobs:
   refresh:
     if: >-
+      github.event_name == 'push' && github.ref == 'refs/heads/main' ||
       github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' ||
       github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.head_branch == 'main' &&

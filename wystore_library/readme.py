@@ -9,6 +9,9 @@ from .github import Publisher
 
 START = '<!-- APP_CATALOG:START -->'
 END = '<!-- APP_CATALOG:END -->'
+COUNT_START = '<!-- APP_COUNT:START -->'
+COUNT_END = '<!-- APP_COUNT:END -->'
+COUNT_BLOCK = re.compile(re.escape(COUNT_START) + r'.*?' + re.escape(COUNT_END), re.DOTALL)
 PACKAGE = re.compile(r'[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+')
 PROFILE = re.compile(r'[A-Za-z0-9_]+')
 REPOSITORY = re.compile(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+')
@@ -30,6 +33,19 @@ def local_path(value, package, kind):
     if not re.fullmatch(pattern, value) or '..' in value:
         raise ValueError('Invalid catalog path')
     return 'library/' + value
+
+
+def _replace_app_counts(text_body, count):
+    starts = text_body.count(COUNT_START)
+    ends = text_body.count(COUNT_END)
+    if starts != ends:
+        raise ValueError('Invalid README app count markers')
+    if starts == 0:
+        return text_body
+    updated, replaced = COUNT_BLOCK.subn(f'{COUNT_START}{count}{COUNT_END}', text_body)
+    if replaced != starts:
+        raise ValueError('Invalid README app count markers')
+    return updated
 
 
 def render_readme(template, config, index, catalog, repository):
@@ -120,7 +136,8 @@ def render_readme(template, config, index, catalog, repository):
             variants_cell = 'Pending'
         rows.append(f'| {label} | {text(category)} | {"<br>".join(versions)} | {variants_cell} | [Google Play](https://play.google.com/store/apps/details?id={package}) |')
     body = f'\n\n**{len(apps)} applications · {published} verified device variants · daily checks**\n\n' + '\n'.join(rows) + '\n\n'
-    return template[:template.index(START) + len(START)] + body + template[template.index(END):]
+    rendered = template[:template.index(START) + len(START)] + body + template[template.index(END):]
+    return _replace_app_counts(rendered, len(apps))
 
 
 def update_readme(publisher, config, index, catalog):

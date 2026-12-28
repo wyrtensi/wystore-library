@@ -4,10 +4,10 @@
 
 **Российские приложения — и даже больше · Russian apps — and even more**
 
-Открытый каталог 68+ зарубежных Android-приложений для **[Wy Store](https://github.com/wyrtensi/wystore)** — то, чего нет в российском Google Play и RuStore.<br>
+Открытый каталог <!-- APP_COUNT:START -->68<!-- APP_COUNT:END -->+ зарубежных Android-приложений для **[Wy Store](https://github.com/wyrtensi/wystore)** — то, чего нет в российском Google Play и RuStore.<br>
 Оригинальные подписи издателей, ежедневные проверки обновлений, без входа в Google, с поддержкой ZSTD дельта-обновлений в Wy Store (скачиваются только изменения, а не всё приложение целиком).
 
-An open companion catalog of 68+ international Android apps for **[Wy Store](https://github.com/wyrtensi/wystore)** unavailable in Russian Google Play and RuStore.<br>
+An open companion catalog of <!-- APP_COUNT:START -->68<!-- APP_COUNT:END -->+ international Android apps for **[Wy Store](https://github.com/wyrtensi/wystore)** unavailable in Russian Google Play and RuStore.<br>
 Original publisher signatures, daily verified updates, no Google sign-in, and ZSTD delta updates in Wy Store (downloads only the changes instead of re-downloading the entire app).
 
 **Built into [Wy Store 0.6.0 and newer](https://github.com/wyrtensi/wystore/releases/latest)** alongside **RuStore, GitHub Releases, and F-Droid**.<br>

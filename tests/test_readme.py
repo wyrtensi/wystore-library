@@ -113,3 +113,20 @@ class ReadmeTests(unittest.TestCase):
         result = render_readme(self.template, self.config, self.index, self.catalog, 'owner/repo')
         self.assertIn('1 verified device variants', result)
         self.assertIn('Default profile', result)
+
+    def test_updates_app_count_markers_and_rejects_unbalanced_markers(self):
+        self.config['apps'].append({'package': 'org.example.two', 'name': 'Two', 'category': 'Tools', 'profiles': ['px_9a']})
+        template = (
+            'Каталог <!-- APP_COUNT:START -->99<!-- APP_COUNT:END -->+ приложений\n'
+            'Catalog of <!-- APP_COUNT:START -->99<!-- APP_COUNT:END -->+ apps\n'
+            + self.template
+        )
+        result = render_readme(template, self.config, self.index, self.catalog, 'owner/repo')
+        self.assertIn('Каталог <!-- APP_COUNT:START -->2<!-- APP_COUNT:END -->+ приложений', result)
+        self.assertIn('Catalog of <!-- APP_COUNT:START -->2<!-- APP_COUNT:END -->+ apps', result)
+        for bad in (
+            '<!-- APP_COUNT:START -->99\n' + self.template,
+            '<!-- APP_COUNT:END --><!-- APP_COUNT:START -->\n' + self.template,
+        ):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                render_readme(bad, self.config, self.index, self.catalog, 'owner/repo')
