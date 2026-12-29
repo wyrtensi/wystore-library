@@ -12,7 +12,7 @@
       "updatedDate": "2026-12-01",
       "playUrl": "https://play.google.com/store/apps/details?id=com.funcamerastudio.videomaker",
       "changelog": "Что нового:<br>1. Улучшена функция субтитров: теперь удобнее создавать субтитры с переводом.<br>2. Улучшен предпросмотр музыки: добавлена поддержка истории и прослушивания офлайн, офлайн-прослушивания скачанной музыки<br>3. Улучшен процесс редактирования видео: более плавная работа с таймлайном и полноэкранным предпросмотром.<br>4. Улучшено управление студией и взаимодействие с функциями.",
-      "icon": "images/1be59de58dabfd51fbc74d1454a005f39e31f1d2a47a03df0c9b2ab3e6425331.jpg",
+      "icon": "images/9d5e39c943f087304de497c1a8d521f9953bee9dead844a99ba570f26c6238ba.png",
       "screenshots": [
         "images/37b7347d84358bedf6f23eebfdb62d02eab91663563a5c51847b4f8ff2823074.png",
         "images/b5ebcce35209581a5f2ad9ac15fe291f3c1220b549cd9207edf7ed31d11e947c.png",
@@ -33,7 +33,7 @@
       "updatedDate": "2026-12-01",
       "playUrl": "https://play.google.com/store/apps/details?id=com.funcamerastudio.videomaker",
       "changelog": "What's New:<br>1. Improved subtitles, making it easier to generate translated subtitles.<br>2. Enhanced music preview with listening history and offline listening for downloaded music.<br>3. Upgraded video editing for smoother timeline controls and full-screen previews.<br>4. Improved studio management and feature experience.",
-      "icon": "images/1be59de58dabfd51fbc74d1454a005f39e31f1d2a47a03df0c9b2ab3e6425331.jpg",
+      "icon": "images/9d5e39c943f087304de497c1a8d521f9953bee9dead844a99ba570f26c6238ba.png",
       "screenshots": [
         "images/9d22a0b2772811a877e21a6e30e232ec894f1fe94c66526293d4e02db7b5f221.jpg",
         "images/c52a27d657e6e6d76b352c637b8f48b8e144092b9be701649e8862d71c12097b.jpg",
@@ -103,7 +103,7 @@
     ]
   },
   "imageSources": {
-    "https://play-lh.googleusercontent.com/hOjMo6wpFL7vxWqwdK-vzGqPO3U5mLNUqM2RnQITlqcjE6tCT6F3ZNNB7SG7Na9LtH7hol2BqyKFPoKm49Nr": "1be59de58dabfd51fbc74d1454a005f39e31f1d2a47a03df0c9b2ab3e6425331.jpg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZE5zU0t-9M5NPyhKTuWFB4onkNu-rJLz_YZKjZtkqucRfKxjnhhnx4Ju96mfkZF6z7j4srOD1YutQ9lBuOyIU0zkHEjscZ": "9d5e39c943f087304de497c1a8d521f9953bee9dead844a99ba570f26c6238ba.png",
     "https://play-lh.googleusercontent.com/Ipwl1OrWSQeYe02OUHmQcV48sZp6xapQjcekeCJvF1aQfBGixCITD2N5Fj9e8IsQjlZX3uOQwKqzdDjm04mMiQ": "37b7347d84358bedf6f23eebfdb62d02eab91663563a5c51847b4f8ff2823074.png",
     "https://play-lh.googleusercontent.com/iM54mSQeYn37XOTloPESmNzbDIua8LjVZwEO9wUT2EGy4Th1LnjVH9qbhwcg0O5IsLuMgZCihGhiuMkfL2avpjU": "b5ebcce35209581a5f2ad9ac15fe291f3c1220b549cd9207edf7ed31d11e947c.png",
     "https://play-lh.googleusercontent.com/3iAtUiK83YK4k_RhJfc_kIn7t4uDs-HGq_avZQAmzPAEXUJiqT243nKM5SktNrcRlVKPHLLmk78h0xl6OvbY": "d1f2ddb1856c84d057c49261063995b1b8422e7320204cb9c4bd18377f485980.png",
