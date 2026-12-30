@@ -97308,51 +97308,129 @@
     {
       "artifacts": [
         {
-          "name": "0e94226ed30fe12f30869fdbe29002abfd17dc1b3f4d5b0c4503b1afc795a5a7.apk",
-          "sha256": "0e94226ed30fe12f30869fdbe29002abfd17dc1b3f4d5b0c4503b1afc795a5a7",
-          "size": 3619112,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/0e94226ed30fe12f30869fdbe29002abfd17dc1b3f4d5b0c4503b1afc795a5a7.apk"
-        },
-        {
-          "name": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7.apk",
-          "sha256": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
-          "size": 5589812,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7.apk"
-        },
-        {
-          "name": "237412a3294f1b09c3ead923142226d0aa4e1d96b7f84d10e66f20214520eca7.apk",
-          "sha256": "237412a3294f1b09c3ead923142226d0aa4e1d96b7f84d10e66f20214520eca7",
-          "size": 12593227,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/237412a3294f1b09c3ead923142226d0aa4e1d96b7f84d10e66f20214520eca7.apk"
-        },
-        {
-          "name": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e.apk",
-          "sha256": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
-          "size": 360470713,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e.apk"
-        },
-        {
-          "name": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da.apk",
-          "sha256": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+          "name": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182.apk",
+          "sha256": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
           "size": 12273805,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182.apk"
+        },
+        {
+          "name": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453.apk",
+          "sha256": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
+          "size": 5589812,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453.apk"
+        },
+        {
+          "name": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357.apk",
+          "sha256": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
+          "size": 360511614,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357.apk"
+        },
+        {
+          "name": "c63473d2682b1f74e171dc9846459367c16ee3fd9f1535331ae16919c2e15d02.apk",
+          "sha256": "c63473d2682b1f74e171dc9846459367c16ee3fd9f1535331ae16919c2e15d02",
+          "size": 3619112,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/c63473d2682b1f74e171dc9846459367c16ee3fd9f1535331ae16919c2e15d02.apk"
+        },
+        {
+          "name": "fd7215b20b8cf92e2da881f607f1847cf9f212c3176a50a6eec2f4ce280302c4.apk",
+          "sha256": "fd7215b20b8cf92e2da881f607f1847cf9f212c3176a50a6eec2f4ce280302c4",
+          "size": 12593227,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/fd7215b20b8cf92e2da881f607f1847cf9f212c3176a50a6eec2f4ce280302c4.apk"
         }
       ],
       "default_variant": "px_9a",
+      "deltas": [
+        {
+          "algorithm": "ZSTD",
+          "from_norm_sha256": "ab9125bc4af59a25c9afea9e981d023ec251d681db0d654179b6f81e2aa7ab46",
+          "from_version_code": 26490119,
+          "patch": {
+            "name": "delta-e3c9da622d21fa13caa485eeab37267998b6dc892bfb8c817bf1c5c994c3eb1a.zst",
+            "sha256": "e3c9da622d21fa13caa485eeab37267998b6dc892bfb8c817bf1c5c994c3eb1a",
+            "size": 4011,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/delta-e3c9da622d21fa13caa485eeab37267998b6dc892bfb8c817bf1c5c994c3eb1a.zst"
+          },
+          "signature_block": {
+            "name": "sigblock-3cc04b4ba9e7d12925183ee2856b0c6a4009fcd01b758930caa908f733474b1e.bin",
+            "sha256": "3cc04b4ba9e7d12925183ee2856b0c6a4009fcd01b758930caa908f733474b1e",
+            "size": 8192,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/sigblock-3cc04b4ba9e7d12925183ee2856b0c6a4009fcd01b758930caa908f733474b1e.bin"
+          },
+          "to_artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
+          "window_log": 25
+        },
+        {
+          "algorithm": "ZSTD",
+          "from_norm_sha256": "5e1d7f1e9b4e0d3fd4ac5ee58411fbba07be78079b126b4dbae2a9e2098d337e",
+          "from_version_code": 26490119,
+          "patch": {
+            "name": "delta-289610a8de7a6f593a7935f8687bdd8fe857f54e530e909dd8bb0aadb209486b.zst",
+            "sha256": "289610a8de7a6f593a7935f8687bdd8fe857f54e530e909dd8bb0aadb209486b",
+            "size": 35519,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/delta-289610a8de7a6f593a7935f8687bdd8fe857f54e530e909dd8bb0aadb209486b.zst"
+          },
+          "signature_block": {
+            "name": "sigblock-4688dac72eaf9b560a03ada084d447445ba561513ff9caf306f90f3c77b5106b.bin",
+            "sha256": "4688dac72eaf9b560a03ada084d447445ba561513ff9caf306f90f3c77b5106b",
+            "size": 8192,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/sigblock-4688dac72eaf9b560a03ada084d447445ba561513ff9caf306f90f3c77b5106b.bin"
+          },
+          "to_artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
+          "window_log": 24
+        },
+        {
+          "algorithm": "ZSTD",
+          "from_norm_sha256": "d996c93946176d65d35b644900a09c6ed73b95ada843f1d50a55ee379c855485",
+          "from_version_code": 26490119,
+          "patch": {
+            "name": "delta-77fa995d967afbf5b43f220262b99c3a1e027b41ccdf1c754af10742657833fe.zst",
+            "sha256": "77fa995d967afbf5b43f220262b99c3a1e027b41ccdf1c754af10742657833fe",
+            "size": 30609,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/delta-77fa995d967afbf5b43f220262b99c3a1e027b41ccdf1c754af10742657833fe.zst"
+          },
+          "signature_block": {
+            "name": "sigblock-a0d409d7f1510a3e1d4b5c33ff831269aae756d4551e49117a1f7eca1cab94a0.bin",
+            "sha256": "a0d409d7f1510a3e1d4b5c33ff831269aae756d4551e49117a1f7eca1cab94a0",
+            "size": 8192,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/sigblock-a0d409d7f1510a3e1d4b5c33ff831269aae756d4551e49117a1f7eca1cab94a0.bin"
+          },
+          "to_artifact": "c63473d2682b1f74e171dc9846459367c16ee3fd9f1535331ae16919c2e15d02",
+          "window_log": 23
+        },
+        {
+          "algorithm": "ZSTD",
+          "from_norm_sha256": "4d463436f6326009eeedb1e47fcea5c30a87ae6dbd448249eca635f37bb46f61",
+          "from_version_code": 26490119,
+          "patch": {
+            "name": "delta-757bfd8c0f8d731ac4ada2a1aee5fd360eafadd1455e923859014b318ad079dd.zst",
+            "sha256": "757bfd8c0f8d731ac4ada2a1aee5fd360eafadd1455e923859014b318ad079dd",
+            "size": 4098,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/delta-757bfd8c0f8d731ac4ada2a1aee5fd360eafadd1455e923859014b318ad079dd.zst"
+          },
+          "signature_block": {
+            "name": "sigblock-4000666c5b4d653cb295000e80d588eeab25d86c70eef069be870b14dbc9a630.bin",
+            "sha256": "4000666c5b4d653cb295000e80d588eeab25d86c70eef069be870b14dbc9a630",
+            "size": 8192,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/sigblock-4000666c5b4d653cb295000e80d588eeab25d86c70eef069be870b14dbc9a630.bin"
+          },
+          "to_artifact": "fd7215b20b8cf92e2da881f607f1847cf9f212c3176a50a6eec2f4ce280302c4",
+          "window_log": 25
+        }
+      ],
       "name": "Walmart",
       "package": "com.walmart.android",
       "publication": {
         "catalog": {
-          "name": "catalog-a54e74561d359d5718754c7516712f816711d4d7f37bbe383557db7f6bbdab22.json",
-          "sha256": "a54e74561d359d5718754c7516712f816711d4d7f37bbe383557db7f6bbdab22",
-          "size": 26622,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/catalog-a54e74561d359d5718754c7516712f816711d4d7f37bbe383557db7f6bbdab22.json"
+          "name": "catalog-d5cedfcdee52692d298cfeaf4dbf56c28e9b8e9fe7a1d486f03b3ad3688e3169.json",
+          "sha256": "d5cedfcdee52692d298cfeaf4dbf56c28e9b8e9fe7a1d486f03b3ad3688e3169",
+          "size": 31118,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/catalog-d5cedfcdee52692d298cfeaf4dbf56c28e9b8e9fe7a1d486f03b3ad3688e3169.json"
         },
         "compat_manifest": {
-          "name": "manifest-35117e7a390ad27f733979ce683ba2f13a7d679c944548a76fec5a805f57e926.json",
-          "sha256": "35117e7a390ad27f733979ce683ba2f13a7d679c944548a76fec5a805f57e926",
+          "name": "manifest-78ba29aaf9cefc03ed1c3529e9e24acfe2642230dab62b5e64093cb4cb2e9dff.json",
+          "sha256": "78ba29aaf9cefc03ed1c3529e9e24acfe2642230dab62b5e64093cb4cb2e9dff",
           "size": 1009,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/manifest-35117e7a390ad27f733979ce683ba2f13a7d679c944548a76fec5a805f57e926.json"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/manifest-78ba29aaf9cefc03ed1c3529e9e24acfe2642230dab62b5e64093cb4cb2e9dff.json"
         },
         "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.walmart.android-library",
         "tag": "com.walmart.android-library"
@@ -97442,19 +97520,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -97462,8 +97540,8 @@
           ],
           "id": "android12_arm64_en",
           "profile_fingerprint": "b46a053e2d89cdb497864cefc1b75ada16dd86f7ac9dceae3d8c6fcb5f69dbad",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -97499,19 +97577,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -97519,8 +97597,8 @@
           ],
           "id": "android12_arm64_ru",
           "profile_fingerprint": "5a2267b4736decfe804b29899f1f137060dde5906293c25dda370e1fe4ff3aad",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -97556,19 +97634,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -97576,8 +97654,8 @@
           ],
           "id": "android13_arm64_en",
           "profile_fingerprint": "92895fa7549b617587b8424e0e13ffcf98fbd5405e01fd2e28a133568ac1633d",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -97613,19 +97691,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -97633,8 +97711,8 @@
           ],
           "id": "android13_arm64_ru",
           "profile_fingerprint": "b23f7adb65a6a5f447ff8185436c3502b6fc52d5bded813093149ee9f2c00e35",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -97670,19 +97748,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "237412a3294f1b09c3ead923142226d0aa4e1d96b7f84d10e66f20214520eca7",
+              "artifact": "fd7215b20b8cf92e2da881f607f1847cf9f212c3176a50a6eec2f4ce280302c4",
               "original_name": "split_config.x86_64.apk",
               "role": "split",
               "split": "config.x86_64"
             },
             {
-              "artifact": "0e94226ed30fe12f30869fdbe29002abfd17dc1b3f4d5b0c4503b1afc795a5a7",
+              "artifact": "c63473d2682b1f74e171dc9846459367c16ee3fd9f1535331ae16919c2e15d02",
               "original_name": "split_config.xhdpi.apk",
               "role": "split",
               "split": "config.xhdpi"
@@ -97690,8 +97768,8 @@
           ],
           "id": "android13_x86_64_en",
           "profile_fingerprint": "f4d3e6dd6e6f38ccfa491eb8bd9a2838da32b208aa1a87033ff85cf96973fdec",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -97727,19 +97805,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "237412a3294f1b09c3ead923142226d0aa4e1d96b7f84d10e66f20214520eca7",
+              "artifact": "fd7215b20b8cf92e2da881f607f1847cf9f212c3176a50a6eec2f4ce280302c4",
               "original_name": "split_config.x86_64.apk",
               "role": "split",
               "split": "config.x86_64"
             },
             {
-              "artifact": "0e94226ed30fe12f30869fdbe29002abfd17dc1b3f4d5b0c4503b1afc795a5a7",
+              "artifact": "c63473d2682b1f74e171dc9846459367c16ee3fd9f1535331ae16919c2e15d02",
               "original_name": "split_config.xhdpi.apk",
               "role": "split",
               "split": "config.xhdpi"
@@ -97747,8 +97825,8 @@
           ],
           "id": "android13_x86_64_ru",
           "profile_fingerprint": "b8b764e9a5c9d8ca06ede89547ee24fd1cbfe9b4b9a03363cd728e0e49d09163",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -97784,19 +97862,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -97804,8 +97882,8 @@
           ],
           "id": "android14_arm64_en",
           "profile_fingerprint": "817e5b30eda20f150ef80bcfe8a17503cdafbc532f37cbddb095f7f2db9381e2",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -97841,19 +97919,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -97861,8 +97939,8 @@
           ],
           "id": "android14_arm64_ru",
           "profile_fingerprint": "947fca5462f7782be468e8919bb892e745690ef55c87e2d86f44a25ae8dfe6f1",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -97898,19 +97976,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -97918,8 +97996,8 @@
           ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -97955,19 +98033,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -97975,8 +98053,8 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -98012,19 +98090,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -98032,8 +98110,8 @@
           ],
           "id": "android17_arm64_en",
           "profile_fingerprint": "5e33f56bf84fcc5034cbe965454665fee842cabe2477ded98b6969a93198a3d6",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -98069,19 +98147,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -98089,8 +98167,8 @@
           ],
           "id": "android17_arm64_ru",
           "profile_fingerprint": "3351568f3a3d51fcbad509795cb339fb6093176d29ef9865b2a4809ac4398a6f",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -98126,19 +98204,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -98146,8 +98224,8 @@
           ],
           "id": "modern_arm64_ru",
           "profile_fingerprint": "8734ac74040962198bd5e0567097587d4f22b8fe3462affeee816dc3a1d50af2",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         },
         {
           "certificate_sha256": [
@@ -98183,19 +98261,19 @@
           },
           "files": [
             {
-              "artifact": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
+              "artifact": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
             },
             {
-              "artifact": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+              "artifact": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
               "original_name": "split_config.arm64_v8a.apk",
               "role": "split",
               "split": "config.arm64_v8a"
             },
             {
-              "artifact": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+              "artifact": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
               "original_name": "split_config.xxhdpi.apk",
               "role": "split",
               "split": "config.xxhdpi"
@@ -98203,8 +98281,8 @@
           ],
           "id": "px_9a",
           "profile_fingerprint": "70530b19b4e8d093ad7860d9d1ff917dfa84e4d573e9029207a5318e786be551",
-          "version_code": 26490119,
-          "version_name": "26.49.1"
+          "version_code": 26490222,
+          "version_name": "26.49.2"
         }
       ]
     },
@@ -120518,42 +120596,42 @@
     {
       "assets": [
         {
-          "name": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e.apk",
+          "name": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357.apk",
           "role": "base",
-          "sha256": "785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e",
-          "size": 360470713,
+          "sha256": "91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357",
+          "size": 360511614,
           "split": "",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/785105417cd3369c66388f34d6f44f47b589ac28c6e9b6365d4487767e8a813e.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/91ce3e236a8f5e368a9f3eba5be8b80b530169e0b230530187648c88f36a3357.apk"
         },
         {
-          "name": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da.apk",
+          "name": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182.apk",
           "role": "split",
-          "sha256": "d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da",
+          "sha256": "115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182",
           "size": 12273805,
           "split": "config.arm64_v8a",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/d6e026e6731ca5734e592c4c6648df3e07d49591372523121e7b5271c20816da.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/115ec2ef2cc1a45cef5531790d707ae41603c0ae95f57ad21a8de62711d73182.apk"
         },
         {
-          "name": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7.apk",
+          "name": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453.apk",
           "role": "split",
-          "sha256": "1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7",
+          "sha256": "71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453",
           "size": 5589812,
           "split": "config.xxhdpi",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/1a47f8980340bc8ff9d6cb828bda5c8c3b1d19538c5f2e78e7067d0676d70cd7.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/71a487840ee2e96619cea1e0799215f681615d979e53da41e3cfff0cdf04c453.apk"
         }
       ],
       "certificate_sha256": [
         "f3cfe9b27cf77a414051734b6a07422ed8b8ed71de02e0d1e8a36994c15a17a2"
       ],
-      "manifest_sha256": "35117e7a390ad27f733979ce683ba2f13a7d679c944548a76fec5a805f57e926",
+      "manifest_sha256": "78ba29aaf9cefc03ed1c3529e9e24acfe2642230dab62b5e64093cb4cb2e9dff",
       "manifest_size": 1009,
-      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/manifest-35117e7a390ad27f733979ce683ba2f13a7d679c944548a76fec5a805f57e926.json",
+      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.walmart.android-library/manifest-78ba29aaf9cefc03ed1c3529e9e24acfe2642230dab62b5e64093cb4cb2e9dff.json",
       "metadata_url": "https://raw.githubusercontent.com/wyrtensi/wystore-library/main/library/apps/com.walmart.android/metadata.json",
       "package": "com.walmart.android",
       "profile": "px_9a",
       "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.walmart.android-library",
-      "version_code": 26490119,
-      "version_name": "26.49.1"
+      "version_code": 26490222,
+      "version_name": "26.49.2"
     },
     {
       "assets": [
