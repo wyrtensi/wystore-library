@@ -11,7 +11,7 @@
       "versionName": "1.649.1",
       "updatedDate": "2026-12-14",
       "playUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk",
-      "changelog": "Initial listing for the Flow app.",
+      "changelog": "Bug fixes and improvements.",
       "icon": "images/fa7f341030991e982c24b4947fc395dfe948c2cface10f00bab9b4dc7c788bb2.png",
       "screenshots": [
         "images/e369fc92b19c6585bc0478c931be3037dadd318f2c2c659563d4e80149522a15.jpg",
@@ -29,7 +29,7 @@
       "versionName": "1.649.1",
       "updatedDate": "2026-12-14",
       "playUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk",
-      "changelog": "Initial listing for the Flow app.",
+      "changelog": "Bug fixes and improvements.",
       "icon": "images/fa7f341030991e982c24b4947fc395dfe948c2cface10f00bab9b4dc7c788bb2.png",
       "screenshots": [
         "images/e369fc92b19c6585bc0478c931be3037dadd318f2c2c659563d4e80149522a15.jpg",
@@ -46,6 +46,11 @@
         "versionName": "1.649.1",
         "updatedDate": "2026-12-14",
         "text": "Initial listing for the Flow app."
+      },
+      {
+        "versionName": "1.649.1",
+        "updatedDate": "2026-12-14",
+        "text": "Bug fixes and improvements."
       }
     ],
     "en_US": [
@@ -53,6 +58,11 @@
         "versionName": "1.649.1",
         "updatedDate": "2026-12-14",
         "text": "Initial listing for the Flow app."
+      },
+      {
+        "versionName": "1.649.1",
+        "updatedDate": "2026-12-14",
+        "text": "Bug fixes and improvements."
       }
     ]
   },
