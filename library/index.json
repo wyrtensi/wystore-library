@@ -87468,33 +87468,73 @@
     {
       "artifacts": [
         {
-          "name": "625845eb102673b383f56ba9f113b993f286d90918c71efadd0ada3133fa1990.apk",
-          "sha256": "625845eb102673b383f56ba9f113b993f286d90918c71efadd0ada3133fa1990",
-          "size": 83690457,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/625845eb102673b383f56ba9f113b993f286d90918c71efadd0ada3133fa1990.apk"
+          "name": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4.apk",
+          "sha256": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
+          "size": 83691675,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4.apk"
         },
         {
-          "name": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238.apk",
-          "sha256": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
-          "size": 83690735,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238.apk"
+          "name": "e07c2de7f4bc2fb6b8ab56d605a894d334dd4cd064184f2bd64859399d11ac6d.apk",
+          "sha256": "e07c2de7f4bc2fb6b8ab56d605a894d334dd4cd064184f2bd64859399d11ac6d",
+          "size": 83691396,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/e07c2de7f4bc2fb6b8ab56d605a894d334dd4cd064184f2bd64859399d11ac6d.apk"
         }
       ],
       "default_variant": "px_9a",
+      "deltas": [
+        {
+          "algorithm": "ZSTD",
+          "from_norm_sha256": "794ced323353d9c61bffd636949b13ae5d3683d1ac9efea0ccc39831f1242518",
+          "from_version_code": 38511,
+          "patch": {
+            "name": "delta-5c6d62310b36664630937d324d3947c59f199afd1b591e72b548d3eec67f5509.zst",
+            "sha256": "5c6d62310b36664630937d324d3947c59f199afd1b591e72b548d3eec67f5509",
+            "size": 26097200,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/delta-5c6d62310b36664630937d324d3947c59f199afd1b591e72b548d3eec67f5509.zst"
+          },
+          "signature_block": {
+            "name": "sigblock-f86844b7d516da7250a4d335f320837e3d53a684b575016106e3ef80cbaa5ef8.bin",
+            "sha256": "f86844b7d516da7250a4d335f320837e3d53a684b575016106e3ef80cbaa5ef8",
+            "size": 1258,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/sigblock-f86844b7d516da7250a4d335f320837e3d53a684b575016106e3ef80cbaa5ef8.bin"
+          },
+          "to_artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
+          "window_log": 28
+        },
+        {
+          "algorithm": "ZSTD",
+          "from_norm_sha256": "794ced323353d9c61bffd636949b13ae5d3683d1ac9efea0ccc39831f1242518",
+          "from_version_code": 38511,
+          "patch": {
+            "name": "delta-5c6d62310b36664630937d324d3947c59f199afd1b591e72b548d3eec67f5509.zst",
+            "sha256": "5c6d62310b36664630937d324d3947c59f199afd1b591e72b548d3eec67f5509",
+            "size": 26097200,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/delta-5c6d62310b36664630937d324d3947c59f199afd1b591e72b548d3eec67f5509.zst"
+          },
+          "signature_block": {
+            "name": "sigblock-19c1c18f823437140be839b158359ca022d9f2ca628061f9985eb03b5c6e8c66.bin",
+            "sha256": "19c1c18f823437140be839b158359ca022d9f2ca628061f9985eb03b5c6e8c66",
+            "size": 979,
+            "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/sigblock-19c1c18f823437140be839b158359ca022d9f2ca628061f9985eb03b5c6e8c66.bin"
+          },
+          "to_artifact": "e07c2de7f4bc2fb6b8ab56d605a894d334dd4cd064184f2bd64859399d11ac6d",
+          "window_log": 28
+        }
+      ],
       "name": "Starbucks (US)",
       "package": "com.starbucks.mobilecard",
       "publication": {
         "catalog": {
-          "name": "catalog-513bb2b553080a469e032626a910d57ecbb900784579de5533b96e4c6279f480.json",
-          "sha256": "513bb2b553080a469e032626a910d57ecbb900784579de5533b96e4c6279f480",
-          "size": 53240,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/catalog-513bb2b553080a469e032626a910d57ecbb900784579de5533b96e4c6279f480.json"
+          "name": "catalog-09950c026dfb0d0a10dbb44fce940c550221742de26eb7577747609aaaa8b027.json",
+          "sha256": "09950c026dfb0d0a10dbb44fce940c550221742de26eb7577747609aaaa8b027",
+          "size": 55553,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/catalog-09950c026dfb0d0a10dbb44fce940c550221742de26eb7577747609aaaa8b027.json"
         },
         "compat_manifest": {
-          "name": "manifest-e3381a48fcacd6031f81f2405c00eadef3dcb952a4039b4bbc106845af6d5bca.json",
-          "sha256": "e3381a48fcacd6031f81f2405c00eadef3dcb952a4039b4bbc106845af6d5bca",
-          "size": 484,
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/manifest-e3381a48fcacd6031f81f2405c00eadef3dcb952a4039b4bbc106845af6d5bca.json"
+          "name": "manifest-33e05fbc18996129f010d2b8be43dd189a893696f1adeaa5b67a80308ac5bfff.json",
+          "sha256": "33e05fbc18996129f010d2b8be43dd189a893696f1adeaa5b67a80308ac5bfff",
+          "size": 486,
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/manifest-33e05fbc18996129f010d2b8be43dd189a893696f1adeaa5b67a80308ac5bfff.json"
         },
         "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.starbucks.mobilecard-library",
         "tag": "com.starbucks.mobilecard-library"
@@ -87657,7 +87697,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -87665,8 +87705,8 @@
           ],
           "id": "android12_arm64_en",
           "profile_fingerprint": "b46a053e2d89cdb497864cefc1b75ada16dd86f7ac9dceae3d8c6fcb5f69dbad",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -87799,7 +87839,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -87807,8 +87847,8 @@
           ],
           "id": "android12_arm64_ru",
           "profile_fingerprint": "5a2267b4736decfe804b29899f1f137060dde5906293c25dda370e1fe4ff3aad",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -87941,7 +87981,7 @@
           },
           "files": [
             {
-              "artifact": "625845eb102673b383f56ba9f113b993f286d90918c71efadd0ada3133fa1990",
+              "artifact": "e07c2de7f4bc2fb6b8ab56d605a894d334dd4cd064184f2bd64859399d11ac6d",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -87949,8 +87989,8 @@
           ],
           "id": "android12_armv7_en",
           "profile_fingerprint": "1108100f0f480b96380a24c7d638f15618c82cb6ddff7cc0ee3295e3cd5bd145",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -88083,7 +88123,7 @@
           },
           "files": [
             {
-              "artifact": "625845eb102673b383f56ba9f113b993f286d90918c71efadd0ada3133fa1990",
+              "artifact": "e07c2de7f4bc2fb6b8ab56d605a894d334dd4cd064184f2bd64859399d11ac6d",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -88091,8 +88131,8 @@
           ],
           "id": "android12_armv7_ru",
           "profile_fingerprint": "2830283704806e77a6c06ecc8a4f0d5a9d2ac823a35a01347263e15e315f04ee",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -88225,7 +88265,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -88233,8 +88273,8 @@
           ],
           "id": "android13_arm64_en",
           "profile_fingerprint": "92895fa7549b617587b8424e0e13ffcf98fbd5405e01fd2e28a133568ac1633d",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -88367,7 +88407,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -88375,8 +88415,8 @@
           ],
           "id": "android13_arm64_ru",
           "profile_fingerprint": "b23f7adb65a6a5f447ff8185436c3502b6fc52d5bded813093149ee9f2c00e35",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -88509,7 +88549,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -88517,8 +88557,8 @@
           ],
           "id": "android13_x86_64_en",
           "profile_fingerprint": "f4d3e6dd6e6f38ccfa491eb8bd9a2838da32b208aa1a87033ff85cf96973fdec",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -88651,7 +88691,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -88659,8 +88699,8 @@
           ],
           "id": "android13_x86_64_ru",
           "profile_fingerprint": "b8b764e9a5c9d8ca06ede89547ee24fd1cbfe9b4b9a03363cd728e0e49d09163",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -88793,7 +88833,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -88801,8 +88841,8 @@
           ],
           "id": "android14_arm64_en",
           "profile_fingerprint": "817e5b30eda20f150ef80bcfe8a17503cdafbc532f37cbddb095f7f2db9381e2",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -88935,7 +88975,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -88943,8 +88983,8 @@
           ],
           "id": "android14_arm64_ru",
           "profile_fingerprint": "947fca5462f7782be468e8919bb892e745690ef55c87e2d86f44a25ae8dfe6f1",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -89077,7 +89117,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -89085,8 +89125,8 @@
           ],
           "id": "android16_arm64_en",
           "profile_fingerprint": "2ef808a1bf89123640233b5e1890fe12353a73e1956c8b9109ed45a8de2f6a7c",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -89219,7 +89259,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -89227,8 +89267,8 @@
           ],
           "id": "android16_arm64_ru",
           "profile_fingerprint": "9fad77fdc89e8b8dd671b3a7ecb6febde6074f9e3e3e94bbe93574fe64b6e192",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -89361,7 +89401,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -89369,8 +89409,8 @@
           ],
           "id": "android17_arm64_en",
           "profile_fingerprint": "5e33f56bf84fcc5034cbe965454665fee842cabe2477ded98b6969a93198a3d6",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -89503,7 +89543,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -89511,8 +89551,8 @@
           ],
           "id": "android17_arm64_ru",
           "profile_fingerprint": "3351568f3a3d51fcbad509795cb339fb6093176d29ef9865b2a4809ac4398a6f",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -89645,7 +89685,7 @@
           },
           "files": [
             {
-              "artifact": "625845eb102673b383f56ba9f113b993f286d90918c71efadd0ada3133fa1990",
+              "artifact": "e07c2de7f4bc2fb6b8ab56d605a894d334dd4cd064184f2bd64859399d11ac6d",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -89653,8 +89693,8 @@
           ],
           "id": "legacy_arm64_en",
           "profile_fingerprint": "91cc26493d11810c8f04a37fa03497e556be1c6f73d130483d3b2e630e9eb103",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -89787,7 +89827,7 @@
           },
           "files": [
             {
-              "artifact": "625845eb102673b383f56ba9f113b993f286d90918c71efadd0ada3133fa1990",
+              "artifact": "e07c2de7f4bc2fb6b8ab56d605a894d334dd4cd064184f2bd64859399d11ac6d",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -89795,8 +89835,8 @@
           ],
           "id": "legacy_arm64_ru",
           "profile_fingerprint": "bfc545382d85cca26a12ac52510dd69a78e2ce333b19b9408988e24334789e2f",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -89929,7 +89969,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -89937,8 +89977,8 @@
           ],
           "id": "modern_arm64_ru",
           "profile_fingerprint": "8734ac74040962198bd5e0567097587d4f22b8fe3462affeee816dc3a1d50af2",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         },
         {
           "certificate_sha256": [
@@ -90071,7 +90111,7 @@
           },
           "files": [
             {
-              "artifact": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
+              "artifact": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
               "original_name": "base.apk",
               "role": "base",
               "split": ""
@@ -90079,8 +90119,8 @@
           ],
           "id": "px_9a",
           "profile_fingerprint": "70530b19b4e8d093ad7860d9d1ff917dfa84e4d573e9029207a5318e786be551",
-          "version_code": 38511,
-          "version_name": "6.138"
+          "version_code": 38571,
+          "version_name": "6.138.1"
         }
       ]
     },
@@ -120546,26 +120586,26 @@
     {
       "assets": [
         {
-          "name": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238.apk",
+          "name": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4.apk",
           "role": "base",
-          "sha256": "82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238",
-          "size": 83690735,
+          "sha256": "092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4",
+          "size": 83691675,
           "split": "",
-          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/82df1d14faf357b41a7653c868a5cf436c41c9b8f7a4d45f189d292106d7d238.apk"
+          "url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/092ee62ed86194ca48d4f2a2b5158988b1d476ecab12650d97286e4a1957c1e4.apk"
         }
       ],
       "certificate_sha256": [
         "3e67a81efa21cbc7714a4f42becafddd06c4e762a66893a99389eb0e3f55a021"
       ],
-      "manifest_sha256": "e3381a48fcacd6031f81f2405c00eadef3dcb952a4039b4bbc106845af6d5bca",
-      "manifest_size": 484,
-      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/manifest-e3381a48fcacd6031f81f2405c00eadef3dcb952a4039b4bbc106845af6d5bca.json",
+      "manifest_sha256": "33e05fbc18996129f010d2b8be43dd189a893696f1adeaa5b67a80308ac5bfff",
+      "manifest_size": 486,
+      "manifest_url": "https://github.com/wyrtensi/wystore-library/releases/download/com.starbucks.mobilecard-library/manifest-33e05fbc18996129f010d2b8be43dd189a893696f1adeaa5b67a80308ac5bfff.json",
       "metadata_url": "https://raw.githubusercontent.com/wyrtensi/wystore-library/main/library/apps/com.starbucks.mobilecard/metadata.json",
       "package": "com.starbucks.mobilecard",
       "profile": "px_9a",
       "release_url": "https://github.com/wyrtensi/wystore-library/releases/tag/com.starbucks.mobilecard-library",
-      "version_code": 38511,
-      "version_name": "6.138"
+      "version_code": 38571,
+      "version_name": "6.138.1"
     },
     {
       "assets": [
